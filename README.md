@@ -1,4 +1,4 @@
-# MM6108-SDR
+# HaLow-SDR
 
 Research tools for raw radio access on the Morse Micro MM6108 Wi-Fi HaLow (802.11ah) chip. Tested with a Heltec HT-HC01P card and a Quectel FGH100M-H module on ESP32-P4 and ESP32-S3 hosts.
 
