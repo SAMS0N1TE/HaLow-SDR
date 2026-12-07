@@ -1,0 +1,68 @@
+{
+  "original_hz": 915000000,
+  "visits": [
+    {
+      "hz": 915000000,
+      "reply": [
+        "TUNE 915000000 1 1 0 0 5479244287"
+      ],
+      "readback_hz": 915000000
+    },
+    {
+      "hz": 750000000,
+      "reply": [
+        "TUNE 750000000 1 1 0 0 5479363435"
+      ],
+      "readback_hz": 750000000
+    },
+    {
+      "hz": 749900000,
+      "reply": [
+        "E  5479390 ma mmdrv_set_channel[759] Command 01:1290 failed with rc -32755 (0xffff800d)",
+        "TUNE 749900000 1 1 0 14 5479398047"
+      ],
+      "readback_hz": 750000000
+    },
+    {
+      "hz": 433920000,
+      "reply": [
+        "E  5479430 ma mmdrv_set_channel[759] Command 01:12b0 failed with rc -32755 (0xffff800d)",
+        "TUNE 433920000 1 1 0 14 5479432003"
+      ],
+      "readback_hz": 750000000
+    },
+    {
+      "hz": 950000000,
+      "reply": [
+        "TUNE 950000000 1 1 0 0 5479550872"
+      ],
+      "readback_hz": 950000000
+    },
+    {
+      "hz": 950100000,
+      "reply": [
+        "E  5479580 ma mmdrv_set_channel[759] Command 01:12f0 failed with rc -32755 (0xffff800d)",
+        "TUNE 950100000 1 1 0 14 5479585466"
+      ],
+      "readback_hz": 950000000
+    },
+    {
+      "hz": 902500000,
+      "reply": [
+        "E  5479620 ma mmdrv_set_channel[759] Command 01:1310 failed with rc -32768 (0xffff8000)",
+        "TUNE 902500000 1 1 0 14 5479619866"
+      ],
+      "readback_hz": 950000000
+    },
+    {
+      "hz": 915000000,
+      "reply": [
+        "TUNE 915000000 1 1 0 0 5479744658"
+      ],
+      "readback_hz": 915000000
+    }
+  ],
+  "restore_status": 0,
+  "restored_hz": 915000000,
+  "restored_bw": 1
+}

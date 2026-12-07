@@ -1,0 +1,275 @@
+{
+  "archive_sha256": "a48501608bf3fca76a60d771e192ea3d64bb033d635970c490f3232a292defa8",
+  "rings": [
+    {
+      "label": "bw1 cw+150000",
+      "time": 184407148,
+      "crc32": "b00c15d2",
+      "bw": 1,
+      "command_hz": 150000,
+      "peak_hz": 133239.74609375,
+      "residual_hz": -16760.25390625,
+      "before": [
+        4121,
+        -1186,
+        0
+      ],
+      "before_lag_ms": -118.843,
+      "after": [
+        7163,
+        -1186,
+        0
+      ],
+      "after_lag_ms": 152.996,
+      "nearest": [
+        4121,
+        -1186,
+        0
+      ],
+      "nearest_lag_ms": -118.843
+    },
+    {
+      "label": "bw1 cw-250000",
+      "time": 193229324,
+      "crc32": "e120b992",
+      "bw": 1,
+      "command_hz": -250000,
+      "peak_hz": -250488.28125,
+      "residual_hz": -488.28125,
+      "before": [
+        276,
+        -1186,
+        0
+      ],
+      "before_lag_ms": -170.827,
+      "after": [
+        -325,
+        139,
+        0
+      ],
+      "after_lag_ms": 125.733,
+      "nearest": [
+        -325,
+        139,
+        0
+      ],
+      "nearest_lag_ms": 125.733
+    },
+    {
+      "label": "bw1 cw+400000",
+      "time": 202234510,
+      "crc32": "39d9be50",
+      "bw": 1,
+      "command_hz": 400000,
+      "peak_hz": 401489.2578125,
+      "residual_hz": 1489.2578125,
+      "before": [
+        8770,
+        311,
+        0
+      ],
+      "before_lag_ms": -479.216,
+      "after": [
+        6861,
+        4558,
+        0
+      ],
+      "after_lag_ms": 2450.438,
+      "nearest": [
+        8770,
+        311,
+        0
+      ],
+      "nearest_lag_ms": -479.216
+    },
+    {
+      "label": "bw1 cw-100000",
+      "time": 210652818,
+      "crc32": "d680abb4",
+      "bw": 1,
+      "command_hz": -100000,
+      "peak_hz": -118896.484375,
+      "residual_hz": -18896.484375,
+      "before": [
+        8567,
+        6310,
+        0
+      ],
+      "before_lag_ms": -201.922,
+      "after": [
+        6389,
+        6310,
+        0
+      ],
+      "after_lag_ms": 132.774,
+      "nearest": [
+        6389,
+        6310,
+        0
+      ],
+      "nearest_lag_ms": 132.774
+    },
+    {
+      "label": "bw2 cw+150000",
+      "time": 233280081,
+      "crc32": "2999967e",
+      "bw": 2,
+      "command_hz": 150000,
+      "peak_hz": 113159.1796875,
+      "residual_hz": -36840.8203125,
+      "before": [
+        4555,
+        2992,
+        0
+      ],
+      "before_lag_ms": -100.557,
+      "after": [
+        7821,
+        2992,
+        0
+      ],
+      "after_lag_ms": 477.356,
+      "nearest": [
+        4555,
+        2992,
+        0
+      ],
+      "nearest_lag_ms": -100.557
+    },
+    {
+      "label": "bw2 cw-250000",
+      "time": 241947493,
+      "crc32": "46c40cdf",
+      "bw": 2,
+      "command_hz": -250000,
+      "peak_hz": -202636.71875,
+      "residual_hz": 47363.28125,
+      "before": [
+        -4340,
+        0,
+        0
+      ],
+      "before_lag_ms": -79.107,
+      "after": [
+        -8560,
+        0,
+        0
+      ],
+      "after_lag_ms": 175.739,
+      "nearest": [
+        -4340,
+        0,
+        0
+      ],
+      "nearest_lag_ms": -79.107
+    },
+    {
+      "label": "bw2 cw-250000",
+      "time": 242075243,
+      "crc32": "64efb00b",
+      "bw": 2,
+      "command_hz": -250000,
+      "peak_hz": -194580.078125,
+      "residual_hz": 55419.921875,
+      "before": [
+        -4340,
+        0,
+        0
+      ],
+      "before_lag_ms": -206.857,
+      "after": [
+        -8560,
+        0,
+        0
+      ],
+      "after_lag_ms": 47.989,
+      "nearest": [
+        -8560,
+        0,
+        0
+      ],
+      "nearest_lag_ms": 47.989
+    },
+    {
+      "label": "bw2 cw+700000",
+      "time": 250711613,
+      "crc32": "15b2626e",
+      "bw": 2,
+      "command_hz": 700000,
+      "peak_hz": 747924.8046875,
+      "residual_hz": 47924.8046875,
+      "before": [
+        -9457,
+        0,
+        0
+      ],
+      "before_lag_ms": -163.036,
+      "after": [
+        -10724,
+        0,
+        0
+      ],
+      "after_lag_ms": 125.078,
+      "nearest": [
+        -10724,
+        0,
+        0
+      ],
+      "nearest_lag_ms": 125.078
+    },
+    {
+      "label": "bw1 cw+150000 vga0",
+      "time": 275334500,
+      "crc32": "55934567",
+      "bw": 1,
+      "command_hz": 150000,
+      "peak_hz": 165283.203125,
+      "residual_hz": 15283.203125,
+      "before": [
+        5215,
+        1578,
+        0
+      ],
+      "before_lag_ms": -87.8,
+      "after": [
+        20947,
+        1578,
+        0
+      ],
+      "after_lag_ms": 152.404,
+      "nearest": [
+        5215,
+        1578,
+        0
+      ],
+      "nearest_lag_ms": -87.8
+    },
+    {
+      "label": "bw1 cw+150000 vga3",
+      "time": 286385874,
+      "crc32": "87760ff6",
+      "bw": 1,
+      "command_hz": 150000,
+      "peak_hz": 135375.9765625,
+      "residual_hz": -14624.0234375,
+      "before": [
+        3406,
+        1578,
+        0
+      ],
+      "before_lag_ms": -2422.924,
+      "after": [
+        6244,
+        1578,
+        0
+      ],
+      "after_lag_ms": 48.168,
+      "nearest": [
+        6244,
+        1578,
+        0
+      ],
+      "nearest_lag_ms": 48.168
+    }
+  ]
+}

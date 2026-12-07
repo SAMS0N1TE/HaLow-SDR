@@ -1,0 +1,12 @@
+{
+  "xiao": {
+    "hz": 915000000,
+    "bandwidth_mhz": 1,
+    "state": "LINK STATE 0 0"
+  },
+  "heltec": {
+    "hz": 915000000,
+    "bandwidth_mhz": 1,
+    "state": "LINK STATE 0 0"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "Heltec-to-XIAO": {
+    "bytes": 8193,
+    "blocks": 65,
+    "retries": 0,
+    "sha256": "4af29470f7e16a45a9081a55150f4db501cb915f28fdb4758ee541fa9ef7afb0",
+    "elapsed_s": 3.25
+  },
+  "XIAO-to-Heltec": {
+    "bytes": 8193,
+    "blocks": 65,
+    "retries": 0,
+    "sha256": "4af29470f7e16a45a9081a55150f4db501cb915f28fdb4758ee541fa9ef7afb0",
+    "elapsed_s": 2.172
+  },
+  "latency": {
+    "round_trips": 12,
+    "median_ms": 47.0,
+    "max_ms": 78.0,
+    "retries": 0,
+    "samples_ms": [
+      47.0,
+      78.0,
+      47.0,
+      47.0,
+      47.0,
+      62.0,
+      47.0,
+      47.0,
+      47.0,
+      47.0,
+      62.0,
+      47.0
+    ]
+  }
+}

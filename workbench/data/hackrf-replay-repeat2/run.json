@@ -1,0 +1,1070 @@
+{
+  "before": {
+    "Heltec": [
+      915000000,
+      1
+    ],
+    "XIAO": [
+      915000000,
+      1
+    ]
+  },
+  "after": {
+    "Heltec": [
+      915000000,
+      1
+    ],
+    "XIAO": [
+      915000000,
+      1
+    ]
+  },
+  "baud": 200000,
+  "deviation_hz": 100000,
+  "tx_vga_db": 22,
+  "long_bursts": true,
+  "tone_control": false,
+  "reverse": true,
+  "replay_inputs": {
+    "B": {
+      "file": "Heltec-B.cs16",
+      "sha256": "19538815a4d772f434318af040d59ea4c4be3042ea1164cbe4588338761a5f12"
+    },
+    "A": {
+      "file": "XIAO-A.cs16",
+      "sha256": "56d6384d4fbeac413b1f2f2ddd4bc7d90620e2e96a7e1b8f950820473d707899"
+    }
+  },
+  "fsk_mid_hz": -200000,
+  "words": {
+    "A": "d3961ac5",
+    "B": "1e4bb239"
+  },
+  "clips": [
+    {
+      "key": "clip0000",
+      "board": "Heltec",
+      "phase": "off-first",
+      "seconds": 0.484,
+      "crc": "4df86337",
+      "cursor": 221,
+      "previous_crc": "af783b03",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0001",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 0.719,
+      "crc": "6d0d54b0",
+      "cursor": 222,
+      "previous_crc": "b1df4f47",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0002",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 0.859,
+      "crc": "919e8e3d",
+      "cursor": 221,
+      "previous_crc": "6d0d54b0",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0003",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 1.016,
+      "crc": "88db3f15",
+      "cursor": 221,
+      "previous_crc": "919e8e3d",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0004",
+      "board": "Heltec",
+      "phase": "off-first",
+      "seconds": 1.062,
+      "crc": "7aa9e143",
+      "cursor": 222,
+      "previous_crc": "4df86337",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0005",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 1.297,
+      "crc": "bbb7f985",
+      "cursor": 221,
+      "previous_crc": "88db3f15",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0006",
+      "board": "Heltec-window",
+      "phase": "off-first",
+      "seconds": 1.344,
+      "crc": "b779c32f",
+      "samples": 128
+    },
+    {
+      "key": "clip0007",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 1.609,
+      "crc": "d94a48b2",
+      "cursor": 477,
+      "previous_crc": "bbb7f985",
+      "start": 0,
+      "samples": 477
+    },
+    {
+      "key": "clip0008",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 1.906,
+      "crc": "0e5724f5",
+      "cursor": 8001,
+      "previous_crc": "d94a48b2",
+      "start": 0,
+      "samples": 801
+    },
+    {
+      "key": "clip0009",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 1.906,
+      "crc": "0e5724f5",
+      "cursor": 8001,
+      "previous_crc": "d94a48b2",
+      "start": 801,
+      "samples": 999
+    },
+    {
+      "key": "clip0010",
+      "board": "Heltec",
+      "phase": "off-first",
+      "seconds": 1.953,
+      "crc": "25936186",
+      "cursor": 221,
+      "previous_crc": "7aa9e143",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0011",
+      "board": "Heltec",
+      "phase": "off-first",
+      "seconds": 2.422,
+      "crc": "b66771a2",
+      "cursor": 222,
+      "previous_crc": "25936186",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0012",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 2.641,
+      "crc": "596b0d28",
+      "cursor": 222,
+      "previous_crc": "0e5724f5",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0013",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 2.922,
+      "crc": "88b89ed7",
+      "cursor": 1246,
+      "previous_crc": "596b0d28",
+      "start": 0,
+      "samples": 533
+    },
+    {
+      "key": "clip0014",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 3.156,
+      "crc": "b60dae35",
+      "cursor": 221,
+      "previous_crc": "88b89ed7",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0015",
+      "board": "Heltec-window",
+      "phase": "B",
+      "seconds": 0.0,
+      "crc": "7377c808",
+      "samples": 128
+    },
+    {
+      "key": "clip0016",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 0.109,
+      "crc": "0e48fed5",
+      "cursor": 222,
+      "previous_crc": "b60dae35",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0017",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 0.406,
+      "crc": "e728b9f8",
+      "cursor": 221,
+      "previous_crc": "0e48fed5",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0018",
+      "board": "Heltec-window",
+      "phase": "B",
+      "seconds": 0.453,
+      "crc": "468a54c8",
+      "samples": 128
+    },
+    {
+      "key": "clip0019",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 0.578,
+      "crc": "a23c0f7f",
+      "cursor": 735,
+      "previous_crc": "e728b9f8",
+      "start": 0,
+      "samples": 223
+    },
+    {
+      "key": "clip0020",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 0.891,
+      "crc": "cf983f50",
+      "cursor": 221,
+      "previous_crc": "a23c0f7f",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0021",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 1.031,
+      "crc": "97606f1e",
+      "cursor": 222,
+      "previous_crc": "cf983f50",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0022",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 1.891,
+      "crc": "3b8bdfc5",
+      "cursor": 478,
+      "previous_crc": "97606f1e",
+      "start": 0,
+      "samples": 478
+    },
+    {
+      "key": "clip0023",
+      "board": "Heltec",
+      "phase": "B",
+      "seconds": 1.937,
+      "crc": "9d936ba3",
+      "cursor": 222,
+      "previous_crc": "b66771a2",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0024",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 2.172,
+      "crc": "72df7d1c",
+      "cursor": 221,
+      "previous_crc": "3b8bdfc5",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0025",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 2.328,
+      "crc": "9afadc0f",
+      "cursor": 222,
+      "previous_crc": "72df7d1c",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0026",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 2.516,
+      "crc": "64610047",
+      "cursor": 222,
+      "previous_crc": "9afadc0f",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0027",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 2.656,
+      "crc": "4583812d",
+      "cursor": 222,
+      "previous_crc": "64610047",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0028",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 2.812,
+      "crc": "ff259a95",
+      "cursor": 221,
+      "previous_crc": "4583812d",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0029",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 2.969,
+      "crc": "247305ca",
+      "cursor": 509,
+      "previous_crc": "ff259a95",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0030",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 3.266,
+      "crc": "1b3a7706",
+      "cursor": 1042,
+      "previous_crc": "247305ca",
+      "start": 0,
+      "samples": 511
+    },
+    {
+      "key": "clip0031",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 3.578,
+      "crc": "cb90b0d2",
+      "cursor": 221,
+      "previous_crc": "1b3a7706",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0032",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 3.719,
+      "crc": "b72e725d",
+      "cursor": 504,
+      "previous_crc": "cb90b0d2",
+      "start": 0,
+      "samples": 485
+    },
+    {
+      "key": "clip0033",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 3.875,
+      "crc": "e04046cb",
+      "cursor": 221,
+      "previous_crc": "b72e725d",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0034",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 4.031,
+      "crc": "43ff3445",
+      "cursor": 222,
+      "previous_crc": "e04046cb",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0035",
+      "board": "Heltec",
+      "phase": "B",
+      "seconds": 4.078,
+      "crc": "7a750522",
+      "cursor": 221,
+      "previous_crc": "9d936ba3",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0036",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 4.312,
+      "crc": "d5a59a76",
+      "cursor": 222,
+      "previous_crc": "43ff3445",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0037",
+      "board": "Heltec",
+      "phase": "B",
+      "seconds": 4.359,
+      "crc": "0aa2abf6",
+      "cursor": 222,
+      "previous_crc": "7a750522",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0038",
+      "board": "Heltec",
+      "phase": "B",
+      "seconds": 5.062,
+      "crc": "44b69acc",
+      "cursor": 222,
+      "previous_crc": "0aa2abf6",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0039",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 5.297,
+      "crc": "6d5d3ef6",
+      "cursor": 221,
+      "previous_crc": "d5a59a76",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0040",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 5.469,
+      "crc": "c86cf737",
+      "cursor": 222,
+      "previous_crc": "6d5d3ef6",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0041",
+      "board": "Heltec",
+      "phase": "B",
+      "seconds": 5.516,
+      "crc": "74a6afe7",
+      "cursor": 221,
+      "previous_crc": "44b69acc",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0042",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 5.75,
+      "crc": "864bdf05",
+      "cursor": 222,
+      "previous_crc": "c86cf737",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0043",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 6.047,
+      "crc": "d787aa39",
+      "cursor": 222,
+      "previous_crc": "864bdf05",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0044",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 6.375,
+      "crc": "08504859",
+      "cursor": 221,
+      "previous_crc": "d787aa39",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0045",
+      "board": "Heltec",
+      "phase": "A",
+      "seconds": 0.0,
+      "crc": "762a7c79",
+      "cursor": 222,
+      "previous_crc": "74a6afe7",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0046",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 0.235,
+      "crc": "2a42cc00",
+      "cursor": 222,
+      "previous_crc": "08504859",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0047",
+      "board": "Heltec",
+      "phase": "A",
+      "seconds": 0.61,
+      "crc": "615debaa",
+      "cursor": 222,
+      "previous_crc": "762a7c79",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0048",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 1.0,
+      "crc": "f52639e2",
+      "cursor": 221,
+      "previous_crc": "2a42cc00",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0049",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 1.141,
+      "crc": "bda35bd2",
+      "cursor": 221,
+      "previous_crc": "f52639e2",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0050",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 1.297,
+      "crc": "e233e093",
+      "cursor": 221,
+      "previous_crc": "bda35bd2",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0051",
+      "board": "Heltec-window",
+      "phase": "A",
+      "seconds": 1.344,
+      "crc": "c06ddd31",
+      "samples": 128
+    },
+    {
+      "key": "clip0052",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 1.485,
+      "crc": "6d2a48ac",
+      "cursor": 797,
+      "previous_crc": "e233e093",
+      "start": 0,
+      "samples": 32
+    },
+    {
+      "key": "clip0053",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 1.641,
+      "crc": "5736786b",
+      "cursor": 221,
+      "previous_crc": "6d2a48ac",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0054",
+      "board": "Heltec",
+      "phase": "A",
+      "seconds": 1.688,
+      "crc": "c603c3b1",
+      "cursor": 221,
+      "previous_crc": "615debaa",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0055",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 1.938,
+      "crc": "cc6fb6ad",
+      "cursor": 222,
+      "previous_crc": "5736786b",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0056",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 2.219,
+      "crc": "b5b8bef1",
+      "cursor": 24224,
+      "previous_crc": "cc6fb6ad",
+      "start": 0,
+      "samples": 824
+    },
+    {
+      "key": "clip0057",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 2.219,
+      "crc": "b5b8bef1",
+      "cursor": 24224,
+      "previous_crc": "cc6fb6ad",
+      "start": 824,
+      "samples": 976
+    },
+    {
+      "key": "clip0058",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 2.532,
+      "crc": "6fab12a6",
+      "cursor": 733,
+      "previous_crc": "b5b8bef1",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0059",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 2.688,
+      "crc": "149c53d8",
+      "cursor": 222,
+      "previous_crc": "6fab12a6",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0060",
+      "board": "Heltec",
+      "phase": "A",
+      "seconds": 3.032,
+      "crc": "964bc8aa",
+      "cursor": 221,
+      "previous_crc": "c603c3b1",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0061",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 3.266,
+      "crc": "f2169a78",
+      "cursor": 1277,
+      "previous_crc": "149c53d8",
+      "start": 0,
+      "samples": 1277
+    },
+    {
+      "key": "clip0062",
+      "board": "Heltec-window",
+      "phase": "A",
+      "seconds": 3.328,
+      "crc": "9b93b2f4",
+      "samples": 128
+    },
+    {
+      "key": "clip0063",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 3.453,
+      "crc": "2b8869df",
+      "cursor": 222,
+      "previous_crc": "f2169a78",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0064",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 3.688,
+      "crc": "c1ab69f6",
+      "cursor": 1022,
+      "previous_crc": "2b8869df",
+      "start": 0,
+      "samples": 32
+    },
+    {
+      "key": "clip0065",
+      "board": "Heltec",
+      "phase": "A",
+      "seconds": 3.735,
+      "crc": "85859c9c",
+      "cursor": 222,
+      "previous_crc": "964bc8aa",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0066",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 3.985,
+      "crc": "92ac3844",
+      "cursor": 477,
+      "previous_crc": "c1ab69f6",
+      "start": 0,
+      "samples": 223
+    },
+    {
+      "key": "clip0067",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 4.219,
+      "crc": "94dcda85",
+      "cursor": 222,
+      "previous_crc": "92ac3844",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0068",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 4.547,
+      "crc": "db822870",
+      "cursor": 1533,
+      "previous_crc": "94dcda85",
+      "start": 0,
+      "samples": 510
+    },
+    {
+      "key": "clip0069",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 4.688,
+      "crc": "fb0b02a8",
+      "cursor": 1021,
+      "previous_crc": "db822870",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0070",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 5.0,
+      "crc": "e6061fb8",
+      "cursor": 223,
+      "previous_crc": "fb0b02a8",
+      "start": 0,
+      "samples": 223
+    },
+    {
+      "key": "clip0071",
+      "board": "Heltec",
+      "phase": "A",
+      "seconds": 5.063,
+      "crc": "ff1bfe1d",
+      "cursor": 221,
+      "previous_crc": "85859c9c",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0072",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 5.297,
+      "crc": "cdae70db",
+      "cursor": 799,
+      "previous_crc": "e6061fb8",
+      "start": 0,
+      "samples": 32
+    },
+    {
+      "key": "clip0073",
+      "board": "Heltec-window",
+      "phase": "A",
+      "seconds": 5.344,
+      "crc": "6484167e",
+      "samples": 128
+    },
+    {
+      "key": "clip0074",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 5.5,
+      "crc": "604ce3d9",
+      "cursor": 221,
+      "previous_crc": "cdae70db",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0075",
+      "board": "Heltec",
+      "phase": "A",
+      "seconds": 5.547,
+      "crc": "43fa0c75",
+      "cursor": 221,
+      "previous_crc": "ff1bfe1d",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0076",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 5.782,
+      "crc": "71b2c633",
+      "cursor": 222,
+      "previous_crc": "604ce3d9",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0077",
+      "board": "Heltec",
+      "phase": "A",
+      "seconds": 5.844,
+      "crc": "885b36ef",
+      "cursor": 221,
+      "previous_crc": "43fa0c75",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0078",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 0.094,
+      "crc": "7e584d78",
+      "cursor": 222,
+      "previous_crc": "71b2c633",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0079",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 0.25,
+      "crc": "8a53b5c8",
+      "cursor": 221,
+      "previous_crc": "7e584d78",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0080",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 0.391,
+      "crc": "cba4827e",
+      "cursor": 221,
+      "previous_crc": "8a53b5c8",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0081",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 0.547,
+      "crc": "782a6a88",
+      "cursor": 221,
+      "previous_crc": "cba4827e",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0082",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 0.766,
+      "crc": "692fb2e9",
+      "cursor": 221,
+      "previous_crc": "782a6a88",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0083",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 0.922,
+      "crc": "96ff5ad8",
+      "cursor": 222,
+      "previous_crc": "692fb2e9",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0084",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 1.078,
+      "crc": "86266030",
+      "cursor": 222,
+      "previous_crc": "96ff5ad8",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0085",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 1.219,
+      "crc": "2cbb922a",
+      "cursor": 221,
+      "previous_crc": "86266030",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0086",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 1.719,
+      "crc": "afe817ca",
+      "cursor": 221,
+      "previous_crc": "2cbb922a",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0087",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 2.188,
+      "crc": "2c26e8f0",
+      "cursor": 222,
+      "previous_crc": "afe817ca",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0088",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 2.344,
+      "crc": "48d3cbe0",
+      "cursor": 222,
+      "previous_crc": "2c26e8f0",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0089",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 2.485,
+      "crc": "45ce8c06",
+      "cursor": 222,
+      "previous_crc": "48d3cbe0",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0090",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 2.657,
+      "crc": "9884b7d3",
+      "cursor": 221,
+      "previous_crc": "45ce8c06",
+      "start": 0,
+      "samples": 221
+    },
+    {
+      "key": "clip0091",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 2.813,
+      "crc": "bef2305e",
+      "cursor": 222,
+      "previous_crc": "9884b7d3",
+      "start": 0,
+      "samples": 222
+    },
+    {
+      "key": "clip0092",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 2.969,
+      "crc": "ab465c69",
+      "cursor": 222,
+      "previous_crc": "bef2305e",
+      "start": 0,
+      "samples": 222
+    }
+  ],
+  "read_errors": [
+    {
+      "phase": "B",
+      "board": "XIAO",
+      "seconds": 1.422,
+      "error": "Unexpected ring layout"
+    },
+    {
+      "phase": "B",
+      "board": "Heltec",
+      "seconds": 4.687,
+      "error": "Heltec full-ring read returned FULLEND read-error"
+    },
+    {
+      "phase": "B",
+      "board": "XIAO",
+      "seconds": 4.719,
+      "error": "Unexpected ring layout"
+    }
+  ]
+}

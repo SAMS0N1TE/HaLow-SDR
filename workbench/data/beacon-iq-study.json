@@ -1,0 +1,1709 @@
+{
+  "beacon_center_hz": 914500000,
+  "iq_columns": [
+    "I",
+    "Q"
+  ],
+  "samples": [
+    {
+      "condition": "Before beacon",
+      "center_hz": 914500000,
+      "device_ms": 58333,
+      "noise_dbm": -100,
+      "stf": 2131,
+      "ltf": 342,
+      "psdu": 186
+    },
+    {
+      "condition": "Before beacon",
+      "center_hz": 914500000,
+      "device_ms": 59244,
+      "noise_dbm": -100,
+      "stf": 2225,
+      "ltf": 345,
+      "psdu": 186
+    },
+    {
+      "condition": "Before beacon",
+      "center_hz": 914500000,
+      "device_ms": 60144,
+      "noise_dbm": -100,
+      "stf": 2317,
+      "ltf": 348,
+      "psdu": 186
+    },
+    {
+      "condition": "Before beacon",
+      "center_hz": 914500000,
+      "device_ms": 61044,
+      "noise_dbm": -100,
+      "stf": 2398,
+      "ltf": 352,
+      "psdu": 186
+    },
+    {
+      "condition": "Before beacon",
+      "center_hz": 914500000,
+      "device_ms": 61944,
+      "noise_dbm": -100,
+      "stf": 2502,
+      "ltf": 353,
+      "psdu": 186
+    },
+    {
+      "condition": "Before beacon",
+      "center_hz": 914500000,
+      "device_ms": 62843,
+      "noise_dbm": -100,
+      "stf": 2591,
+      "ltf": 356,
+      "psdu": 186
+    },
+    {
+      "condition": "Before beacon",
+      "center_hz": 914500000,
+      "device_ms": 63753,
+      "noise_dbm": -100,
+      "stf": 2661,
+      "ltf": 357,
+      "psdu": 186
+    },
+    {
+      "condition": "Before beacon",
+      "center_hz": 914500000,
+      "device_ms": 64653,
+      "noise_dbm": -100,
+      "stf": 2727,
+      "ltf": 360,
+      "psdu": 186
+    },
+    {
+      "condition": "Before beacon",
+      "center_hz": 914500000,
+      "device_ms": 65553,
+      "noise_dbm": -100,
+      "stf": 2809,
+      "ltf": 364,
+      "psdu": 186
+    },
+    {
+      "condition": "Before beacon",
+      "center_hz": 914500000,
+      "device_ms": 66453,
+      "noise_dbm": -100,
+      "stf": 2903,
+      "ltf": 365,
+      "psdu": 186
+    },
+    {
+      "condition": "Before beacon",
+      "center_hz": 914500000,
+      "device_ms": 67353,
+      "noise_dbm": -100,
+      "stf": 3000,
+      "ltf": 368,
+      "psdu": 186
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 74573,
+      "noise_dbm": -102,
+      "stf": 3646,
+      "ltf": 429,
+      "psdu": 225
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 75472,
+      "noise_dbm": -102,
+      "stf": 3728,
+      "ltf": 439,
+      "psdu": 231
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 76373,
+      "noise_dbm": -102,
+      "stf": 3798,
+      "ltf": 449,
+      "psdu": 238
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 77273,
+      "noise_dbm": -102,
+      "stf": 3888,
+      "ltf": 457,
+      "psdu": 245
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 78173,
+      "noise_dbm": -102,
+      "stf": 3957,
+      "ltf": 467,
+      "psdu": 251
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 79074,
+      "noise_dbm": -102,
+      "stf": 4043,
+      "ltf": 477,
+      "psdu": 258
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 79972,
+      "noise_dbm": -102,
+      "stf": 4141,
+      "ltf": 488,
+      "psdu": 266
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 80873,
+      "noise_dbm": -102,
+      "stf": 4216,
+      "ltf": 494,
+      "psdu": 270
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 81773,
+      "noise_dbm": -102,
+      "stf": 4332,
+      "ltf": 506,
+      "psdu": 279
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914250000,
+      "device_ms": 82673,
+      "noise_dbm": -74,
+      "stf": 4403,
+      "ltf": 510,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914250000,
+      "device_ms": 83573,
+      "noise_dbm": -73,
+      "stf": 4441,
+      "ltf": 511,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914250000,
+      "device_ms": 84473,
+      "noise_dbm": -76,
+      "stf": 4496,
+      "ltf": 514,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914250000,
+      "device_ms": 85373,
+      "noise_dbm": -102,
+      "stf": 4550,
+      "ltf": 517,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914250000,
+      "device_ms": 86273,
+      "noise_dbm": -102,
+      "stf": 4608,
+      "ltf": 519,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914250000,
+      "device_ms": 87173,
+      "noise_dbm": -73,
+      "stf": 4638,
+      "ltf": 520,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914250000,
+      "device_ms": 88073,
+      "noise_dbm": -84,
+      "stf": 4649,
+      "ltf": 521,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914250000,
+      "device_ms": 88973,
+      "noise_dbm": -73,
+      "stf": 4723,
+      "ltf": 526,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914250000,
+      "device_ms": 89873,
+      "noise_dbm": -102,
+      "stf": 4775,
+      "ltf": 530,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914250000,
+      "device_ms": 90773,
+      "noise_dbm": -102,
+      "stf": 4863,
+      "ltf": 534,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914250000,
+      "device_ms": 91673,
+      "noise_dbm": -71,
+      "stf": 4918,
+      "ltf": 534,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914250000,
+      "device_ms": 92573,
+      "noise_dbm": -102,
+      "stf": 4943,
+      "ltf": 535,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914250000,
+      "device_ms": 93473,
+      "noise_dbm": -70,
+      "stf": 4969,
+      "ltf": 536,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914750000,
+      "device_ms": 94383,
+      "noise_dbm": -102,
+      "stf": 5034,
+      "ltf": 540,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914750000,
+      "device_ms": 95283,
+      "noise_dbm": -102,
+      "stf": 5125,
+      "ltf": 544,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914750000,
+      "device_ms": 96183,
+      "noise_dbm": -71,
+      "stf": 5156,
+      "ltf": 544,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914750000,
+      "device_ms": 97083,
+      "noise_dbm": -94,
+      "stf": 5223,
+      "ltf": 545,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914750000,
+      "device_ms": 97983,
+      "noise_dbm": -102,
+      "stf": 5279,
+      "ltf": 545,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914750000,
+      "device_ms": 98883,
+      "noise_dbm": -102,
+      "stf": 5335,
+      "ltf": 546,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914750000,
+      "device_ms": 99783,
+      "noise_dbm": -102,
+      "stf": 5368,
+      "ltf": 547,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914750000,
+      "device_ms": 100683,
+      "noise_dbm": -71,
+      "stf": 5414,
+      "ltf": 548,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914750000,
+      "device_ms": 101583,
+      "noise_dbm": -77,
+      "stf": 5454,
+      "ltf": 550,
+      "psdu": 282
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914750000,
+      "device_ms": 102483,
+      "noise_dbm": -102,
+      "stf": 5535,
+      "ltf": 555,
+      "psdu": 283
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914750000,
+      "device_ms": 103383,
+      "noise_dbm": -102,
+      "stf": 5567,
+      "ltf": 557,
+      "psdu": 283
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914750000,
+      "device_ms": 104283,
+      "noise_dbm": -71,
+      "stf": 5628,
+      "ltf": 560,
+      "psdu": 283
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914750000,
+      "device_ms": 105183,
+      "noise_dbm": -102,
+      "stf": 5663,
+      "ltf": 561,
+      "psdu": 283
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 106983,
+      "noise_dbm": -100,
+      "stf": 5778,
+      "ltf": 570,
+      "psdu": 288
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 107883,
+      "noise_dbm": -100,
+      "stf": 5837,
+      "ltf": 579,
+      "psdu": 295
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 108783,
+      "noise_dbm": -100,
+      "stf": 5903,
+      "ltf": 587,
+      "psdu": 302
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 109693,
+      "noise_dbm": -72,
+      "stf": 5991,
+      "ltf": 598,
+      "psdu": 310
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 110592,
+      "noise_dbm": -100,
+      "stf": 6095,
+      "ltf": 608,
+      "psdu": 318
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 111493,
+      "noise_dbm": -100,
+      "stf": 6159,
+      "ltf": 615,
+      "psdu": 324
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 112393,
+      "noise_dbm": -100,
+      "stf": 6222,
+      "ltf": 623,
+      "psdu": 331
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 113293,
+      "noise_dbm": -100,
+      "stf": 6317,
+      "ltf": 637,
+      "psdu": 340
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 114194,
+      "noise_dbm": -100,
+      "stf": 6391,
+      "ltf": 645,
+      "psdu": 347
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 115092,
+      "noise_dbm": -71,
+      "stf": 6459,
+      "ltf": 655,
+      "psdu": 354
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 115993,
+      "noise_dbm": -100,
+      "stf": 6531,
+      "ltf": 665,
+      "psdu": 362
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 116893,
+      "noise_dbm": -100,
+      "stf": 6608,
+      "ltf": 674,
+      "psdu": 370
+    },
+    {
+      "condition": "XIAO beacon",
+      "center_hz": 914500000,
+      "device_ms": 117793,
+      "noise_dbm": -100,
+      "stf": 6716,
+      "ltf": 688,
+      "psdu": 378
+    },
+    {
+      "condition": "After beacon",
+      "center_hz": 914500000,
+      "device_ms": 118703,
+      "noise_dbm": -102,
+      "stf": 6811,
+      "ltf": 696,
+      "psdu": 384
+    },
+    {
+      "condition": "After beacon",
+      "center_hz": 914500000,
+      "device_ms": 119603,
+      "noise_dbm": -102,
+      "stf": 6918,
+      "ltf": 701,
+      "psdu": 384
+    },
+    {
+      "condition": "After beacon",
+      "center_hz": 914500000,
+      "device_ms": 120503,
+      "noise_dbm": -102,
+      "stf": 7006,
+      "ltf": 703,
+      "psdu": 384
+    },
+    {
+      "condition": "After beacon",
+      "center_hz": 914500000,
+      "device_ms": 121403,
+      "noise_dbm": -102,
+      "stf": 7099,
+      "ltf": 709,
+      "psdu": 384
+    },
+    {
+      "condition": "After beacon",
+      "center_hz": 914500000,
+      "device_ms": 122303,
+      "noise_dbm": -102,
+      "stf": 7189,
+      "ltf": 713,
+      "psdu": 384
+    },
+    {
+      "condition": "After beacon",
+      "center_hz": 914500000,
+      "device_ms": 123203,
+      "noise_dbm": -102,
+      "stf": 7280,
+      "ltf": 719,
+      "psdu": 384
+    },
+    {
+      "condition": "After beacon",
+      "center_hz": 914500000,
+      "device_ms": 124103,
+      "noise_dbm": -102,
+      "stf": 7372,
+      "ltf": 723,
+      "psdu": 384
+    },
+    {
+      "condition": "After beacon",
+      "center_hz": 914500000,
+      "device_ms": 125003,
+      "noise_dbm": -102,
+      "stf": 7456,
+      "ltf": 727,
+      "psdu": 384
+    },
+    {
+      "condition": "After beacon",
+      "center_hz": 914500000,
+      "device_ms": 125903,
+      "noise_dbm": -102,
+      "stf": 7547,
+      "ltf": 731,
+      "psdu": 384
+    },
+    {
+      "condition": "After beacon",
+      "center_hz": 914500000,
+      "device_ms": 126803,
+      "noise_dbm": -102,
+      "stf": 7634,
+      "ltf": 733,
+      "psdu": 384
+    },
+    {
+      "condition": "After beacon",
+      "center_hz": 914500000,
+      "device_ms": 127703,
+      "noise_dbm": -102,
+      "stf": 7714,
+      "ltf": 738,
+      "psdu": 384
+    }
+  ],
+  "windows": [
+    {
+      "device_ms": 61062,
+      "center_hz": 914500000,
+      "bandwidth_mhz": 1,
+      "crc32": "2f16936e",
+      "peak_bin": 0,
+      "peak_cycles_per_sample": 0.0,
+      "dc_removed_peak_bin": -18,
+      "mean_power_fraction": 0.114874,
+      "rms_counts": 109.52,
+      "dc_i_counts": 21.66,
+      "dc_q_counts": 30.15,
+      "iq_iq16": [
+        [
+          154,
+          -30
+        ],
+        [
+          107,
+          62
+        ],
+        [
+          42,
+          87
+        ],
+        [
+          143,
+          56
+        ],
+        [
+          -3,
+          -108
+        ],
+        [
+          73,
+          -31
+        ],
+        [
+          -77,
+          22
+        ],
+        [
+          68,
+          -17
+        ],
+        [
+          26,
+          61
+        ],
+        [
+          -83,
+          32
+        ],
+        [
+          72,
+          68
+        ],
+        [
+          -47,
+          39
+        ],
+        [
+          -102,
+          -22
+        ],
+        [
+          -83,
+          58
+        ],
+        [
+          -123,
+          -33
+        ],
+        [
+          -148,
+          -41
+        ],
+        [
+          -60,
+          -73
+        ],
+        [
+          -104,
+          63
+        ],
+        [
+          -2,
+          35
+        ],
+        [
+          -86,
+          128
+        ],
+        [
+          -65,
+          26
+        ],
+        [
+          87,
+          -62
+        ],
+        [
+          -29,
+          189
+        ],
+        [
+          -48,
+          42
+        ],
+        [
+          47,
+          46
+        ],
+        [
+          25,
+          77
+        ],
+        [
+          -129,
+          -43
+        ],
+        [
+          82,
+          136
+        ],
+        [
+          207,
+          100
+        ],
+        [
+          187,
+          -104
+        ],
+        [
+          47,
+          6
+        ],
+        [
+          59,
+          -14
+        ],
+        [
+          -31,
+          5
+        ],
+        [
+          46,
+          19
+        ],
+        [
+          81,
+          -104
+        ],
+        [
+          48,
+          -31
+        ],
+        [
+          102,
+          89
+        ],
+        [
+          42,
+          7
+        ],
+        [
+          -23,
+          29
+        ],
+        [
+          -65,
+          20
+        ],
+        [
+          -60,
+          -83
+        ],
+        [
+          -70,
+          -72
+        ],
+        [
+          140,
+          66
+        ],
+        [
+          145,
+          134
+        ],
+        [
+          7,
+          -42
+        ],
+        [
+          51,
+          -25
+        ],
+        [
+          -110,
+          41
+        ],
+        [
+          -66,
+          36
+        ],
+        [
+          -66,
+          166
+        ],
+        [
+          -62,
+          32
+        ],
+        [
+          67,
+          51
+        ],
+        [
+          79,
+          6
+        ],
+        [
+          63,
+          99
+        ],
+        [
+          11,
+          179
+        ],
+        [
+          -69,
+          31
+        ],
+        [
+          0,
+          -58
+        ],
+        [
+          193,
+          86
+        ],
+        [
+          138,
+          0
+        ],
+        [
+          32,
+          -107
+        ],
+        [
+          -8,
+          -58
+        ],
+        [
+          -111,
+          22
+        ],
+        [
+          -32,
+          132
+        ],
+        [
+          -3,
+          7
+        ],
+        [
+          43,
+          73
+        ],
+        [
+          42,
+          4
+        ],
+        [
+          41,
+          75
+        ],
+        [
+          -138,
+          -43
+        ],
+        [
+          10,
+          -19
+        ],
+        [
+          19,
+          86
+        ],
+        [
+          -2,
+          47
+        ],
+        [
+          101,
+          224
+        ],
+        [
+          120,
+          63
+        ],
+        [
+          8,
+          66
+        ],
+        [
+          23,
+          48
+        ],
+        [
+          -59,
+          4
+        ],
+        [
+          15,
+          -56
+        ],
+        [
+          8,
+          87
+        ],
+        [
+          -132,
+          136
+        ],
+        [
+          35,
+          62
+        ],
+        [
+          76,
+          15
+        ],
+        [
+          -51,
+          -8
+        ],
+        [
+          -2,
+          -65
+        ],
+        [
+          -2,
+          66
+        ],
+        [
+          108,
+          154
+        ],
+        [
+          158,
+          125
+        ],
+        [
+          -86,
+          110
+        ],
+        [
+          60,
+          5
+        ],
+        [
+          -13,
+          31
+        ],
+        [
+          11,
+          32
+        ],
+        [
+          96,
+          41
+        ],
+        [
+          -12,
+          -45
+        ],
+        [
+          27,
+          112
+        ],
+        [
+          20,
+          91
+        ],
+        [
+          95,
+          -40
+        ],
+        [
+          8,
+          -73
+        ],
+        [
+          144,
+          46
+        ],
+        [
+          45,
+          113
+        ],
+        [
+          47,
+          28
+        ],
+        [
+          25,
+          -13
+        ],
+        [
+          62,
+          140
+        ],
+        [
+          94,
+          41
+        ],
+        [
+          91,
+          99
+        ],
+        [
+          8,
+          122
+        ],
+        [
+          77,
+          -41
+        ],
+        [
+          122,
+          115
+        ],
+        [
+          38,
+          83
+        ],
+        [
+          11,
+          -13
+        ],
+        [
+          41,
+          -14
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          -16,
+          -69
+        ],
+        [
+          14,
+          19
+        ],
+        [
+          26,
+          92
+        ],
+        [
+          37,
+          48
+        ],
+        [
+          23,
+          -50
+        ],
+        [
+          92,
+          -36
+        ],
+        [
+          105,
+          0
+        ],
+        [
+          2,
+          -76
+        ],
+        [
+          31,
+          -69
+        ],
+        [
+          -46,
+          182
+        ],
+        [
+          -26,
+          217
+        ],
+        [
+          -2,
+          -31
+        ],
+        [
+          86,
+          53
+        ],
+        [
+          55,
+          -75
+        ],
+        [
+          144,
+          -23
+        ],
+        [
+          70,
+          12
+        ],
+        [
+          55,
+          31
+        ],
+        [
+          -32,
+          13
+        ],
+        [
+          14,
+          76
+        ]
+      ],
+      "phy_stats_device_ms": 61044,
+      "phy_offset_raw": {
+        "0x3017": 2577,
+        "0x3018": -5570,
+        "0x3019": 0
+      },
+      "condition": "Before beacon"
+    },
+    {
+      "device_ms": 78191,
+      "center_hz": 914500000,
+      "bandwidth_mhz": 1,
+      "crc32": "22a7980a",
+      "peak_bin": 0,
+      "peak_cycles_per_sample": 0.0,
+      "dc_removed_peak_bin": 23,
+      "mean_power_fraction": 0.080616,
+      "rms_counts": 179.15,
+      "dc_i_counts": 20.88,
+      "dc_q_counts": 46.38,
+      "iq_iq16": [
+        [
+          -107,
+          86
+        ],
+        [
+          104,
+          4
+        ],
+        [
+          292,
+          207
+        ],
+        [
+          87,
+          -110
+        ],
+        [
+          216,
+          1
+        ],
+        [
+          -147,
+          195
+        ],
+        [
+          -63,
+          37
+        ],
+        [
+          0,
+          74
+        ],
+        [
+          15,
+          183
+        ],
+        [
+          38,
+          81
+        ],
+        [
+          41,
+          62
+        ],
+        [
+          189,
+          186
+        ],
+        [
+          -124,
+          3
+        ],
+        [
+          -35,
+          -204
+        ],
+        [
+          160,
+          -95
+        ],
+        [
+          -104,
+          96
+        ],
+        [
+          96,
+          84
+        ],
+        [
+          -1,
+          -13
+        ],
+        [
+          282,
+          -2
+        ],
+        [
+          105,
+          76
+        ],
+        [
+          20,
+          12
+        ],
+        [
+          100,
+          -57
+        ],
+        [
+          8,
+          -21
+        ],
+        [
+          184,
+          -74
+        ],
+        [
+          338,
+          -12
+        ],
+        [
+          19,
+          -67
+        ],
+        [
+          56,
+          -9
+        ],
+        [
+          331,
+          -172
+        ],
+        [
+          122,
+          -169
+        ],
+        [
+          -83,
+          -66
+        ],
+        [
+          222,
+          -235
+        ],
+        [
+          -14,
+          90
+        ],
+        [
+          164,
+          72
+        ],
+        [
+          81,
+          102
+        ],
+        [
+          93,
+          -41
+        ],
+        [
+          -1,
+          -33
+        ],
+        [
+          -73,
+          51
+        ],
+        [
+          177,
+          26
+        ],
+        [
+          -172,
+          -16
+        ],
+        [
+          -120,
+          7
+        ],
+        [
+          390,
+          171
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          34,
+          47
+        ],
+        [
+          -48,
+          29
+        ],
+        [
+          -121,
+          95
+        ],
+        [
+          -41,
+          134
+        ],
+        [
+          32,
+          285
+        ],
+        [
+          -11,
+          102
+        ],
+        [
+          62,
+          93
+        ],
+        [
+          43,
+          92
+        ],
+        [
+          99,
+          64
+        ],
+        [
+          70,
+          63
+        ],
+        [
+          -35,
+          124
+        ],
+        [
+          18,
+          56
+        ],
+        [
+          7,
+          -13
+        ],
+        [
+          -2,
+          138
+        ],
+        [
+          169,
+          -116
+        ],
+        [
+          303,
+          37
+        ],
+        [
+          141,
+          217
+        ],
+        [
+          -286,
+          241
+        ],
+        [
+          -261,
+          31
+        ],
+        [
+          111,
+          -264
+        ],
+        [
+          207,
+          35
+        ],
+        [
+          89,
+          19
+        ],
+        [
+          -273,
+          324
+        ],
+        [
+          -188,
+          -26
+        ],
+        [
+          -290,
+          10
+        ],
+        [
+          -90,
+          153
+        ],
+        [
+          -187,
+          237
+        ],
+        [
+          124,
+          30
+        ],
+        [
+          -34,
+          69
+        ],
+        [
+          76,
+          -44
+        ],
+        [
+          27,
+          117
+        ],
+        [
+          93,
+          50
+        ],
+        [
+          19,
+          165
+        ],
+        [
+          -101,
+          318
+        ],
+        [
+          220,
+          314
+        ],
+        [
+          36,
+          257
+        ],
+        [
+          -299,
+          -24
+        ],
+        [
+          142,
+          172
+        ],
+        [
+          31,
+          -26
+        ],
+        [
+          83,
+          -4
+        ],
+        [
+          -67,
+          -95
+        ],
+        [
+          -21,
+          -62
+        ],
+        [
+          -24,
+          96
+        ],
+        [
+          9,
+          96
+        ],
+        [
+          -22,
+          133
+        ],
+        [
+          -59,
+          34
+        ],
+        [
+          -24,
+          -42
+        ],
+        [
+          -131,
+          170
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          119,
+          83
+        ],
+        [
+          75,
+          146
+        ],
+        [
+          70,
+          -62
+        ],
+        [
+          -16,
+          51
+        ],
+        [
+          -111,
+          15
+        ],
+        [
+          113,
+          -46
+        ],
+        [
+          122,
+          153
+        ],
+        [
+          -86,
+          -71
+        ],
+        [
+          -37,
+          124
+        ],
+        [
+          -30,
+          69
+        ],
+        [
+          -46,
+          45
+        ],
+        [
+          92,
+          -12
+        ],
+        [
+          97,
+          -48
+        ],
+        [
+          82,
+          138
+        ],
+        [
+          -155,
+          50
+        ],
+        [
+          -13,
+          -11
+        ],
+        [
+          57,
+          69
+        ],
+        [
+          -12,
+          93
+        ],
+        [
+          0,
+          156
+        ],
+        [
+          19,
+          154
+        ],
+        [
+          -29,
+          30
+        ],
+        [
+          27,
+          109
+        ],
+        [
+          89,
+          11
+        ],
+        [
+          91,
+          51
+        ],
+        [
+          -116,
+          48
+        ],
+        [
+          39,
+          -206
+        ],
+        [
+          10,
+          -9
+        ],
+        [
+          -42,
+          -6
+        ],
+        [
+          53,
+          214
+        ],
+        [
+          -30,
+          -137
+        ],
+        [
+          154,
+          -15
+        ],
+        [
+          220,
+          166
+        ],
+        [
+          -28,
+          52
+        ],
+        [
+          -176,
+          136
+        ],
+        [
+          -145,
+          -63
+        ],
+        [
+          -63,
+          208
+        ],
+        [
+          -257,
+          -210
+        ]
+      ],
+      "phy_stats_device_ms": 78173,
+      "phy_offset_raw": {
+        "0x3017": 167,
+        "0x3018": 50,
+        "0x3019": 0
+      },
+      "condition": "XIAO beacon"
+    }
+  ]
+}

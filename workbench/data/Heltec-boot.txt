@@ -1,0 +1,10 @@
+I (5164) Morse Micro HaLow NetIF: -----------------------------------
+I (5164) Morse Micro HaLow NetIF:   BCF API version:         12.1.0
+I (5164) Morse Micro HaLow NetIF:   BCF build version:       a49f6ff 17ee8d5
+I (5164) Morse Micro HaLow NetIF:   BCF board description:   mf08551
+I (5164) Morse Micro HaLow NetIF:   Morselib version:        2.12.3
+I (5164) Morse Micro HaLow NetIF:   Morse firmware version:  1.17.9
+I (5164) Morse Micro HaLow NetIF:   Morse chip ID:           0x0406
+I (5164) Morse Micro HaLow NetIF: -----------------------------------
+HC medium evaluation 0 reply bytes 16
+NATIVE 0 5003 915000000 1 -100 3 1 0 0 -1 -1 0 00000000 0

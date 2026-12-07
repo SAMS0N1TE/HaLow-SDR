@@ -1,0 +1,136 @@
+{
+  "initial": [
+    {
+      "center_hz": 915000000,
+      "bandwidth_mhz": 1,
+      "time": 1795631315.9019387
+    },
+    {
+      "center_hz": 915000000,
+      "bandwidth_mhz": 1,
+      "time": 1795631315.9679072
+    }
+  ],
+  "visits": [
+    {
+      "index": 0,
+      "hz": 935700000,
+      "bw": 1,
+      "phase": "fit",
+      "error": "Capture timed out or no fresh ring was available"
+    },
+    {
+      "index": 1,
+      "hz": 936100000,
+      "bw": 2,
+      "phase": "fit",
+      "file": "ring-01.json",
+      "changed": 377,
+      "crc": "0419e6c1",
+      "windows": 2,
+      "peak_bin": -10
+    },
+    {
+      "index": 2,
+      "hz": 935800000,
+      "bw": 1,
+      "phase": "fit",
+      "error": "Capture timed out or no fresh ring was available"
+    },
+    {
+      "index": 3,
+      "hz": 936000000,
+      "bw": 2,
+      "phase": "fit",
+      "error": "Capture timed out or no fresh ring was available"
+    },
+    {
+      "index": 4,
+      "hz": 936100000,
+      "bw": 1,
+      "phase": "fit",
+      "file": "ring-04.json",
+      "changed": 221,
+      "crc": "f492217d",
+      "windows": 1,
+      "peak_bin": -27
+    },
+    {
+      "index": 5,
+      "hz": 935700000,
+      "bw": 2,
+      "phase": "fit",
+      "file": "ring-05.json",
+      "changed": 377,
+      "crc": "521598dc",
+      "windows": 2,
+      "peak_bin": 12
+    },
+    {
+      "index": 6,
+      "hz": 936000000,
+      "bw": 1,
+      "phase": "fit",
+      "error": "Capture timed out or no fresh ring was available"
+    },
+    {
+      "index": 7,
+      "hz": 935800000,
+      "bw": 2,
+      "phase": "fit",
+      "file": "ring-07.json",
+      "changed": 376,
+      "crc": "6b95feab",
+      "windows": 2,
+      "peak_bin": 7
+    },
+    {
+      "index": 8,
+      "hz": 935750000,
+      "bw": 1,
+      "phase": "holdout",
+      "file": "ring-08.json",
+      "changed": 222,
+      "crc": "e6aa53c5",
+      "windows": 1,
+      "peak_bin": 17
+    },
+    {
+      "index": 9,
+      "hz": 936050000,
+      "bw": 2,
+      "phase": "holdout",
+      "error": "Capture timed out or no fresh ring was available"
+    },
+    {
+      "index": 10,
+      "hz": 936050000,
+      "bw": 1,
+      "phase": "holdout",
+      "error": "Capture timed out or no fresh ring was available"
+    },
+    {
+      "index": 11,
+      "hz": 935750000,
+      "bw": 2,
+      "phase": "holdout",
+      "file": "ring-11.json",
+      "changed": 378,
+      "crc": "429813e4",
+      "windows": 2,
+      "peak_bin": 11
+    }
+  ],
+  "final": [
+    {
+      "center_hz": 915000000,
+      "bandwidth_mhz": 1,
+      "time": 1795631496.9716377
+    },
+    {
+      "center_hz": 915000000,
+      "bandwidth_mhz": 1,
+      "time": 1795631496.999676
+    }
+  ]
+}

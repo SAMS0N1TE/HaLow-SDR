@@ -1,0 +1,114 @@
+{
+  "xiao-known-tone": {
+    "rate_hz": 2000000,
+    "center_hz": 915000000,
+    "source": "xiao-known-tone.json",
+    "crc32": "64efb00b",
+    "eligible_spans": [
+      [
+        0,
+        439
+      ],
+      [
+        439,
+        1800
+      ]
+    ],
+    "selected_part": 1,
+    "memory_start": 439,
+    "samples": 1361,
+    "duration_us": 680.5,
+    "fft_peak_hz": -194580.1
+  },
+  "ring-08": {
+    "rate_hz": 1000000,
+    "center_hz": 935750000,
+    "source": "ring-08.json",
+    "crc32": "e6aa53c5",
+    "eligible_spans": [
+      [
+        0,
+        222
+      ]
+    ],
+    "selected_part": 0,
+    "memory_start": 0,
+    "samples": 222,
+    "duration_us": 222.0,
+    "fft_peak_hz": 131805.4
+  },
+  "wh51_reference": [
+    {
+      "reference": "wh51_00c50f_915M_1000k.cu8",
+      "frames": [
+        {
+          "sync_sample": 252068,
+          "sensor_id": "00c50f",
+          "symbol_us": 58,
+          "invert": false,
+          "mid_hz": -2960.1828193335664,
+          "moisture_percent": 80,
+          "battery_mv": 1300,
+          "adc": 351,
+          "frame_hex": "5100c50f0d7f50f95fffffff4ca2",
+          "crc_ok": true,
+          "checksum_ok": true
+        },
+        {
+          "sync_sample": 302078,
+          "sensor_id": "00c50f",
+          "symbol_us": 58,
+          "invert": false,
+          "mid_hz": -6418.596502618288,
+          "moisture_percent": 80,
+          "battery_mv": 1300,
+          "adc": 351,
+          "frame_hex": "5100c50f0d7f50f95fffffff4ca2",
+          "crc_ok": true,
+          "checksum_ok": true
+        }
+      ],
+      "aligned_fragment_bits": [
+        {
+          "1800": "0101000100000000110001010000111",
+          "900": "010100010000000",
+          "222": "010"
+        },
+        {
+          "1800": "0101000100000000110001010000111",
+          "900": "010100010000000",
+          "222": "010"
+        }
+      ]
+    },
+    {
+      "reference": "wh51_0d69ae_915M_1000k.cu8",
+      "frames": [
+        {
+          "sync_sample": 302122,
+          "sensor_id": "0d69ae",
+          "symbol_us": 58,
+          "invert": false,
+          "mid_hz": -8923.204813988026,
+          "moisture_percent": 41,
+          "battery_mv": 1500,
+          "adc": 227,
+          "frame_hex": "510d69ae0f7f29f8e3ffffff2c30",
+          "crc_ok": true,
+          "checksum_ok": true
+        }
+      ],
+      "aligned_fragment_bits": [
+        {
+          "1800": "0101000100001101011010011010111",
+          "900": "010100010000110",
+          "222": "010"
+        }
+      ]
+    }
+  ],
+  "ook_synthetic_pulse_us": [
+    20.0,
+    15.0
+  ]
+}

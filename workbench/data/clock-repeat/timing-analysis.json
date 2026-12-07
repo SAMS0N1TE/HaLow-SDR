@@ -1,0 +1,1841 @@
+{
+  "clock": {
+    "1": {
+      "traces": 30,
+      "observed_s": 16.301626,
+      "max_cursor": 59418,
+      "consistent_segments": 12,
+      "whole_ramp_median_words_per_us": 0.971499710995503,
+      "steady_bursts": 24,
+      "steady_median_msps": 1.0,
+      "steady_min_msps": 0.9962658700522778,
+      "steady_max_msps": 1.000466926070039
+    },
+    "2": {
+      "traces": 25,
+      "observed_s": 13.388236,
+      "max_cursor": 63578,
+      "consistent_segments": 14,
+      "whole_ramp_median_words_per_us": 1.9339430106211783,
+      "steady_bursts": 23,
+      "steady_median_msps": 1.9996265870052279,
+      "steady_min_msps": 1.9915966386554622,
+      "steady_max_msps": 2.000373482726424
+    }
+  },
+  "segments": [
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "014-clock.json.gz",
+      "first": 159,
+      "last": 166,
+      "points": 8,
+      "span_us": 3216,
+      "advance": 3537,
+      "fit_words_per_us": 0.9669867782985929,
+      "lower": 0.8577148958889482,
+      "upper": 1.099813432835821,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "014-clock.json.gz",
+      "first": 351,
+      "last": 358,
+      "points": 8,
+      "span_us": 3216,
+      "advance": 3672,
+      "fit_words_per_us": 0.9880056416648596,
+      "lower": 0.8577148958889482,
+      "upper": 1.1417910447761195,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "014-clock.json.gz",
+      "first": 540,
+      "last": 547,
+      "points": 8,
+      "span_us": 3215,
+      "advance": 3552,
+      "fit_words_per_us": 0.9694989106753582,
+      "lower": 0.8574859887910328,
+      "upper": 1.1048211508553654,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "016-clock.json.gz",
+      "first": 179,
+      "last": 186,
+      "points": 8,
+      "span_us": 3216,
+      "advance": 3633,
+      "fit_words_per_us": 0.9820586580226294,
+      "lower": 0.8577148958889482,
+      "upper": 1.1296641791044777,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "016-clock.json.gz",
+      "first": 372,
+      "last": 379,
+      "points": 8,
+      "span_us": 3215,
+      "advance": 3592,
+      "fit_words_per_us": 0.7998115908348732,
+      "lower": 0.8577148958889482,
+      "upper": 1.117262830482115,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "022-clock.json.gz",
+      "first": 104,
+      "last": 111,
+      "points": 8,
+      "span_us": 3215,
+      "advance": 7039,
+      "fit_words_per_us": 1.9288881998915874,
+      "lower": 1.7154297917778965,
+      "upper": 2.1894245723172627,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "022-clock.json.gz",
+      "first": 305,
+      "last": 312,
+      "points": 8,
+      "span_us": 3215,
+      "advance": 7133,
+      "fit_words_per_us": 1.9433551198256858,
+      "lower": 1.715238857752869,
+      "upper": 2.2186625194401244,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "022-clock.json.gz",
+      "first": 506,
+      "last": 513,
+      "points": 8,
+      "span_us": 3215,
+      "advance": 7215,
+      "fit_words_per_us": 1.9561157796450372,
+      "lower": 1.715238857752869,
+      "upper": 2.244167962674961,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "022-clock.json.gz",
+      "first": 707,
+      "last": 714,
+      "points": 8,
+      "span_us": 3215,
+      "advance": 7317,
+      "fit_words_per_us": 1.9720300845805965,
+      "lower": 1.7154297917778965,
+      "upper": 2.2758942457231726,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "028-clock.json.gz",
+      "first": 269,
+      "last": 276,
+      "points": 8,
+      "span_us": 3216,
+      "advance": 7294,
+      "fit_words_per_us": 1.8298430845710625,
+      "lower": 1.6671855541718554,
+      "upper": 2.2680348258706466,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "028-clock.json.gz",
+      "first": 672,
+      "last": 679,
+      "points": 8,
+      "span_us": 3216,
+      "advance": 7029,
+      "fit_words_per_us": 1.9271207069783427,
+      "lower": 1.715696743192739,
+      "upper": 2.185634328358209,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "035-clock.json.gz",
+      "first": 700,
+      "last": 707,
+      "points": 8,
+      "span_us": 3216,
+      "advance": 3633,
+      "fit_words_per_us": 0.9819964070115006,
+      "lower": 0.8577528689618361,
+      "upper": 1.1296641791044777,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "037-clock.json.gz",
+      "first": 491,
+      "last": 498,
+      "points": 8,
+      "span_us": 3215,
+      "advance": 3703,
+      "fit_words_per_us": 0.9228906555162198,
+      "lower": 0.8457020822210358,
+      "upper": 1.1517884914463452,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "037-clock.json.gz",
+      "first": 631,
+      "last": 638,
+      "points": 8,
+      "span_us": 3215,
+      "advance": 3584,
+      "fit_words_per_us": 0.9745299320563685,
+      "lower": 0.8579818473037907,
+      "upper": 1.1147744945567652,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "039-clock.json.gz",
+      "first": 436,
+      "last": 443,
+      "points": 8,
+      "span_us": 3215,
+      "advance": 3625,
+      "fit_words_per_us": 0.9808389186523989,
+      "lower": 0.8577148958889482,
+      "upper": 1.1275272161741836,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "041-clock.json.gz",
+      "first": 355,
+      "last": 362,
+      "points": 8,
+      "span_us": 3215,
+      "advance": 3578,
+      "fit_words_per_us": 0.9735005113156479,
+      "lower": 0.8574859887910328,
+      "upper": 1.1129082426127528,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "043-clock.json.gz",
+      "first": 181,
+      "last": 188,
+      "points": 8,
+      "span_us": 3216,
+      "advance": 3537,
+      "fit_words_per_us": 0.9670463777821592,
+      "lower": 0.8574859887910328,
+      "upper": 1.099813432835821,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "043-clock.json.gz",
+      "first": 733,
+      "last": 741,
+      "points": 9,
+      "span_us": 3751,
+      "advance": 1280,
+      "fit_words_per_us": 0.2859625607144702,
+      "lower": 0.265725555324891,
+      "upper": 0.29197761194029853,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "045-clock.json.gz",
+      "first": 473,
+      "last": 480,
+      "points": 8,
+      "span_us": 3215,
+      "advance": 7294,
+      "fit_words_per_us": 1.8301913673131018,
+      "lower": 1.6680161943319838,
+      "upper": 2.268740279937792,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "045-clock.json.gz",
+      "first": 617,
+      "last": 624,
+      "points": 8,
+      "span_us": 3215,
+      "advance": 6984,
+      "fit_words_per_us": 1.9201680672268178,
+      "lower": 1.7149719775820655,
+      "upper": 2.1723172628304823,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "047-clock.json.gz",
+      "first": 490,
+      "last": 497,
+      "points": 8,
+      "span_us": 3215,
+      "advance": 7106,
+      "fit_words_per_us": 1.939153439153391,
+      "lower": 1.7149719775820655,
+      "upper": 2.2102643856920685,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "049-clock.json.gz",
+      "first": 387,
+      "last": 394,
+      "points": 8,
+      "span_us": 3216,
+      "advance": 7293,
+      "fit_words_per_us": 1.829940114785275,
+      "lower": 1.6680161943319838,
+      "upper": 2.267723880597015,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "049-clock.json.gz",
+      "first": 535,
+      "last": 542,
+      "points": 8,
+      "span_us": 3215,
+      "advance": 7206,
+      "fit_words_per_us": 1.9547152194210118,
+      "lower": 1.7149719775820655,
+      "upper": 2.2413685847589426,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "051-clock.json.gz",
+      "first": 404,
+      "last": 411,
+      "points": 8,
+      "span_us": 3215,
+      "advance": 7105,
+      "fit_words_per_us": 1.938997821350769,
+      "lower": 1.7149719775820655,
+      "upper": 2.2099533437014,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "053-clock.json.gz",
+      "first": 301,
+      "last": 308,
+      "points": 8,
+      "span_us": 3216,
+      "advance": 1980,
+      "fit_words_per_us": 0.4996396676057681,
+      "lower": 0.4721270632201806,
+      "upper": 0.6156716417910447,
+      "consistent": true
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "053-clock.json.gz",
+      "first": 449,
+      "last": 456,
+      "points": 8,
+      "span_us": 3215,
+      "advance": 7199,
+      "fit_words_per_us": 1.9536258948023477,
+      "lower": 1.7149719775820655,
+      "upper": 2.2391912908242615,
+      "consistent": true
+    }
+  ],
+  "steady": [
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "014-clock.json.gz",
+      "first": 159,
+      "last": 165,
+      "points": 7,
+      "span_us": 3213.0,
+      "advance": 3213,
+      "rate": 1.0,
+      "lower": 0.8577148958889482,
+      "upper": 1.1988805970149254
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "014-clock.json.gz",
+      "first": 351,
+      "last": 357,
+      "points": 7,
+      "span_us": 3213.0,
+      "advance": 3213,
+      "rate": 1.0,
+      "lower": 0.8577148958889482,
+      "upper": 1.1988805970149254
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "014-clock.json.gz",
+      "first": 539,
+      "last": 546,
+      "points": 8,
+      "span_us": 3748.5,
+      "advance": 3749,
+      "rate": 1.0001333866880084,
+      "lower": 0.8755254553946754,
+      "upper": 1.1660964230171074
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "014-clock.json.gz",
+      "first": 732,
+      "last": 738,
+      "points": 7,
+      "span_us": 3213.0,
+      "advance": 3212,
+      "rate": 0.9996887643946467,
+      "lower": 0.8572191086202295,
+      "upper": 1.1989548338932436
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "016-clock.json.gz",
+      "first": 179,
+      "last": 185,
+      "points": 7,
+      "span_us": 3213.0,
+      "advance": 3213,
+      "rate": 1.0,
+      "lower": 0.8577148958889482,
+      "upper": 1.1988805970149254
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "016-clock.json.gz",
+      "first": 372,
+      "last": 378,
+      "points": 7,
+      "span_us": 3213.0,
+      "advance": 3213,
+      "rate": 1.0,
+      "lower": 0.8577148958889482,
+      "upper": 1.1988805970149254
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "016-clock.json.gz",
+      "first": 564,
+      "last": 570,
+      "points": 7,
+      "span_us": 3213.0,
+      "advance": 3212,
+      "rate": 0.9996887643946467,
+      "lower": 0.8572191086202295,
+      "upper": 1.1989548338932436
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "016-clock.json.gz",
+      "first": 757,
+      "last": 762,
+      "points": 6,
+      "span_us": 2677.5,
+      "advance": 2677,
+      "rate": 0.999813258636788,
+      "lower": 0.8336966677047649,
+      "upper": 1.2486007462686568
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "020-clock.json.gz",
+      "first": 0,
+      "last": 4,
+      "points": 5,
+      "span_us": 2142.5,
+      "advance": 4283,
+      "rate": 1.9990665110851809,
+      "lower": 1.5999252895031753,
+      "upper": 2.663557213930348
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "020-clock.json.gz",
+      "first": 599,
+      "last": 603,
+      "points": 5,
+      "span_us": 2142.0,
+      "advance": 4283,
+      "rate": 1.9995331465919701,
+      "lower": 1.600523168908819,
+      "upper": 2.663557213930348
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "022-clock.json.gz",
+      "first": 103,
+      "last": 110,
+      "points": 8,
+      "span_us": 3748.5,
+      "advance": 7480,
+      "rate": 1.9954648526077097,
+      "lower": 1.7468472676319478,
+      "upper": 2.3265940902021773
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "022-clock.json.gz",
+      "first": 305,
+      "last": 311,
+      "points": 7,
+      "span_us": 3213.0,
+      "advance": 6427,
+      "rate": 2.0003112356053534,
+      "lower": 1.715238857752869,
+      "upper": 2.399029488615155
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "022-clock.json.gz",
+      "first": 506,
+      "last": 512,
+      "points": 7,
+      "span_us": 3213.0,
+      "advance": 6427,
+      "rate": 2.0003112356053534,
+      "lower": 1.715238857752869,
+      "upper": 2.399029488615155
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "022-clock.json.gz",
+      "first": 707,
+      "last": 713,
+      "points": 7,
+      "span_us": 3212.5,
+      "advance": 6426,
+      "rate": 2.000311284046693,
+      "lower": 1.7154297917778965,
+      "upper": 2.398656215005599
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "024-clock.json.gz",
+      "first": 37,
+      "last": 41,
+      "points": 5,
+      "span_us": 2142.0,
+      "advance": 4283,
+      "rate": 1.9995331465919701,
+      "lower": 1.601121495327103,
+      "upper": 2.661901802361715
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "024-clock.json.gz",
+      "first": 234,
+      "last": 239,
+      "points": 6,
+      "span_us": 2677.5,
+      "advance": 5337,
+      "rate": 1.9932773109243698,
+      "lower": 1.6620990345686701,
+      "upper": 2.4892723880597014
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "028-clock.json.gz",
+      "first": 70,
+      "last": 74,
+      "points": 5,
+      "span_us": 2142.0,
+      "advance": 4283,
+      "rate": 1.9995331465919701,
+      "lower": 1.601121495327103,
+      "upper": 2.661901802361715
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "028-clock.json.gz",
+      "first": 270,
+      "last": 275,
+      "points": 6,
+      "span_us": 2678.0,
+      "advance": 5355,
+      "rate": 1.9996265870052279,
+      "lower": 1.6671855541718554,
+      "upper": 2.497667910447761
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "028-clock.json.gz",
+      "first": 672,
+      "last": 678,
+      "points": 7,
+      "span_us": 3213.0,
+      "advance": 6427,
+      "rate": 2.0003112356053534,
+      "lower": 1.715696743192739,
+      "upper": 2.398134328358209
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "035-clock.json.gz",
+      "first": 0,
+      "last": 5,
+      "points": 6,
+      "span_us": 2679.0,
+      "advance": 2679,
+      "rate": 1.0,
+      "lower": 0.8335407591785936,
+      "upper": 1.2495335820895523
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "035-clock.json.gz",
+      "first": 138,
+      "last": 145,
+      "points": 8,
+      "span_us": 3748.5,
+      "advance": 3748,
+      "rate": 0.9998666133119914,
+      "lower": 0.8752919196637086,
+      "upper": 1.1657853810264385
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "035-clock.json.gz",
+      "first": 277,
+      "last": 282,
+      "points": 6,
+      "span_us": 2677.5,
+      "advance": 2668,
+      "rate": 0.9964519140989729,
+      "lower": 0.8308938025537216,
+      "upper": 1.2444029850746268
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "035-clock.json.gz",
+      "first": 563,
+      "last": 567,
+      "points": 5,
+      "span_us": 2142.5,
+      "advance": 2142,
+      "rate": 0.9997666277712952,
+      "lower": 0.8004484304932735,
+      "upper": 1.3312616532007457
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "035-clock.json.gz",
+      "first": 700,
+      "last": 706,
+      "points": 7,
+      "span_us": 3213.5,
+      "advance": 3214,
+      "rate": 1.000155593589544,
+      "lower": 0.8577528689618361,
+      "upper": 1.1992537313432836
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "037-clock.json.gz",
+      "first": 77,
+      "last": 84,
+      "points": 8,
+      "span_us": 3748.0,
+      "advance": 3748,
+      "rate": 1.0,
+      "lower": 0.875496379350619,
+      "upper": 1.1657853810264385
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "037-clock.json.gz",
+      "first": 492,
+      "last": 497,
+      "points": 6,
+      "span_us": 2678.0,
+      "advance": 2678,
+      "rate": 1.0,
+      "lower": 0.8340080971659919,
+      "upper": 1.2484848484848485
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "037-clock.json.gz",
+      "first": 631,
+      "last": 637,
+      "points": 7,
+      "span_us": 3212.5,
+      "advance": 3214,
+      "rate": 1.000466926070039,
+      "lower": 0.8579818473037907,
+      "upper": 1.1997013811123554
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "039-clock.json.gz",
+      "first": 22,
+      "last": 27,
+      "points": 6,
+      "span_us": 2677.0,
+      "advance": 2678,
+      "rate": 1.000373552484124,
+      "lower": 0.8342679127725857,
+      "upper": 1.2490671641791045
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "039-clock.json.gz",
+      "first": 299,
+      "last": 303,
+      "points": 5,
+      "span_us": 2142.5,
+      "advance": 2142,
+      "rate": 0.9997666277712952,
+      "lower": 0.8004484304932735,
+      "upper": 1.3312616532007457
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "039-clock.json.gz",
+      "first": 436,
+      "last": 442,
+      "points": 7,
+      "span_us": 3213.0,
+      "advance": 3213,
+      "rate": 1.0,
+      "lower": 0.8577148958889482,
+      "upper": 1.1988805970149254
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "041-clock.json.gz",
+      "first": 208,
+      "last": 213,
+      "points": 6,
+      "span_us": 2678.0,
+      "advance": 2668,
+      "rate": 0.9962658700522778,
+      "lower": 0.8306351183063512,
+      "upper": 1.2444029850746268
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "041-clock.json.gz",
+      "first": 355,
+      "last": 361,
+      "points": 7,
+      "span_us": 3213.0,
+      "advance": 3213,
+      "rate": 1.0,
+      "lower": 0.8574859887910328,
+      "upper": 1.1993281075027995
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "043-clock.json.gz",
+      "first": 44,
+      "last": 48,
+      "points": 5,
+      "span_us": 2142.5,
+      "advance": 2143,
+      "rate": 1.0002333722287047,
+      "lower": 0.8008221225710015,
+      "upper": 1.331883157240522
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "043-clock.json.gz",
+      "first": 180,
+      "last": 187,
+      "points": 8,
+      "span_us": 3748.5,
+      "advance": 3749,
+      "rate": 1.0001333866880084,
+      "lower": 0.8755254553946754,
+      "upper": 1.1660964230171074
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "043-clock.json.gz",
+      "first": 320,
+      "last": 325,
+      "points": 6,
+      "span_us": 2677.5,
+      "advance": 2678,
+      "rate": 1.000186741363212,
+      "lower": 0.8340080971659919,
+      "upper": 1.2490671641791045
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "045-clock.json.gz",
+      "first": 34,
+      "last": 40,
+      "points": 7,
+      "span_us": 3213.0,
+      "advance": 6426,
+      "rate": 2.0,
+      "lower": 1.7154297917778965,
+      "upper": 2.397761194029851
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "045-clock.json.gz",
+      "first": 474,
+      "last": 479,
+      "points": 6,
+      "span_us": 2678.0,
+      "advance": 5356,
+      "rate": 2.0,
+      "lower": 1.6680161943319838,
+      "upper": 2.496969696969697
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "045-clock.json.gz",
+      "first": 616,
+      "last": 623,
+      "points": 8,
+      "span_us": 3748.5,
+      "advance": 7497,
+      "rate": 2.0,
+      "lower": 1.750817375058384,
+      "upper": 2.331881804043546
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "047-clock.json.gz",
+      "first": 50,
+      "last": 56,
+      "points": 7,
+      "span_us": 3213.0,
+      "advance": 6409,
+      "rate": 1.9947089947089947,
+      "lower": 1.710891617725574,
+      "upper": 2.3914179104477613
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "047-clock.json.gz",
+      "first": 489,
+      "last": 496,
+      "points": 8,
+      "span_us": 3748.5,
+      "advance": 7480,
+      "rate": 1.9954648526077097,
+      "lower": 1.7468472676319478,
+      "upper": 2.3265940902021773
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "047-clock.json.gz",
+      "first": 637,
+      "last": 643,
+      "points": 7,
+      "span_us": 3213.0,
+      "advance": 6425,
+      "rate": 1.9996887643946468,
+      "lower": 1.7151628403630539,
+      "upper": 2.3973880597014925
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "049-clock.json.gz",
+      "first": 388,
+      "last": 393,
+      "points": 6,
+      "span_us": 2677.5,
+      "advance": 5356,
+      "rate": 2.000373482726424,
+      "lower": 1.6680161943319838,
+      "upper": 2.498134328358209
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "049-clock.json.gz",
+      "first": 535,
+      "last": 541,
+      "points": 7,
+      "span_us": 3213.0,
+      "advance": 6426,
+      "rate": 2.0,
+      "lower": 1.7149719775820655,
+      "upper": 2.398656215005599
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "051-clock.json.gz",
+      "first": 403,
+      "last": 410,
+      "points": 8,
+      "span_us": 3748.5,
+      "advance": 7479,
+      "rate": 1.9951980792316926,
+      "lower": 1.746613731900981,
+      "upper": 2.3262830482115087
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "051-clock.json.gz",
+      "first": 551,
+      "last": 557,
+      "points": 7,
+      "span_us": 3213.0,
+      "advance": 6409,
+      "rate": 1.9947089947089947,
+      "lower": 1.710891617725574,
+      "upper": 2.3914179104477613
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "053-clock.json.gz",
+      "first": 449,
+      "last": 455,
+      "points": 7,
+      "span_us": 3213.0,
+      "advance": 6426,
+      "rate": 2.0,
+      "lower": 1.7149719775820655,
+      "upper": 2.398656215005599
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "053-clock.json.gz",
+      "first": 596,
+      "last": 600,
+      "points": 5,
+      "span_us": 2142.0,
+      "advance": 4266,
+      "rate": 1.9915966386554622,
+      "lower": 1.594170403587444,
+      "upper": 2.6529850746268657
+    }
+  ],
+  "detector": [
+    {
+      "stage": "before",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "001-detect.json.gz",
+      "duration_us": 496269,
+      "stf_delta": 45,
+      "ltf_delta": 5,
+      "intervals": [
+        {
+          "ticks": 201229,
+          "host_us": 201217.0
+        },
+        {
+          "ticks": 8539,
+          "host_us": 8467.0
+        },
+        {
+          "ticks": 1760,
+          "host_us": 1825.0
+        },
+        {
+          "ticks": 41624,
+          "host_us": 41508.5
+        }
+      ]
+    },
+    {
+      "stage": "before",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "003-detect.json.gz",
+      "duration_us": 500171,
+      "stf_delta": 33,
+      "ltf_delta": 2,
+      "intervals": [
+        {
+          "ticks": 433687,
+          "host_us": 433790.0
+        }
+      ]
+    },
+    {
+      "stage": "before",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "005-detect.json.gz",
+      "duration_us": 496273,
+      "stf_delta": 31,
+      "ltf_delta": 1,
+      "intervals": []
+    },
+    {
+      "stage": "before",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "007-detect.json.gz",
+      "duration_us": 497180,
+      "stf_delta": 37,
+      "ltf_delta": 2,
+      "intervals": [
+        {
+          "ticks": 11985,
+          "host_us": 12147.0
+        }
+      ]
+    },
+    {
+      "stage": "before",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "009-detect.json.gz",
+      "duration_us": 499287,
+      "stf_delta": 32,
+      "ltf_delta": 0,
+      "intervals": []
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "011-detect.json.gz",
+      "duration_us": 525968,
+      "stf_delta": 56,
+      "ltf_delta": 5,
+      "intervals": [
+        {
+          "ticks": 104501,
+          "host_us": 104114.0
+        },
+        {
+          "ticks": 35581,
+          "host_us": 35803.5
+        },
+        {
+          "ticks": 140288,
+          "host_us": 140285.5
+        },
+        {
+          "ticks": 140290,
+          "host_us": 140601.0
+        }
+      ]
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "013-detect.json.gz",
+      "duration_us": 517413,
+      "stf_delta": 38,
+      "ltf_delta": 7,
+      "intervals": [
+        {
+          "ticks": 20663,
+          "host_us": 21307.5
+        },
+        {
+          "ticks": 43583,
+          "host_us": 43726.5
+        },
+        {
+          "ticks": 53495,
+          "host_us": 53346.0
+        },
+        {
+          "ticks": 162838,
+          "host_us": 163017.0
+        },
+        {
+          "ticks": 127716,
+          "host_us": 127879.5
+        },
+        {
+          "ticks": 12572,
+          "host_us": 12410.0
+        }
+      ]
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "015-detect.json.gz",
+      "duration_us": 516458,
+      "stf_delta": 51,
+      "ltf_delta": 3,
+      "intervals": [
+        {
+          "ticks": 280577,
+          "host_us": 280437.5
+        },
+        {
+          "ticks": 140289,
+          "host_us": 140316.0
+        }
+      ]
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "017-detect.json.gz",
+      "duration_us": 520500,
+      "stf_delta": 34,
+      "ltf_delta": 3,
+      "intervals": [
+        {
+          "ticks": 140291,
+          "host_us": 140381.0
+        },
+        {
+          "ticks": 140287,
+          "host_us": 140274.5
+        }
+      ]
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "019-detect.json.gz",
+      "duration_us": 518025,
+      "stf_delta": 44,
+      "ltf_delta": 6,
+      "intervals": [
+        {
+          "ticks": 88982,
+          "host_us": 88968.0
+        },
+        {
+          "ticks": 103650,
+          "host_us": 103637.0
+        },
+        {
+          "ticks": 36640,
+          "host_us": 36688.5
+        },
+        {
+          "ticks": 56760,
+          "host_us": 56918.5
+        },
+        {
+          "ticks": 83530,
+          "host_us": 83393.5
+        }
+      ]
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "021-detect.json.gz",
+      "duration_us": 496267,
+      "stf_delta": 43,
+      "ltf_delta": 6,
+      "intervals": [
+        {
+          "ticks": 193066,
+          "host_us": 192818.5
+        },
+        {
+          "ticks": 25013,
+          "host_us": 25475.5
+        },
+        {
+          "ticks": 107746,
+          "host_us": 107275.0
+        },
+        {
+          "ticks": 35266,
+          "host_us": 35448.0
+        },
+        {
+          "ticks": 22297,
+          "host_us": 22119.5
+        }
+      ]
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "023-detect.json.gz",
+      "duration_us": 500172,
+      "stf_delta": 44,
+      "ltf_delta": 7,
+      "intervals": [
+        {
+          "ticks": 95459,
+          "host_us": 95262.5
+        },
+        {
+          "ticks": 113228,
+          "host_us": 113367.5
+        },
+        {
+          "ticks": 59519,
+          "host_us": 59391.5
+        },
+        {
+          "ticks": 2304,
+          "host_us": 2433.0
+        },
+        {
+          "ticks": 115630,
+          "host_us": 115743.0
+        },
+        {
+          "ticks": 43416,
+          "host_us": 43041.5
+        }
+      ]
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "025-detect.json.gz",
+      "duration_us": 496273,
+      "stf_delta": 48,
+      "ltf_delta": 2,
+      "intervals": [
+        {
+          "ticks": 11676,
+          "host_us": 11509.5
+        }
+      ]
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "027-detect.json.gz",
+      "duration_us": 497180,
+      "stf_delta": 46,
+      "ltf_delta": 4,
+      "intervals": [
+        {
+          "ticks": 125675,
+          "host_us": 125158.0
+        },
+        {
+          "ticks": 27483,
+          "host_us": 27855.5
+        },
+        {
+          "ticks": 2807,
+          "host_us": 2436.0
+        }
+      ]
+    },
+    {
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "029-detect.json.gz",
+      "duration_us": 496271,
+      "stf_delta": 46,
+      "ltf_delta": 4,
+      "intervals": [
+        {
+          "ticks": 4866,
+          "host_us": 4865.0
+        },
+        {
+          "ticks": 383830,
+          "host_us": 383839.0
+        },
+        {
+          "ticks": 68484,
+          "host_us": 68466.5
+        }
+      ]
+    },
+    {
+      "stage": "off-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "030-detect.json.gz",
+      "duration_us": 497176,
+      "stf_delta": 41,
+      "ltf_delta": 3,
+      "intervals": [
+        {
+          "ticks": 305251,
+          "host_us": 305766.5
+        },
+        {
+          "ticks": 18358,
+          "host_us": 18175.0
+        }
+      ]
+    },
+    {
+      "stage": "off-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "031-detect.json.gz",
+      "duration_us": 496269,
+      "stf_delta": 41,
+      "ltf_delta": 2,
+      "intervals": [
+        {
+          "ticks": 22047,
+          "host_us": 21824.5
+        }
+      ]
+    },
+    {
+      "stage": "off-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "032-detect.json.gz",
+      "duration_us": 496026,
+      "stf_delta": 48,
+      "ltf_delta": 3,
+      "intervals": [
+        {
+          "ticks": 28398,
+          "host_us": 28492.0
+        },
+        {
+          "ticks": 93980,
+          "host_us": 93918.5
+        }
+      ]
+    },
+    {
+      "stage": "off-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "033-detect.json.gz",
+      "duration_us": 497180,
+      "stf_delta": 33,
+      "ltf_delta": 2,
+      "intervals": [
+        {
+          "ticks": 319819,
+          "host_us": 320105.0
+        }
+      ]
+    },
+    {
+      "stage": "off-1",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "034-detect.json.gz",
+      "duration_us": 498407,
+      "stf_delta": 52,
+      "ltf_delta": 5,
+      "intervals": [
+        {
+          "ticks": 68662,
+          "host_us": 68487.5
+        },
+        {
+          "ticks": 73335,
+          "host_us": 73333.5
+        },
+        {
+          "ticks": 21215,
+          "host_us": 21216.5
+        },
+        {
+          "ticks": 22741,
+          "host_us": 23333.0
+        }
+      ]
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "036-detect.json.gz",
+      "duration_us": 520202,
+      "stf_delta": 32,
+      "ltf_delta": 6,
+      "intervals": [
+        {
+          "ticks": 5364,
+          "host_us": 5425.0
+        },
+        {
+          "ticks": 31055,
+          "host_us": 30594.5
+        },
+        {
+          "ticks": 11067,
+          "host_us": 11541.5
+        },
+        {
+          "ticks": 54914,
+          "host_us": 54240.5
+        },
+        {
+          "ticks": 102401,
+          "host_us": 103005.5
+        }
+      ]
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "038-detect.json.gz",
+      "duration_us": 537344,
+      "stf_delta": 64,
+      "ltf_delta": 9,
+      "intervals": [
+        {
+          "ticks": 102400,
+          "host_us": 102135.5
+        },
+        {
+          "ticks": 102401,
+          "host_us": 102714.5
+        },
+        {
+          "ticks": 102402,
+          "host_us": 102421.0
+        },
+        {
+          "ticks": 4693,
+          "host_us": 4538.0
+        },
+        {
+          "ticks": 9959,
+          "host_us": 9491.0
+        },
+        {
+          "ticks": 19551,
+          "host_us": 19807.0
+        },
+        {
+          "ticks": 18240,
+          "host_us": 18216.0
+        },
+        {
+          "ticks": 49955,
+          "host_us": 50379.0
+        }
+      ]
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "040-detect.json.gz",
+      "duration_us": 531065,
+      "stf_delta": 44,
+      "ltf_delta": 5,
+      "intervals": [
+        {
+          "ticks": 102398,
+          "host_us": 102142.5
+        },
+        {
+          "ticks": 102401,
+          "host_us": 102710.5
+        },
+        {
+          "ticks": 102401,
+          "host_us": 101814.5
+        },
+        {
+          "ticks": 102402,
+          "host_us": 103032.5
+        }
+      ]
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "042-detect.json.gz",
+      "duration_us": 520186,
+      "stf_delta": 35,
+      "ltf_delta": 5,
+      "intervals": [
+        {
+          "ticks": 102401,
+          "host_us": 102362.5
+        },
+        {
+          "ticks": 34216,
+          "host_us": 34104.5
+        },
+        {
+          "ticks": 272987,
+          "host_us": 272837.0
+        },
+        {
+          "ticks": 102660,
+          "host_us": 102766.0
+        }
+      ]
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "044-detect.json.gz",
+      "duration_us": 524164,
+      "stf_delta": 49,
+      "ltf_delta": 10,
+      "intervals": [
+        {
+          "ticks": 62823,
+          "host_us": 62687.0
+        },
+        {
+          "ticks": 88272,
+          "host_us": 88176.0
+        },
+        {
+          "ticks": 4977,
+          "host_us": 5424.5
+        },
+        {
+          "ticks": 9151,
+          "host_us": 8809.5
+        },
+        {
+          "ticks": 61473,
+          "host_us": 61739.5
+        },
+        {
+          "ticks": 40929,
+          "host_us": 40661.5
+        },
+        {
+          "ticks": 25227,
+          "host_us": 25055.0
+        },
+        {
+          "ticks": 77175,
+          "host_us": 77696.0
+        },
+        {
+          "ticks": 102175,
+          "host_us": 102105.0
+        }
+      ]
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "046-detect.json.gz",
+      "duration_us": 496907,
+      "stf_delta": 37,
+      "ltf_delta": 4,
+      "intervals": [
+        {
+          "ticks": 165104,
+          "host_us": 164549.0
+        },
+        {
+          "ticks": 63040,
+          "host_us": 63334.0
+        },
+        {
+          "ticks": 153081,
+          "host_us": 153333.0
+        }
+      ]
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "048-detect.json.gz",
+      "duration_us": 500783,
+      "stf_delta": 46,
+      "ltf_delta": 2,
+      "intervals": [
+        {
+          "ticks": 311404,
+          "host_us": 311475.5
+        }
+      ]
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "050-detect.json.gz",
+      "duration_us": 499332,
+      "stf_delta": 40,
+      "ltf_delta": 3,
+      "intervals": [
+        {
+          "ticks": 48518,
+          "host_us": 48796.5
+        },
+        {
+          "ticks": 97644,
+          "host_us": 97562.0
+        }
+      ]
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "052-detect.json.gz",
+      "duration_us": 498703,
+      "stf_delta": 36,
+      "ltf_delta": 3,
+      "intervals": [
+        {
+          "ticks": 198426,
+          "host_us": 197896.5
+        },
+        {
+          "ticks": 91659,
+          "host_us": 92408.5
+        }
+      ]
+    },
+    {
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 2,
+      "file": "054-detect.json.gz",
+      "duration_us": 499333,
+      "stf_delta": 39,
+      "ltf_delta": 2,
+      "intervals": [
+        {
+          "ticks": 25660,
+          "host_us": 25423.0
+        }
+      ]
+    },
+    {
+      "stage": "off-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "055-detect.json.gz",
+      "duration_us": 497205,
+      "stf_delta": 55,
+      "ltf_delta": 2,
+      "intervals": [
+        {
+          "ticks": 24215,
+          "host_us": 24257.5
+        }
+      ]
+    },
+    {
+      "stage": "off-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "056-detect.json.gz",
+      "duration_us": 496026,
+      "stf_delta": 36,
+      "ltf_delta": 2,
+      "intervals": [
+        {
+          "ticks": 150595,
+          "host_us": 150923.5
+        }
+      ]
+    },
+    {
+      "stage": "off-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "057-detect.json.gz",
+      "duration_us": 496271,
+      "stf_delta": 32,
+      "ltf_delta": 1,
+      "intervals": []
+    },
+    {
+      "stage": "off-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "058-detect.json.gz",
+      "duration_us": 500843,
+      "stf_delta": 37,
+      "ltf_delta": 2,
+      "intervals": [
+        {
+          "ticks": 259346,
+          "host_us": 259354.0
+        }
+      ]
+    },
+    {
+      "stage": "off-2",
+      "hz": 914500000,
+      "bw": 1,
+      "file": "059-detect.json.gz",
+      "duration_us": 497181,
+      "stf_delta": 35,
+      "ltf_delta": 0,
+      "intervals": []
+    }
+  ]
+}

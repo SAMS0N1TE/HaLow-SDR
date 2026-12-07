@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.16)
+set(IDF_TARGET esp32s3)
+set(VENDOR "${WAVESHARE_SDK}/examples/esp-idf/11_U8G2_Test/components")
+set(EXTRA_COMPONENT_DIRS "${VENDOR}/u8g2" "${VENDOR}/u8g2_st7305" "$ENV{ESP_HALOW_DIR}/halow")
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+project(halow_duo)

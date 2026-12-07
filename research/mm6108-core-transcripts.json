@@ -1,0 +1,34 @@
+{
+  "heltec": [
+    "core CHIP_ID 10054d20 00000406 CRC16 OK",
+    "CORE pretrigger=55aa1234 ready=1",
+    "CORE input=197b5ea3 output=e684a15c guard=1",
+    "CORE input=6d02c8f1 output=92fd370e guard=1",
+    "CORE execution=1 restore=1",
+    "core CHIP_ID 10054d20 00000406 CRC16 OK",
+    "CORE pretrigger=55aa1234 ready=1",
+    "CORE input=197b5ea3 output=e684a15c guard=1",
+    "CORE input=6d02c8f1 output=92fd370e guard=1",
+    "CORE execution=1 restore=1",
+    "diag CHIP_ID 10054d20 00000406 CRC16 OK",
+    "CLK_CTRL 1005406c 000000e1 CRC16 OK",
+    "MANIFEST_PTR 10054d40 00000000 CRC16 OK",
+    "ID_CONTROL 10054d20 00000406 CRC16 OK"
+  ],
+  "quectel": [
+    "core CHIP_ID 10054d20 00000306 CRC16 OK",
+    "CORE pretrigger=55aa1234 ready=1",
+    "CORE input=197b5ea3 output=e684a15c guard=1",
+    "CORE input=6d02c8f1 output=92fd370e guard=1",
+    "CORE execution=1 restore=1",
+    "core CHIP_ID 10054d20 00000306 CRC16 OK",
+    "CORE pretrigger=55aa1234 ready=1",
+    "CORE input=197b5ea3 output=e684a15c guard=1",
+    "CORE input=6d02c8f1 output=92fd370e guard=1",
+    "CORE execution=1 restore=1",
+    "diag CHIP_ID 10054d20 00000306 CRC16 OK",
+    "CLK_CTRL 1005406c 000000e1 CRC16 OK",
+    "MANIFEST_PTR 10054d40 00000000 CRC16 OK",
+    "ID_CONTROL 10054d20 00000306 CRC16 OK"
+  ]
+}

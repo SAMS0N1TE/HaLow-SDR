@@ -1,0 +1,477 @@
+{
+  "initial": {
+    "hz": 915000000,
+    "bw": 1,
+    "noise": -88,
+    "stf": 356676,
+    "ltf": 13964,
+    "psdu": 58,
+    "nb_count": 10901,
+    "offset": 248,
+    "power": -66,
+    "t_us": 4921616903
+  },
+  "restored": {
+    "hz": 915000000,
+    "bw": 1,
+    "noise": -90,
+    "stf": 357024,
+    "ltf": 13977,
+    "psdu": 58,
+    "nb_count": 10902,
+    "offset": 0,
+    "power": -78,
+    "t_us": 4928392740
+  },
+  "restore_status": 0,
+  "visits": [
+    {
+      "request": 315000000,
+      "status": 14,
+      "readback": 915000000,
+      "bw": 1,
+      "noise": -88,
+      "accepted": false
+    },
+    {
+      "request": 433920000,
+      "status": 14,
+      "readback": 915000000,
+      "bw": 1,
+      "noise": -88,
+      "accepted": false
+    },
+    {
+      "request": 470000000,
+      "status": 14,
+      "readback": 915000000,
+      "bw": 1,
+      "noise": -88,
+      "accepted": false
+    },
+    {
+      "request": 600000000,
+      "status": 14,
+      "readback": 915000000,
+      "bw": 1,
+      "noise": -88,
+      "accepted": false
+    },
+    {
+      "request": 700000000,
+      "status": 14,
+      "readback": 915000000,
+      "bw": 1,
+      "noise": -88,
+      "accepted": false
+    },
+    {
+      "request": 730000000,
+      "status": 14,
+      "readback": 915000000,
+      "bw": 1,
+      "noise": -88,
+      "accepted": false
+    },
+    {
+      "request": 740000000,
+      "status": 14,
+      "readback": 915000000,
+      "bw": 1,
+      "noise": -88,
+      "accepted": false
+    },
+    {
+      "request": 750000000,
+      "status": 0,
+      "readback": 750000000,
+      "bw": 1,
+      "noise": -102,
+      "accepted": true
+    },
+    {
+      "request": 760000000,
+      "status": 0,
+      "readback": 760000000,
+      "bw": 1,
+      "noise": -104,
+      "accepted": true
+    },
+    {
+      "request": 780000000,
+      "status": 0,
+      "readback": 780000000,
+      "bw": 1,
+      "noise": -118,
+      "accepted": true
+    },
+    {
+      "request": 800000000,
+      "status": 0,
+      "readback": 800000000,
+      "bw": 1,
+      "noise": -118,
+      "accepted": true
+    },
+    {
+      "request": 820000000,
+      "status": 0,
+      "readback": 820000000,
+      "bw": 1,
+      "noise": -118,
+      "accepted": true
+    },
+    {
+      "request": 840000000,
+      "status": 0,
+      "readback": 840000000,
+      "bw": 1,
+      "noise": -118,
+      "accepted": true
+    },
+    {
+      "request": 850000000,
+      "status": 0,
+      "readback": 850000000,
+      "bw": 1,
+      "noise": -112,
+      "accepted": true
+    },
+    {
+      "request": 863000000,
+      "status": 0,
+      "readback": 863000000,
+      "bw": 1,
+      "noise": -108,
+      "accepted": true
+    },
+    {
+      "request": 868300000,
+      "status": 0,
+      "readback": 868300000,
+      "bw": 1,
+      "noise": -112,
+      "accepted": true
+    },
+    {
+      "request": 880000000,
+      "status": 0,
+      "readback": 880000000,
+      "bw": 1,
+      "noise": -112,
+      "accepted": true
+    },
+    {
+      "request": 890000000,
+      "status": 0,
+      "readback": 890000000,
+      "bw": 1,
+      "noise": -108,
+      "accepted": true
+    },
+    {
+      "request": 900000000,
+      "status": 0,
+      "readback": 900000000,
+      "bw": 1,
+      "noise": -80,
+      "accepted": true
+    },
+    {
+      "request": 902500000,
+      "status": 14,
+      "readback": 900000000,
+      "bw": 1,
+      "noise": -80,
+      "accepted": false
+    },
+    {
+      "request": 903000000,
+      "status": 0,
+      "readback": 903000000,
+      "bw": 1,
+      "noise": -88,
+      "accepted": true
+    },
+    {
+      "request": 905000000,
+      "status": 0,
+      "readback": 905000000,
+      "bw": 1,
+      "noise": -88,
+      "accepted": true
+    },
+    {
+      "request": 915000000,
+      "status": 0,
+      "readback": 915000000,
+      "bw": 1,
+      "noise": -98,
+      "accepted": true
+    },
+    {
+      "request": 925000000,
+      "status": 0,
+      "readback": 925000000,
+      "bw": 1,
+      "noise": -92,
+      "accepted": true
+    },
+    {
+      "request": 927500000,
+      "status": 14,
+      "readback": 925000000,
+      "bw": 1,
+      "noise": -98,
+      "accepted": false
+    },
+    {
+      "request": 928000000,
+      "status": 0,
+      "readback": 928000000,
+      "bw": 1,
+      "noise": -98,
+      "accepted": true
+    },
+    {
+      "request": 930000000,
+      "status": 0,
+      "readback": 930000000,
+      "bw": 1,
+      "noise": -86,
+      "accepted": true
+    },
+    {
+      "request": 935900000,
+      "status": 0,
+      "readback": 935900000,
+      "bw": 1,
+      "noise": -114,
+      "accepted": true
+    },
+    {
+      "request": 940000000,
+      "status": 0,
+      "readback": 940000000,
+      "bw": 1,
+      "noise": -92,
+      "accepted": true
+    },
+    {
+      "request": 945000000,
+      "status": 0,
+      "readback": 945000000,
+      "bw": 1,
+      "noise": -106,
+      "accepted": true
+    },
+    {
+      "request": 950000000,
+      "status": 0,
+      "readback": 950000000,
+      "bw": 1,
+      "noise": -108,
+      "accepted": true
+    },
+    {
+      "request": 955000000,
+      "status": 14,
+      "readback": 950000000,
+      "bw": 1,
+      "noise": -108,
+      "accepted": false
+    },
+    {
+      "request": 960000000,
+      "status": 14,
+      "readback": 950000000,
+      "bw": 1,
+      "noise": -108,
+      "accepted": false
+    },
+    {
+      "request": 980000000,
+      "status": 14,
+      "readback": 950000000,
+      "bw": 1,
+      "noise": -108,
+      "accepted": false
+    },
+    {
+      "request": 1000000000,
+      "status": 14,
+      "readback": 950000000,
+      "bw": 1,
+      "noise": -108,
+      "accepted": false
+    },
+    {
+      "request": 1090000000,
+      "status": 14,
+      "readback": 950000000,
+      "bw": 1,
+      "noise": -108,
+      "accepted": false
+    },
+    {
+      "request": 745000000,
+      "status": 14,
+      "readback": 950000000,
+      "bw": 1,
+      "noise": -108,
+      "accepted": false
+    },
+    {
+      "request": 747500000,
+      "status": 14,
+      "readback": 950000000,
+      "bw": 1,
+      "noise": -108,
+      "accepted": false
+    },
+    {
+      "request": 748700000,
+      "status": 14,
+      "readback": 950000000,
+      "bw": 1,
+      "noise": -108,
+      "accepted": false
+    },
+    {
+      "request": 749300000,
+      "status": 14,
+      "readback": 950000000,
+      "bw": 1,
+      "noise": -108,
+      "accepted": false
+    },
+    {
+      "request": 749600000,
+      "status": 14,
+      "readback": 950000000,
+      "bw": 1,
+      "noise": -108,
+      "accepted": false
+    },
+    {
+      "request": 749800000,
+      "status": 14,
+      "readback": 950000000,
+      "bw": 1,
+      "noise": -108,
+      "accepted": false
+    },
+    {
+      "request": 749900000,
+      "status": 14,
+      "readback": 950000000,
+      "bw": 1,
+      "noise": -108,
+      "accepted": false
+    },
+    {
+      "request": 749900000,
+      "status": 14,
+      "readback": 950000000,
+      "bw": 1,
+      "noise": -108,
+      "accepted": false
+    },
+    {
+      "request": 750000000,
+      "status": 0,
+      "readback": 750000000,
+      "bw": 1,
+      "noise": -100,
+      "accepted": true
+    },
+    {
+      "request": 749900000,
+      "status": 14,
+      "readback": 750000000,
+      "bw": 1,
+      "noise": -100,
+      "accepted": false
+    },
+    {
+      "request": 750000000,
+      "status": 0,
+      "readback": 750000000,
+      "bw": 1,
+      "noise": -118,
+      "accepted": true
+    },
+    {
+      "request": 952500000,
+      "status": 14,
+      "readback": 750000000,
+      "bw": 1,
+      "noise": -118,
+      "accepted": false
+    },
+    {
+      "request": 951200000,
+      "status": 14,
+      "readback": 750000000,
+      "bw": 1,
+      "noise": -118,
+      "accepted": false
+    },
+    {
+      "request": 950600000,
+      "status": 14,
+      "readback": 750000000,
+      "bw": 1,
+      "noise": -118,
+      "accepted": false
+    },
+    {
+      "request": 950300000,
+      "status": 14,
+      "readback": 750000000,
+      "bw": 1,
+      "noise": -118,
+      "accepted": false
+    },
+    {
+      "request": 950100000,
+      "status": 14,
+      "readback": 750000000,
+      "bw": 1,
+      "noise": -118,
+      "accepted": false
+    },
+    {
+      "request": 950100000,
+      "status": 14,
+      "readback": 750000000,
+      "bw": 1,
+      "noise": -118,
+      "accepted": false
+    },
+    {
+      "request": 950000000,
+      "status": 0,
+      "readback": 950000000,
+      "bw": 1,
+      "noise": -112,
+      "accepted": true
+    },
+    {
+      "request": 950100000,
+      "status": 14,
+      "readback": 950000000,
+      "bw": 1,
+      "noise": -112,
+      "accepted": false
+    },
+    {
+      "request": 950000000,
+      "status": 0,
+      "readback": 950000000,
+      "bw": 1,
+      "noise": -108,
+      "accepted": true
+    }
+  ]
+}

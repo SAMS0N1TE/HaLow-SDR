@@ -1,0 +1,1345 @@
+[
+  {
+    "clip": "clip0000",
+    "phase": "off-first",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2439,
+        "start_sample": 60,
+        "offset_hz": 14000
+      },
+      "B": {
+        "correlation": 0.3887,
+        "start_sample": 33,
+        "offset_hz": 0
+      }
+    }
+  },
+  {
+    "clip": "clip0001",
+    "phase": "off-first",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2732,
+        "start_sample": 56,
+        "offset_hz": 2000
+      },
+      "B": {
+        "correlation": 0.4204,
+        "start_sample": 2,
+        "offset_hz": 6000
+      }
+    }
+  },
+  {
+    "clip": "clip0002",
+    "phase": "off-first",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2686,
+        "start_sample": 35,
+        "offset_hz": 84000
+      },
+      "B": {
+        "correlation": 0.4935,
+        "start_sample": 28,
+        "offset_hz": 4000
+      }
+    }
+  },
+  {
+    "clip": "clip0003",
+    "phase": "off-first",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2501,
+        "start_sample": 32,
+        "offset_hz": 56000
+      },
+      "B": {
+        "correlation": 0.3932,
+        "start_sample": 61,
+        "offset_hz": 6000
+      }
+    }
+  },
+  {
+    "clip": "clip0004",
+    "phase": "off-first",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2634,
+        "start_sample": 44,
+        "offset_hz": 88000
+      },
+      "B": {
+        "correlation": 0.4878,
+        "start_sample": 59,
+        "offset_hz": 6000
+      }
+    }
+  },
+  {
+    "clip": "clip0005",
+    "phase": "off-first",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2253,
+        "start_sample": 38,
+        "offset_hz": -22000
+      },
+      "B": {
+        "correlation": 0.3238,
+        "start_sample": 14,
+        "offset_hz": 6000
+      }
+    }
+  },
+  {
+    "clip": "clip0006",
+    "phase": "off-first",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2325,
+        "start_sample": 41,
+        "offset_hz": 84000
+      },
+      "B": {
+        "correlation": 0.4477,
+        "start_sample": 36,
+        "offset_hz": 0
+      }
+    }
+  },
+  {
+    "clip": "clip0007",
+    "phase": "off-first",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2395,
+        "start_sample": 30,
+        "offset_hz": 86000
+      },
+      "B": {
+        "correlation": 0.4851,
+        "start_sample": 48,
+        "offset_hz": 8000
+      }
+    }
+  },
+  {
+    "clip": "clip0008",
+    "phase": "off-first",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2619,
+        "start_sample": 9,
+        "offset_hz": 14000
+      },
+      "B": {
+        "correlation": 0.5541,
+        "start_sample": 57,
+        "offset_hz": 2000
+      }
+    }
+  },
+  {
+    "clip": "clip0009",
+    "phase": "off-first",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2996,
+        "start_sample": 15,
+        "offset_hz": 16000
+      },
+      "B": {
+        "correlation": 0.4191,
+        "start_sample": 27,
+        "offset_hz": 6000
+      }
+    }
+  },
+  {
+    "clip": "clip0010",
+    "phase": "off-first",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2691,
+        "start_sample": 41,
+        "offset_hz": -84000
+      },
+      "B": {
+        "correlation": 0.4313,
+        "start_sample": 47,
+        "offset_hz": 8000
+      }
+    }
+  },
+  {
+    "clip": "clip0011",
+    "phase": "off-first",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2355,
+        "start_sample": 60,
+        "offset_hz": 38000
+      },
+      "B": {
+        "correlation": 0.3788,
+        "start_sample": 46,
+        "offset_hz": 6000
+      }
+    }
+  },
+  {
+    "clip": "clip0013",
+    "phase": "off-first",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.282,
+        "start_sample": 15,
+        "offset_hz": 10000
+      },
+      "B": {
+        "correlation": 0.3753,
+        "start_sample": 40,
+        "offset_hz": 2000
+      }
+    }
+  },
+  {
+    "clip": "clip0014",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.4454,
+        "start_sample": 44,
+        "offset_hz": -6000
+      },
+      "B": {
+        "correlation": 0.4958,
+        "start_sample": 24,
+        "offset_hz": 6000
+      }
+    }
+  },
+  {
+    "clip": "clip0016",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.6463,
+        "start_sample": 40,
+        "offset_hz": 2000
+      },
+      "B": {
+        "correlation": 0.3626,
+        "start_sample": 30,
+        "offset_hz": -10000
+      }
+    }
+  },
+  {
+    "clip": "clip0017",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2405,
+        "start_sample": 2,
+        "offset_hz": 86000
+      },
+      "B": {
+        "correlation": 0.4981,
+        "start_sample": 57,
+        "offset_hz": 2000
+      }
+    }
+  },
+  {
+    "clip": "clip0019",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.3084,
+        "start_sample": 8,
+        "offset_hz": 16000
+      },
+      "B": {
+        "correlation": 0.3536,
+        "start_sample": 9,
+        "offset_hz": 4000
+      }
+    }
+  },
+  {
+    "clip": "clip0020",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.5996,
+        "start_sample": 18,
+        "offset_hz": -2000
+      },
+      "B": {
+        "correlation": 0.3378,
+        "start_sample": 36,
+        "offset_hz": 0
+      }
+    }
+  },
+  {
+    "clip": "clip0021",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2945,
+        "start_sample": 11,
+        "offset_hz": 0
+      },
+      "B": {
+        "correlation": 0.493,
+        "start_sample": 59,
+        "offset_hz": 4000
+      }
+    }
+  },
+  {
+    "clip": "clip0022",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2764,
+        "start_sample": 0,
+        "offset_hz": 30000
+      },
+      "B": {
+        "correlation": 0.2565,
+        "start_sample": 43,
+        "offset_hz": 28000
+      }
+    }
+  },
+  {
+    "clip": "clip0023",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.6605,
+        "start_sample": 8,
+        "offset_hz": -2000
+      },
+      "B": {
+        "correlation": 0.3181,
+        "start_sample": 44,
+        "offset_hz": -14000
+      }
+    }
+  },
+  {
+    "clip": "clip0024",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.3168,
+        "start_sample": 56,
+        "offset_hz": 16000
+      },
+      "B": {
+        "correlation": 0.383,
+        "start_sample": 17,
+        "offset_hz": 6000
+      }
+    }
+  },
+  {
+    "clip": "clip0025",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2945,
+        "start_sample": 15,
+        "offset_hz": 8000
+      },
+      "B": {
+        "correlation": 0.4823,
+        "start_sample": 3,
+        "offset_hz": -2000
+      }
+    }
+  },
+  {
+    "clip": "clip0026",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2665,
+        "start_sample": 35,
+        "offset_hz": -2000
+      },
+      "B": {
+        "correlation": 0.3533,
+        "start_sample": 0,
+        "offset_hz": 4000
+      }
+    }
+  },
+  {
+    "clip": "clip0027",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2779,
+        "start_sample": 43,
+        "offset_hz": 12000
+      },
+      "B": {
+        "correlation": 0.468,
+        "start_sample": 49,
+        "offset_hz": 4000
+      }
+    }
+  },
+  {
+    "clip": "clip0028",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2758,
+        "start_sample": 30,
+        "offset_hz": 12000
+      },
+      "B": {
+        "correlation": 0.4278,
+        "start_sample": 57,
+        "offset_hz": 4000
+      }
+    }
+  },
+  {
+    "clip": "clip0029",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2461,
+        "start_sample": 48,
+        "offset_hz": 86000
+      },
+      "B": {
+        "correlation": 0.4325,
+        "start_sample": 36,
+        "offset_hz": 36000
+      }
+    }
+  },
+  {
+    "clip": "clip0030",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.4037,
+        "start_sample": 1,
+        "offset_hz": 2000
+      },
+      "B": {
+        "correlation": 0.3821,
+        "start_sample": 18,
+        "offset_hz": 4000
+      }
+    }
+  },
+  {
+    "clip": "clip0031",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2534,
+        "start_sample": 23,
+        "offset_hz": 6000
+      },
+      "B": {
+        "correlation": 0.2507,
+        "start_sample": 3,
+        "offset_hz": -10000
+      }
+    }
+  },
+  {
+    "clip": "clip0033",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2657,
+        "start_sample": 19,
+        "offset_hz": -4000
+      },
+      "B": {
+        "correlation": 0.4857,
+        "start_sample": 36,
+        "offset_hz": 0
+      }
+    }
+  },
+  {
+    "clip": "clip0034",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.4228,
+        "start_sample": 18,
+        "offset_hz": 0
+      },
+      "B": {
+        "correlation": 0.4508,
+        "start_sample": 61,
+        "offset_hz": 4000
+      }
+    }
+  },
+  {
+    "clip": "clip0035",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2765,
+        "start_sample": 50,
+        "offset_hz": 88000
+      },
+      "B": {
+        "correlation": 0.3505,
+        "start_sample": 11,
+        "offset_hz": 84000
+      }
+    }
+  },
+  {
+    "clip": "clip0036",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2675,
+        "start_sample": 12,
+        "offset_hz": 22000
+      },
+      "B": {
+        "correlation": 0.4278,
+        "start_sample": 39,
+        "offset_hz": 8000
+      }
+    }
+  },
+  {
+    "clip": "clip0037",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2883,
+        "start_sample": 44,
+        "offset_hz": 10000
+      },
+      "B": {
+        "correlation": 0.3102,
+        "start_sample": 5,
+        "offset_hz": -6000
+      }
+    }
+  },
+  {
+    "clip": "clip0038",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2776,
+        "start_sample": 26,
+        "offset_hz": -38000
+      },
+      "B": {
+        "correlation": 0.466,
+        "start_sample": 17,
+        "offset_hz": 10000
+      }
+    }
+  },
+  {
+    "clip": "clip0040",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2735,
+        "start_sample": 37,
+        "offset_hz": 10000
+      },
+      "B": {
+        "correlation": 0.4546,
+        "start_sample": 50,
+        "offset_hz": 0
+      }
+    }
+  },
+  {
+    "clip": "clip0041",
+    "phase": "A",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2704,
+        "start_sample": 4,
+        "offset_hz": 78000
+      },
+      "B": {
+        "correlation": 0.3989,
+        "start_sample": 6,
+        "offset_hz": -2000
+      }
+    }
+  },
+  {
+    "clip": "clip0042",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2729,
+        "start_sample": 55,
+        "offset_hz": 10000
+      },
+      "B": {
+        "correlation": 0.5674,
+        "start_sample": 32,
+        "offset_hz": 2000
+      }
+    }
+  },
+  {
+    "clip": "clip0043",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2596,
+        "start_sample": 20,
+        "offset_hz": 86000
+      },
+      "B": {
+        "correlation": 0.4464,
+        "start_sample": 17,
+        "offset_hz": 6000
+      }
+    }
+  },
+  {
+    "clip": "clip0044",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2734,
+        "start_sample": 62,
+        "offset_hz": 14000
+      },
+      "B": {
+        "correlation": 0.5609,
+        "start_sample": 51,
+        "offset_hz": 4000
+      }
+    }
+  },
+  {
+    "clip": "clip0045",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2905,
+        "start_sample": 61,
+        "offset_hz": 26000
+      },
+      "B": {
+        "correlation": 0.5849,
+        "start_sample": 2,
+        "offset_hz": 12000
+      }
+    }
+  },
+  {
+    "clip": "clip0046",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.273,
+        "start_sample": 48,
+        "offset_hz": 10000
+      },
+      "B": {
+        "correlation": 0.3563,
+        "start_sample": 38,
+        "offset_hz": -10000
+      }
+    }
+  },
+  {
+    "clip": "clip0047",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2633,
+        "start_sample": 42,
+        "offset_hz": 84000
+      },
+      "B": {
+        "correlation": 0.4548,
+        "start_sample": 61,
+        "offset_hz": 2000
+      }
+    }
+  },
+  {
+    "clip": "clip0048",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.3312,
+        "start_sample": 38,
+        "offset_hz": 4000
+      },
+      "B": {
+        "correlation": 0.4367,
+        "start_sample": 39,
+        "offset_hz": -12000
+      }
+    }
+  },
+  {
+    "clip": "clip0049",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.3251,
+        "start_sample": 24,
+        "offset_hz": 12000
+      },
+      "B": {
+        "correlation": 0.627,
+        "start_sample": 24,
+        "offset_hz": -2000
+      }
+    }
+  },
+  {
+    "clip": "clip0050",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2938,
+        "start_sample": 17,
+        "offset_hz": 22000
+      },
+      "B": {
+        "correlation": 0.4109,
+        "start_sample": 2,
+        "offset_hz": 6000
+      }
+    }
+  },
+  {
+    "clip": "clip0051",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.3124,
+        "start_sample": 21,
+        "offset_hz": 90000
+      },
+      "B": {
+        "correlation": 0.4747,
+        "start_sample": 12,
+        "offset_hz": 10000
+      }
+    }
+  },
+  {
+    "clip": "clip0052",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2242,
+        "start_sample": 31,
+        "offset_hz": 30000
+      },
+      "B": {
+        "correlation": 0.3954,
+        "start_sample": 12,
+        "offset_hz": 10000
+      }
+    }
+  },
+  {
+    "clip": "clip0054",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2945,
+        "start_sample": 56,
+        "offset_hz": 8000
+      },
+      "B": {
+        "correlation": 0.3594,
+        "start_sample": 11,
+        "offset_hz": 4000
+      }
+    }
+  },
+  {
+    "clip": "clip0055",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2629,
+        "start_sample": 59,
+        "offset_hz": 76000
+      },
+      "B": {
+        "correlation": 0.4939,
+        "start_sample": 5,
+        "offset_hz": 0
+      }
+    }
+  },
+  {
+    "clip": "clip0056",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.3001,
+        "start_sample": 61,
+        "offset_hz": 4000
+      },
+      "B": {
+        "correlation": 0.6653,
+        "start_sample": 51,
+        "offset_hz": -8000
+      }
+    }
+  },
+  {
+    "clip": "clip0057",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2706,
+        "start_sample": 25,
+        "offset_hz": 8000
+      },
+      "B": {
+        "correlation": 0.3832,
+        "start_sample": 44,
+        "offset_hz": 6000
+      }
+    }
+  },
+  {
+    "clip": "clip0058",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2482,
+        "start_sample": 4,
+        "offset_hz": 36000
+      },
+      "B": {
+        "correlation": 0.2394,
+        "start_sample": 60,
+        "offset_hz": 4000
+      }
+    }
+  },
+  {
+    "clip": "clip0059",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2601,
+        "start_sample": 39,
+        "offset_hz": 18000
+      },
+      "B": {
+        "correlation": 0.4985,
+        "start_sample": 58,
+        "offset_hz": 6000
+      }
+    }
+  },
+  {
+    "clip": "clip0060",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.3317,
+        "start_sample": 27,
+        "offset_hz": 14000
+      },
+      "B": {
+        "correlation": 0.4681,
+        "start_sample": 26,
+        "offset_hz": 4000
+      }
+    }
+  },
+  {
+    "clip": "clip0061",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.3088,
+        "start_sample": 17,
+        "offset_hz": 8000
+      },
+      "B": {
+        "correlation": 0.4667,
+        "start_sample": 62,
+        "offset_hz": -6000
+      }
+    }
+  },
+  {
+    "clip": "clip0062",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2896,
+        "start_sample": 31,
+        "offset_hz": 18000
+      },
+      "B": {
+        "correlation": 0.4772,
+        "start_sample": 51,
+        "offset_hz": 0
+      }
+    }
+  },
+  {
+    "clip": "clip0063",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2494,
+        "start_sample": 57,
+        "offset_hz": 82000
+      },
+      "B": {
+        "correlation": 0.4672,
+        "start_sample": 16,
+        "offset_hz": 6000
+      }
+    }
+  },
+  {
+    "clip": "clip0064",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2883,
+        "start_sample": 23,
+        "offset_hz": 20000
+      },
+      "B": {
+        "correlation": 0.383,
+        "start_sample": 59,
+        "offset_hz": 6000
+      }
+    }
+  },
+  {
+    "clip": "clip0065",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.283,
+        "start_sample": 6,
+        "offset_hz": 28000
+      },
+      "B": {
+        "correlation": 0.527,
+        "start_sample": 61,
+        "offset_hz": 6000
+      }
+    }
+  },
+  {
+    "clip": "clip0066",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2867,
+        "start_sample": 32,
+        "offset_hz": 10000
+      },
+      "B": {
+        "correlation": 0.5411,
+        "start_sample": 59,
+        "offset_hz": 0
+      }
+    }
+  },
+  {
+    "clip": "clip0067",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.3356,
+        "start_sample": 207,
+        "offset_hz": 26000
+      },
+      "B": {
+        "correlation": 0.7076,
+        "start_sample": 292,
+        "offset_hz": 10000
+      }
+    }
+  },
+  {
+    "clip": "clip0069",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2909,
+        "start_sample": 15,
+        "offset_hz": -76000
+      },
+      "B": {
+        "correlation": 0.711,
+        "start_sample": 2,
+        "offset_hz": 12000
+      }
+    }
+  },
+  {
+    "clip": "clip0070",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2477,
+        "start_sample": 50,
+        "offset_hz": 86000
+      },
+      "B": {
+        "correlation": 0.4383,
+        "start_sample": 6,
+        "offset_hz": 8000
+      }
+    }
+  },
+  {
+    "clip": "clip0071",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.3534,
+        "start_sample": 10,
+        "offset_hz": 28000
+      },
+      "B": {
+        "correlation": 0.4882,
+        "start_sample": 1,
+        "offset_hz": 12000
+      }
+    }
+  },
+  {
+    "clip": "clip0072",
+    "phase": "B",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.247,
+        "start_sample": 62,
+        "offset_hz": 0
+      },
+      "B": {
+        "correlation": 0.4634,
+        "start_sample": 62,
+        "offset_hz": -12000
+      }
+    }
+  },
+  {
+    "clip": "clip0073",
+    "phase": "off-last",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2247,
+        "start_sample": 28,
+        "offset_hz": 58000
+      },
+      "B": {
+        "correlation": 0.2882,
+        "start_sample": 3,
+        "offset_hz": 10000
+      }
+    }
+  },
+  {
+    "clip": "clip0074",
+    "phase": "off-last",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2652,
+        "start_sample": 53,
+        "offset_hz": 24000
+      },
+      "B": {
+        "correlation": 0.2945,
+        "start_sample": 60,
+        "offset_hz": 14000
+      }
+    }
+  },
+  {
+    "clip": "clip0075",
+    "phase": "off-last",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2443,
+        "start_sample": 15,
+        "offset_hz": 30000
+      },
+      "B": {
+        "correlation": 0.4677,
+        "start_sample": 6,
+        "offset_hz": 0
+      }
+    }
+  },
+  {
+    "clip": "clip0076",
+    "phase": "off-last",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2986,
+        "start_sample": 206,
+        "offset_hz": 14000
+      },
+      "B": {
+        "correlation": 0.4974,
+        "start_sample": 180,
+        "offset_hz": 4000
+      }
+    }
+  },
+  {
+    "clip": "clip0077",
+    "phase": "off-last",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2425,
+        "start_sample": 24,
+        "offset_hz": 84000
+      },
+      "B": {
+        "correlation": 0.3034,
+        "start_sample": 20,
+        "offset_hz": 98000
+      }
+    }
+  },
+  {
+    "clip": "clip0078",
+    "phase": "off-last",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2741,
+        "start_sample": 57,
+        "offset_hz": 2000
+      },
+      "B": {
+        "correlation": 0.408,
+        "start_sample": 24,
+        "offset_hz": -8000
+      }
+    }
+  },
+  {
+    "clip": "clip0079",
+    "phase": "off-last",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.276,
+        "start_sample": 19,
+        "offset_hz": 98000
+      },
+      "B": {
+        "correlation": 0.3194,
+        "start_sample": 1,
+        "offset_hz": 16000
+      }
+    }
+  },
+  {
+    "clip": "clip0080",
+    "phase": "off-last",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2457,
+        "start_sample": 2,
+        "offset_hz": 74000
+      },
+      "B": {
+        "correlation": 0.4984,
+        "start_sample": 55,
+        "offset_hz": 4000
+      }
+    }
+  },
+  {
+    "clip": "clip0081",
+    "phase": "off-last",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2694,
+        "start_sample": 81,
+        "offset_hz": 34000
+      },
+      "B": {
+        "correlation": 0.3402,
+        "start_sample": 59,
+        "offset_hz": 10000
+      }
+    }
+  },
+  {
+    "clip": "clip0082",
+    "phase": "off-last",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2427,
+        "start_sample": 13,
+        "offset_hz": 16000
+      },
+      "B": {
+        "correlation": 0.4889,
+        "start_sample": 62,
+        "offset_hz": 4000
+      }
+    }
+  },
+  {
+    "clip": "clip0083",
+    "phase": "off-last",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.302,
+        "start_sample": 250,
+        "offset_hz": 36000
+      },
+      "B": {
+        "correlation": 0.4242,
+        "start_sample": 209,
+        "offset_hz": 4000
+      }
+    }
+  },
+  {
+    "clip": "clip0085",
+    "phase": "off-last",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.3018,
+        "start_sample": 9,
+        "offset_hz": 16000
+      },
+      "B": {
+        "correlation": 0.297,
+        "start_sample": 29,
+        "offset_hz": -56000
+      }
+    }
+  },
+  {
+    "clip": "clip0086",
+    "phase": "off-last",
+    "board": "XIAO",
+    "scores": {
+      "A": {
+        "correlation": 0.2388,
+        "start_sample": 26,
+        "offset_hz": 22000
+      },
+      "B": {
+        "correlation": 0.3687,
+        "start_sample": 47,
+        "offset_hz": 6000
+      }
+    }
+  }
+]

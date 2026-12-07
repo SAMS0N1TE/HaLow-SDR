@@ -1,0 +1,1 @@
+{"ssid": "XIAO-HaLow", "role": "AP", "peer_state": 3, "channel": 25, "primary_mhz": 1, "station_state": "LINK STATE 1 2", "bidirectional_test": {"round_trips": 12, "median_ms": 55.0, "max_ms": 171.0, "retries": 0, "samples_ms": [171.0, 47.0, 94.0, 31.0, 63.0, 78.0, 47.0, 31.0, 78.0, 47.0, 78.0, 47.0]}}

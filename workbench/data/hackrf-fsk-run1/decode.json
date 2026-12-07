@@ -1,0 +1,3297 @@
+{
+  "counts": {
+    "off-first XIAO": {
+      "clips": 16,
+      "eligible": 16,
+      "A": 0,
+      "B": 0,
+      "crcs": {},
+      "best_A": 26,
+      "best_B": 26
+    },
+    "A XIAO": {
+      "clips": 32,
+      "eligible": 32,
+      "A": 0,
+      "B": 0,
+      "crcs": {},
+      "best_A": 26,
+      "best_B": 26
+    },
+    "B XIAO": {
+      "clips": 38,
+      "eligible": 38,
+      "A": 0,
+      "B": 0,
+      "crcs": {},
+      "best_A": 27,
+      "best_B": 26
+    },
+    "off-last XIAO": {
+      "clips": 19,
+      "eligible": 19,
+      "A": 0,
+      "B": 0,
+      "crcs": {},
+      "best_A": 27,
+      "best_B": 27
+    }
+  },
+  "clips": [
+    {
+      "key": "clip0000",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 0.219,
+      "crc": "b4fca9dc",
+      "cursor": 221,
+      "previous_crc": "a7c9cdda",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 54,
+          "phase": 4,
+          "mid_hz": -40000,
+          "mark_hz": 84492,
+          "space_hz": -10962
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 46,
+          "phase": 1,
+          "mid_hz": 60000,
+          "mark_hz": 64302,
+          "space_hz": 59579
+        }
+      }
+    },
+    {
+      "key": "clip0001",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 0.344,
+      "crc": "79c07b64",
+      "cursor": 221,
+      "previous_crc": "b4fca9dc",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 15,
+          "phase": 0,
+          "mid_hz": 20000,
+          "mark_hz": -3309,
+          "space_hz": 15958
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 50,
+          "phase": 0,
+          "mid_hz": 20000,
+          "mark_hz": 29264,
+          "space_hz": 2597
+        }
+      }
+    },
+    {
+      "key": "clip0002",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 0.547,
+      "crc": "d75c3887",
+      "cursor": 221,
+      "previous_crc": "79c07b64",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 55,
+          "phase": 0,
+          "mid_hz": -40000,
+          "mark_hz": 3480,
+          "space_hz": 11017
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 35,
+          "phase": 0,
+          "mid_hz": -20000,
+          "mark_hz": -7536,
+          "space_hz": 20403
+        }
+      }
+    },
+    {
+      "key": "clip0003",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 0.687,
+      "crc": "fccc0823",
+      "cursor": 221,
+      "previous_crc": "d75c3887",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 28,
+          "phase": 3,
+          "mid_hz": 20000,
+          "mark_hz": 13092,
+          "space_hz": -3270
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 32,
+          "phase": 2,
+          "mid_hz": 0,
+          "mark_hz": 5582,
+          "space_hz": -4875
+        }
+      }
+    },
+    {
+      "key": "clip0004",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 0.812,
+      "crc": "d598f481",
+      "cursor": 221,
+      "previous_crc": "fccc0823",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 22,
+          "phase": 2,
+          "mid_hz": 0,
+          "mark_hz": 26164,
+          "space_hz": 7600
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 33,
+          "phase": 3,
+          "mid_hz": -20000,
+          "mark_hz": 20210,
+          "space_hz": -7169
+        }
+      }
+    },
+    {
+      "key": "clip0005",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 0.953,
+      "crc": "fa1fe200",
+      "cursor": 221,
+      "previous_crc": "d598f481",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 16,
+          "phase": 1,
+          "mid_hz": -80000,
+          "mark_hz": 26981,
+          "space_hz": -59993
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 42,
+          "phase": 2,
+          "mid_hz": 20000,
+          "mark_hz": 20060,
+          "space_hz": -2486
+        }
+      }
+    },
+    {
+      "key": "clip0006",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 1.344,
+      "crc": "e0a9c33c",
+      "cursor": 221,
+      "previous_crc": "fa1fe200",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 27,
+          "phase": 2,
+          "mid_hz": 0,
+          "mark_hz": 47633,
+          "space_hz": 21036
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 26,
+          "sample": 43,
+          "phase": 3,
+          "mid_hz": 40000,
+          "mark_hz": 48275,
+          "space_hz": 10108
+        }
+      }
+    },
+    {
+      "key": "clip0007",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 1.484,
+      "crc": "422fa69d",
+      "cursor": 221,
+      "previous_crc": "e0a9c33c",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 32,
+          "phase": 2,
+          "mid_hz": 40000,
+          "mark_hz": 43193,
+          "space_hz": 9578
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 29,
+          "phase": 4,
+          "mid_hz": -40000,
+          "mark_hz": 31635,
+          "space_hz": -8340
+        }
+      }
+    },
+    {
+      "key": "clip0008",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 1.609,
+      "crc": "85f14acf",
+      "cursor": 222,
+      "previous_crc": "422fa69d",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 26,
+          "sample": 61,
+          "phase": 1,
+          "mid_hz": -20000,
+          "mark_hz": 13587,
+          "space_hz": 17747
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 60,
+          "phase": 0,
+          "mid_hz": 20000,
+          "mark_hz": 72289,
+          "space_hz": -8253
+        }
+      }
+    },
+    {
+      "key": "clip0009",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 1.75,
+      "crc": "b9853bc6",
+      "cursor": 479,
+      "previous_crc": "85f14acf",
+      "start": 0,
+      "samples": 460,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 177,
+          "phase": 2,
+          "mid_hz": -20000,
+          "mark_hz": 1084,
+          "space_hz": -16370
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 218,
+          "phase": 3,
+          "mid_hz": 0,
+          "mark_hz": 21942,
+          "space_hz": -11364
+        }
+      }
+    },
+    {
+      "key": "clip0010",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 2.265,
+      "crc": "96e523d5",
+      "cursor": 449,
+      "previous_crc": "b9853bc6",
+      "start": 4,
+      "samples": 445,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 26,
+          "sample": 263,
+          "phase": 3,
+          "mid_hz": 0,
+          "mark_hz": 19596,
+          "space_hz": -20884
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 80,
+          "phase": 0,
+          "mid_hz": 0,
+          "mark_hz": 1003,
+          "space_hz": -17225
+        }
+      }
+    },
+    {
+      "key": "clip0011",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 2.422,
+      "crc": "1df195e1",
+      "cursor": 222,
+      "previous_crc": "96e523d5",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 59,
+          "phase": 4,
+          "mid_hz": -20000,
+          "mark_hz": 29442,
+          "space_hz": 21184
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 19,
+          "phase": 4,
+          "mid_hz": 20000,
+          "mark_hz": 29442,
+          "space_hz": 10230
+        }
+      }
+    },
+    {
+      "key": "clip0012",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 2.687,
+      "crc": "7737e0d5",
+      "cursor": 222,
+      "previous_crc": "1df195e1",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 45,
+          "phase": 0,
+          "mid_hz": -60000,
+          "mark_hz": 83432,
+          "space_hz": 14584
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 25,
+          "phase": 0,
+          "mid_hz": 40000,
+          "mark_hz": 64626,
+          "space_hz": 54420
+        }
+      }
+    },
+    {
+      "key": "clip0013",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 2.812,
+      "crc": "d7fedb8b",
+      "cursor": 222,
+      "previous_crc": "7737e0d5",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 20,
+          "phase": 0,
+          "mid_hz": 60000,
+          "mark_hz": 289,
+          "space_hz": -5715
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 0,
+          "phase": 0,
+          "mid_hz": 0,
+          "mark_hz": 26076,
+          "space_hz": -17096
+        }
+      }
+    },
+    {
+      "key": "clip0014",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 2.937,
+      "crc": "0ba3838d",
+      "cursor": 221,
+      "previous_crc": "d7fedb8b",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 12,
+          "phase": 2,
+          "mid_hz": -60000,
+          "mark_hz": 35407,
+          "space_hz": 57193
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 48,
+          "phase": 3,
+          "mid_hz": 60000,
+          "mark_hz": 29749,
+          "space_hz": -44337
+        }
+      }
+    },
+    {
+      "key": "clip0015",
+      "board": "XIAO",
+      "phase": "off-first",
+      "seconds": 3.078,
+      "crc": "71b3be47",
+      "cursor": 221,
+      "previous_crc": "0ba3838d",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 17,
+          "phase": 2,
+          "mid_hz": 80000,
+          "mark_hz": 22076,
+          "space_hz": -2351
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 41,
+          "phase": 1,
+          "mid_hz": 40000,
+          "mark_hz": 2295,
+          "space_hz": 8814
+        }
+      }
+    },
+    {
+      "key": "clip0016",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 0.078,
+      "crc": "1de9e449",
+      "cursor": 221,
+      "previous_crc": "71b3be47",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 43,
+          "phase": 3,
+          "mid_hz": 40000,
+          "mark_hz": 40194,
+          "space_hz": 3499
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 21,
+          "sample": 25,
+          "phase": 0,
+          "mid_hz": 20000,
+          "mark_hz": 14133,
+          "space_hz": -3798
+        }
+      }
+    },
+    {
+      "key": "clip0017",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 0.218,
+      "crc": "f929c421",
+      "cursor": 222,
+      "previous_crc": "1de9e449",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 38,
+          "phase": 3,
+          "mid_hz": -20000,
+          "mark_hz": 4754,
+          "space_hz": 17632
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 38,
+          "phase": 3,
+          "mid_hz": 20000,
+          "mark_hz": 22925,
+          "space_hz": -397
+        }
+      }
+    },
+    {
+      "key": "clip0018",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 0.64,
+      "crc": "1858e9d3",
+      "cursor": 221,
+      "previous_crc": "f929c421",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 61,
+          "phase": 1,
+          "mid_hz": 0,
+          "mark_hz": 33763,
+          "space_hz": 20063
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 20,
+          "phase": 0,
+          "mid_hz": -20000,
+          "mark_hz": 21773,
+          "space_hz": 24332
+        }
+      }
+    },
+    {
+      "key": "clip0019",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 0.906,
+      "crc": "7813a823",
+      "cursor": 221,
+      "previous_crc": "1858e9d3",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 52,
+          "phase": 2,
+          "mid_hz": 0,
+          "mark_hz": 24791,
+          "space_hz": 15735
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 56,
+          "phase": 1,
+          "mid_hz": -20000,
+          "mark_hz": 27709,
+          "space_hz": -48695
+        }
+      }
+    },
+    {
+      "key": "clip0020",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 1.031,
+      "crc": "bf9844d0",
+      "cursor": 221,
+      "previous_crc": "7813a823",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 36,
+          "phase": 1,
+          "mid_hz": 40000,
+          "mark_hz": 74283,
+          "space_hz": -32614
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 52,
+          "phase": 2,
+          "mid_hz": 20000,
+          "mark_hz": 147160,
+          "space_hz": 11081
+        }
+      }
+    },
+    {
+      "key": "clip0021",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 1.156,
+      "crc": "c2bdf010",
+      "cursor": 222,
+      "previous_crc": "bf9844d0",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 26,
+          "sample": 12,
+          "phase": 2,
+          "mid_hz": 0,
+          "mark_hz": 10385,
+          "space_hz": -11606
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 12,
+          "phase": 2,
+          "mid_hz": 40000,
+          "mark_hz": 21744,
+          "space_hz": -2127
+        }
+      }
+    },
+    {
+      "key": "clip0022",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 1.312,
+      "crc": "8219ec9f",
+      "cursor": 221,
+      "previous_crc": "c2bdf010",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 61,
+          "phase": 1,
+          "mid_hz": 0,
+          "mark_hz": -8453,
+          "space_hz": -9999
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 19,
+          "phase": 4,
+          "mid_hz": -20000,
+          "mark_hz": 15747,
+          "space_hz": -4213
+        }
+      }
+    },
+    {
+      "key": "clip0023",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 1.437,
+      "crc": "af995ded",
+      "cursor": 221,
+      "previous_crc": "8219ec9f",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 11,
+          "phase": 1,
+          "mid_hz": 0,
+          "mark_hz": 61368,
+          "space_hz": 9723
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 1,
+          "phase": 1,
+          "mid_hz": -40000,
+          "mark_hz": 54264,
+          "space_hz": 36187
+        }
+      }
+    },
+    {
+      "key": "clip0024",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 1.843,
+      "crc": "7f194acc",
+      "cursor": 222,
+      "previous_crc": "af995ded",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 1,
+          "phase": 1,
+          "mid_hz": 40000,
+          "mark_hz": 220,
+          "space_hz": 19890
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 34,
+          "phase": 4,
+          "mid_hz": 0,
+          "mark_hz": -10837,
+          "space_hz": -1792
+        }
+      }
+    },
+    {
+      "key": "clip0025",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 1.968,
+      "crc": "a7a1773f",
+      "cursor": 221,
+      "previous_crc": "7f194acc",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 46,
+          "phase": 1,
+          "mid_hz": 0,
+          "mark_hz": 25051,
+          "space_hz": 3651
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 18,
+          "phase": 3,
+          "mid_hz": 0,
+          "mark_hz": 17794,
+          "space_hz": 10061
+        }
+      }
+    },
+    {
+      "key": "clip0026",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 2.797,
+      "crc": "08b94d1f",
+      "cursor": 222,
+      "previous_crc": "a7a1773f",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 62,
+          "phase": 2,
+          "mid_hz": -80000,
+          "mark_hz": 12256,
+          "space_hz": -45492
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 54,
+          "phase": 4,
+          "mid_hz": 20000,
+          "mark_hz": 50522,
+          "space_hz": 3488
+        }
+      }
+    },
+    {
+      "key": "clip0027",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 2.937,
+      "crc": "7ef1292d",
+      "cursor": 221,
+      "previous_crc": "08b94d1f",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 26,
+          "sample": 4,
+          "phase": 4,
+          "mid_hz": 40000,
+          "mark_hz": 76683,
+          "space_hz": 3323
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 45,
+          "phase": 0,
+          "mid_hz": -20000,
+          "mark_hz": 73576,
+          "space_hz": -5057
+        }
+      }
+    },
+    {
+      "key": "clip0028",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 3.062,
+      "crc": "5cc9da76",
+      "cursor": 222,
+      "previous_crc": "7ef1292d",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 40,
+          "phase": 0,
+          "mid_hz": 0,
+          "mark_hz": 20363,
+          "space_hz": 24417
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 23,
+          "phase": 3,
+          "mid_hz": 20000,
+          "mark_hz": 61427,
+          "space_hz": 4151
+        }
+      }
+    },
+    {
+      "key": "clip0029",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 3.328,
+      "crc": "fdd087c1",
+      "cursor": 222,
+      "previous_crc": "5cc9da76",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 41,
+          "phase": 1,
+          "mid_hz": 60000,
+          "mark_hz": 16553,
+          "space_hz": -13129
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 42,
+          "phase": 2,
+          "mid_hz": -80000,
+          "mark_hz": 41317,
+          "space_hz": -15461
+        }
+      }
+    },
+    {
+      "key": "clip0030",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 3.453,
+      "crc": "22d40ecf",
+      "cursor": 221,
+      "previous_crc": "fdd087c1",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 15,
+          "phase": 0,
+          "mid_hz": -20000,
+          "mark_hz": 17832,
+          "space_hz": 6880
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 12,
+          "phase": 2,
+          "mid_hz": 20000,
+          "mark_hz": 16557,
+          "space_hz": 5618
+        }
+      }
+    },
+    {
+      "key": "clip0031",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 3.593,
+      "crc": "f84bd96a",
+      "cursor": 222,
+      "previous_crc": "22d40ecf",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 20,
+          "phase": 0,
+          "mid_hz": -40000,
+          "mark_hz": 27085,
+          "space_hz": -3132
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 26,
+          "sample": 0,
+          "phase": 0,
+          "mid_hz": 0,
+          "mark_hz": 7805,
+          "space_hz": 1911
+        }
+      }
+    },
+    {
+      "key": "clip0032",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 3.718,
+      "crc": "74ba3d6f",
+      "cursor": 221,
+      "previous_crc": "f84bd96a",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 9,
+          "phase": 4,
+          "mid_hz": -40000,
+          "mark_hz": 72144,
+          "space_hz": 56084
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 12,
+          "phase": 2,
+          "mid_hz": -20000,
+          "mark_hz": 84572,
+          "space_hz": -16560
+        }
+      }
+    },
+    {
+      "key": "clip0033",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 3.843,
+      "crc": "1bdd1d02",
+      "cursor": 222,
+      "previous_crc": "74ba3d6f",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 21,
+          "sample": 20,
+          "phase": 0,
+          "mid_hz": 0,
+          "mark_hz": -5683,
+          "space_hz": -5507
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 35,
+          "phase": 0,
+          "mid_hz": 0,
+          "mark_hz": 3301,
+          "space_hz": -13405
+        }
+      }
+    },
+    {
+      "key": "clip0034",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 4.14,
+      "crc": "bffe48be",
+      "cursor": 222,
+      "previous_crc": "1bdd1d02",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 53,
+          "phase": 3,
+          "mid_hz": -20000,
+          "mark_hz": 34027,
+          "space_hz": -25056
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 26,
+          "phase": 1,
+          "mid_hz": -20000,
+          "mark_hz": 50555,
+          "space_hz": -38389
+        }
+      }
+    },
+    {
+      "key": "clip0035",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 4.265,
+      "crc": "1e909d56",
+      "cursor": 222,
+      "previous_crc": "bffe48be",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 21,
+          "sample": 15,
+          "phase": 0,
+          "mid_hz": 20000,
+          "mark_hz": 31665,
+          "space_hz": 11867
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 13,
+          "phase": 3,
+          "mid_hz": 0,
+          "mark_hz": 28647,
+          "space_hz": 18646
+        }
+      }
+    },
+    {
+      "key": "clip0036",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 4.39,
+      "crc": "ae6595b5",
+      "cursor": 222,
+      "previous_crc": "1e909d56",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 17,
+          "phase": 2,
+          "mid_hz": 20000,
+          "mark_hz": 22596,
+          "space_hz": 770
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 15,
+          "phase": 0,
+          "mid_hz": -20000,
+          "mark_hz": 3034,
+          "space_hz": 20510
+        }
+      }
+    },
+    {
+      "key": "clip0037",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 4.531,
+      "crc": "1afa8e0e",
+      "cursor": 221,
+      "previous_crc": "ae6595b5",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 28,
+          "phase": 3,
+          "mid_hz": -20000,
+          "mark_hz": 7491,
+          "space_hz": -24023
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 53,
+          "phase": 3,
+          "mid_hz": -20000,
+          "mark_hz": 18441,
+          "space_hz": -47881
+        }
+      }
+    },
+    {
+      "key": "clip0038",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 4.781,
+      "crc": "f025f0dd",
+      "cursor": 221,
+      "previous_crc": "1afa8e0e",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 2,
+          "phase": 2,
+          "mid_hz": 0,
+          "mark_hz": -389,
+          "space_hz": 19643
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 52,
+          "phase": 2,
+          "mid_hz": 0,
+          "mark_hz": 67054,
+          "space_hz": 20306
+        }
+      }
+    },
+    {
+      "key": "clip0039",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 4.922,
+      "crc": "99712bfe",
+      "cursor": 221,
+      "previous_crc": "f025f0dd",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 56,
+          "phase": 1,
+          "mid_hz": 40000,
+          "mark_hz": 67672,
+          "space_hz": 6303
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 23,
+          "phase": 3,
+          "mid_hz": 0,
+          "mark_hz": 15265,
+          "space_hz": 8837
+        }
+      }
+    },
+    {
+      "key": "clip0040",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 5.078,
+      "crc": "96b41f3c",
+      "cursor": 222,
+      "previous_crc": "99712bfe",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 23,
+          "phase": 3,
+          "mid_hz": -20000,
+          "mark_hz": 30134,
+          "space_hz": 34946
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 60,
+          "phase": 0,
+          "mid_hz": 60000,
+          "mark_hz": 83150,
+          "space_hz": 21539
+        }
+      }
+    },
+    {
+      "key": "clip0041",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 5.203,
+      "crc": "6ba6c072",
+      "cursor": 222,
+      "previous_crc": "96b41f3c",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 47,
+          "phase": 2,
+          "mid_hz": -40000,
+          "mark_hz": 73052,
+          "space_hz": 63158
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 5,
+          "phase": 0,
+          "mid_hz": 20000,
+          "mark_hz": 68824,
+          "space_hz": -4617
+        }
+      }
+    },
+    {
+      "key": "clip0042",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 5.328,
+      "crc": "2da324af",
+      "cursor": 222,
+      "previous_crc": "6ba6c072",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 44,
+          "phase": 4,
+          "mid_hz": 60000,
+          "mark_hz": -549,
+          "space_hz": 18542
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 40,
+          "phase": 0,
+          "mid_hz": 80000,
+          "mark_hz": 27071,
+          "space_hz": 34436
+        }
+      }
+    },
+    {
+      "key": "clip0043",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 5.593,
+      "crc": "8b9d1e87",
+      "cursor": 222,
+      "previous_crc": "2da324af",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 44,
+          "phase": 4,
+          "mid_hz": 0,
+          "mark_hz": 1983,
+          "space_hz": -3071
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 50,
+          "phase": 0,
+          "mid_hz": -40000,
+          "mark_hz": 22486,
+          "space_hz": -10030
+        }
+      }
+    },
+    {
+      "key": "clip0044",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 5.718,
+      "crc": "4128f323",
+      "cursor": 222,
+      "previous_crc": "8b9d1e87",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 5,
+          "phase": 0,
+          "mid_hz": 40000,
+          "mark_hz": 3741,
+          "space_hz": 267
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 50,
+          "phase": 0,
+          "mid_hz": -40000,
+          "mark_hz": 15282,
+          "space_hz": -14137
+        }
+      }
+    },
+    {
+      "key": "clip0045",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 5.843,
+      "crc": "33ea9839",
+      "cursor": 221,
+      "previous_crc": "4128f323",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 29,
+          "phase": 4,
+          "mid_hz": 20000,
+          "mark_hz": 34973,
+          "space_hz": -32301
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 15,
+          "phase": 0,
+          "mid_hz": -20000,
+          "mark_hz": 63301,
+          "space_hz": -15755
+        }
+      }
+    },
+    {
+      "key": "clip0046",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 6.015,
+      "crc": "c71ab3e8",
+      "cursor": 221,
+      "previous_crc": "33ea9839",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 57,
+          "phase": 2,
+          "mid_hz": 0,
+          "mark_hz": 5219,
+          "space_hz": -8779
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 28,
+          "phase": 3,
+          "mid_hz": 0,
+          "mark_hz": 23153,
+          "space_hz": -13683
+        }
+      }
+    },
+    {
+      "key": "clip0047",
+      "board": "XIAO",
+      "phase": "A",
+      "seconds": 6.156,
+      "crc": "b662b991",
+      "cursor": 221,
+      "previous_crc": "c71ab3e8",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 60,
+          "phase": 0,
+          "mid_hz": 0,
+          "mark_hz": 7738,
+          "space_hz": -14572
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 42,
+          "phase": 2,
+          "mid_hz": 20000,
+          "mark_hz": 12547,
+          "space_hz": -1976
+        }
+      }
+    },
+    {
+      "key": "clip0048",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 0.078,
+      "crc": "544e2209",
+      "cursor": 221,
+      "previous_crc": "b662b991",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 43,
+          "phase": 3,
+          "mid_hz": -60000,
+          "mark_hz": 84146,
+          "space_hz": 61045
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 26,
+          "sample": 28,
+          "phase": 3,
+          "mid_hz": -80000,
+          "mark_hz": 74618,
+          "space_hz": 84146
+        }
+      }
+    },
+    {
+      "key": "clip0049",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 0.218,
+      "crc": "33b19b11",
+      "cursor": 222,
+      "previous_crc": "544e2209",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 52,
+          "phase": 2,
+          "mid_hz": 20000,
+          "mark_hz": 45002,
+          "space_hz": 31126
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 4,
+          "phase": 4,
+          "mid_hz": 80000,
+          "mark_hz": 53064,
+          "space_hz": 19571
+        }
+      }
+    },
+    {
+      "key": "clip0050",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 0.359,
+      "crc": "3310a942",
+      "cursor": 221,
+      "previous_crc": "33b19b11",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 51,
+          "phase": 1,
+          "mid_hz": 0,
+          "mark_hz": 17340,
+          "space_hz": -5127
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 59,
+          "phase": 4,
+          "mid_hz": -20000,
+          "mark_hz": 4444,
+          "space_hz": -5868
+        }
+      }
+    },
+    {
+      "key": "clip0051",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 0.64,
+      "crc": "d3043af2",
+      "cursor": 221,
+      "previous_crc": "3310a942",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 28,
+          "phase": 3,
+          "mid_hz": -40000,
+          "mark_hz": 58433,
+          "space_hz": -20400
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 6,
+          "phase": 1,
+          "mid_hz": -80000,
+          "mark_hz": 66141,
+          "space_hz": 15790
+        }
+      }
+    },
+    {
+      "key": "clip0052",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 0.765,
+      "crc": "d07dd5f4",
+      "cursor": 221,
+      "previous_crc": "d3043af2",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 0,
+          "phase": 0,
+          "mid_hz": 0,
+          "mark_hz": 9994,
+          "space_hz": -23554
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 50,
+          "phase": 0,
+          "mid_hz": 0,
+          "mark_hz": -12971,
+          "space_hz": -17944
+        }
+      }
+    },
+    {
+      "key": "clip0053",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 0.89,
+      "crc": "fb900810",
+      "cursor": 221,
+      "previous_crc": "d07dd5f4",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 50,
+          "phase": 0,
+          "mid_hz": 0,
+          "mark_hz": 63150,
+          "space_hz": 7108
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 35,
+          "phase": 0,
+          "mid_hz": 20000,
+          "mark_hz": 91386,
+          "space_hz": 20202
+        }
+      }
+    },
+    {
+      "key": "clip0054",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 1.281,
+      "crc": "ebf0c143",
+      "cursor": 221,
+      "previous_crc": "fb900810",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 55,
+          "phase": 0,
+          "mid_hz": -20000,
+          "mark_hz": 27817,
+          "space_hz": 559
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 8,
+          "phase": 3,
+          "mid_hz": 0,
+          "mark_hz": 14300,
+          "space_hz": 15010
+        }
+      }
+    },
+    {
+      "key": "clip0055",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 1.437,
+      "crc": "f401d9e4",
+      "cursor": 221,
+      "previous_crc": "ebf0c143",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 20,
+          "phase": 0,
+          "mid_hz": 20000,
+          "mark_hz": 44550,
+          "space_hz": 52408
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 37,
+          "phase": 2,
+          "mid_hz": -60000,
+          "mark_hz": 59923,
+          "space_hz": -25156
+        }
+      }
+    },
+    {
+      "key": "clip0056",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 1.578,
+      "crc": "cd8d25c7",
+      "cursor": 222,
+      "previous_crc": "f401d9e4",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 21,
+          "phase": 1,
+          "mid_hz": -40000,
+          "mark_hz": 60010,
+          "space_hz": -21340
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 39,
+          "phase": 4,
+          "mid_hz": 0,
+          "mark_hz": 30900,
+          "space_hz": 15765
+        }
+      }
+    },
+    {
+      "key": "clip0057",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 1.703,
+      "crc": "fc5ca99c",
+      "cursor": 222,
+      "previous_crc": "cd8d25c7",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 47,
+          "phase": 2,
+          "mid_hz": 20000,
+          "mark_hz": -5348,
+          "space_hz": -40748
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 31,
+          "phase": 1,
+          "mid_hz": 40000,
+          "mark_hz": 8141,
+          "space_hz": 26362
+        }
+      }
+    },
+    {
+      "key": "clip0058",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 1.828,
+      "crc": "ef1b85db",
+      "cursor": 221,
+      "previous_crc": "fc5ca99c",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 15,
+          "phase": 0,
+          "mid_hz": 40000,
+          "mark_hz": 36211,
+          "space_hz": 4440
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 4,
+          "phase": 4,
+          "mid_hz": 0,
+          "mark_hz": 71203,
+          "space_hz": -25308
+        }
+      }
+    },
+    {
+      "key": "clip0059",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 1.968,
+      "crc": "8c4345d8",
+      "cursor": 221,
+      "previous_crc": "ef1b85db",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 31,
+          "phase": 1,
+          "mid_hz": 20000,
+          "mark_hz": 34247,
+          "space_hz": -913
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 44,
+          "phase": 4,
+          "mid_hz": 60000,
+          "mark_hz": 72675,
+          "space_hz": -8134
+        }
+      }
+    },
+    {
+      "key": "clip0060",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 2.093,
+      "crc": "487b3ee9",
+      "cursor": 509,
+      "previous_crc": "8c4345d8",
+      "start": 0,
+      "samples": 509,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 26,
+          "sample": 204,
+          "phase": 4,
+          "mid_hz": 0,
+          "mark_hz": 52847,
+          "space_hz": 20985
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 230,
+          "phase": 0,
+          "mid_hz": 40000,
+          "mark_hz": 82342,
+          "space_hz": 12010
+        }
+      }
+    },
+    {
+      "key": "clip0061",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 2.234,
+      "crc": "f35b5b1f",
+      "cursor": 221,
+      "previous_crc": "487b3ee9",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 30,
+          "phase": 0,
+          "mid_hz": -80000,
+          "mark_hz": 24318,
+          "space_hz": 14130
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 52,
+          "phase": 2,
+          "mid_hz": -40000,
+          "mark_hz": 18932,
+          "space_hz": -20549
+        }
+      }
+    },
+    {
+      "key": "clip0062",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 2.375,
+      "crc": "42a72195",
+      "cursor": 221,
+      "previous_crc": "f35b5b1f",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 26,
+          "phase": 1,
+          "mid_hz": 0,
+          "mark_hz": 12953,
+          "space_hz": -4843
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 55,
+          "phase": 0,
+          "mid_hz": 40000,
+          "mark_hz": 21005,
+          "space_hz": -14105
+        }
+      }
+    },
+    {
+      "key": "clip0063",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 2.5,
+      "crc": "f28ed62d",
+      "cursor": 222,
+      "previous_crc": "42a72195",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 38,
+          "phase": 3,
+          "mid_hz": -40000,
+          "mark_hz": 20952,
+          "space_hz": 16601
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 42,
+          "phase": 2,
+          "mid_hz": 40000,
+          "mark_hz": 74924,
+          "space_hz": 9601
+        }
+      }
+    },
+    {
+      "key": "clip0064",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 2.625,
+      "crc": "56cd28d7",
+      "cursor": 222,
+      "previous_crc": "f28ed62d",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 2,
+          "phase": 2,
+          "mid_hz": 0,
+          "mark_hz": 13917,
+          "space_hz": 5458
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 12,
+          "phase": 2,
+          "mid_hz": 0,
+          "mark_hz": 28023,
+          "space_hz": -12763
+        }
+      }
+    },
+    {
+      "key": "clip0065",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 2.89,
+      "crc": "12c28c34",
+      "cursor": 221,
+      "previous_crc": "56cd28d7",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 30,
+          "phase": 0,
+          "mid_hz": 40000,
+          "mark_hz": 15552,
+          "space_hz": 7355
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 1,
+          "phase": 1,
+          "mid_hz": 40000,
+          "mark_hz": 14115,
+          "space_hz": 27471
+        }
+      }
+    },
+    {
+      "key": "clip0066",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 3.015,
+      "crc": "28d13989",
+      "cursor": 221,
+      "previous_crc": "12c28c34",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 17,
+          "phase": 2,
+          "mid_hz": 80000,
+          "mark_hz": 111387,
+          "space_hz": 36338
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 37,
+          "phase": 2,
+          "mid_hz": 0,
+          "mark_hz": 89401,
+          "space_hz": 24669
+        }
+      }
+    },
+    {
+      "key": "clip0067",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 3.312,
+      "crc": "b12b8ced",
+      "cursor": 221,
+      "previous_crc": "28d13989",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 50,
+          "phase": 0,
+          "mid_hz": 40000,
+          "mark_hz": 63828,
+          "space_hz": 29184
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 43,
+          "phase": 3,
+          "mid_hz": -80000,
+          "mark_hz": 81816,
+          "space_hz": 102683
+        }
+      }
+    },
+    {
+      "key": "clip0068",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 3.437,
+      "crc": "c96ca775",
+      "cursor": 222,
+      "previous_crc": "b12b8ced",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 57,
+          "phase": 2,
+          "mid_hz": -60000,
+          "mark_hz": 105158,
+          "space_hz": -6317
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 39,
+          "phase": 4,
+          "mid_hz": 40000,
+          "mark_hz": 64634,
+          "space_hz": 24907
+        }
+      }
+    },
+    {
+      "key": "clip0069",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 3.703,
+      "crc": "560ed015",
+      "cursor": 221,
+      "previous_crc": "c96ca775",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 44,
+          "phase": 4,
+          "mid_hz": 0,
+          "mark_hz": 19734,
+          "space_hz": -12323
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 15,
+          "phase": 0,
+          "mid_hz": -20000,
+          "mark_hz": -13818,
+          "space_hz": 3887
+        }
+      }
+    },
+    {
+      "key": "clip0070",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 3.828,
+      "crc": "a25b51d5",
+      "cursor": 221,
+      "previous_crc": "560ed015",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 10,
+          "phase": 0,
+          "mid_hz": 40000,
+          "mark_hz": 54217,
+          "space_hz": 22834
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 46,
+          "phase": 1,
+          "mid_hz": -80000,
+          "mark_hz": 30618,
+          "space_hz": 23531
+        }
+      }
+    },
+    {
+      "key": "clip0071",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 4.093,
+      "crc": "ce1dce0c",
+      "cursor": 221,
+      "previous_crc": "a25b51d5",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 19,
+          "phase": 4,
+          "mid_hz": 0,
+          "mark_hz": 37868,
+          "space_hz": 4188
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 41,
+          "phase": 1,
+          "mid_hz": -40000,
+          "mark_hz": 9266,
+          "space_hz": 3998
+        }
+      }
+    },
+    {
+      "key": "clip0072",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 4.25,
+      "crc": "c95bd00b",
+      "cursor": 221,
+      "previous_crc": "ce1dce0c",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 24,
+          "phase": 4,
+          "mid_hz": 20000,
+          "mark_hz": -14551,
+          "space_hz": 50019
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 8,
+          "phase": 3,
+          "mid_hz": -80000,
+          "mark_hz": 47503,
+          "space_hz": -8305
+        }
+      }
+    },
+    {
+      "key": "clip0073",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 4.375,
+      "crc": "4cb627f7",
+      "cursor": 222,
+      "previous_crc": "c95bd00b",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 59,
+          "phase": 4,
+          "mid_hz": 0,
+          "mark_hz": 19864,
+          "space_hz": 7126
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 15,
+          "phase": 0,
+          "mid_hz": -20000,
+          "mark_hz": 16036,
+          "space_hz": -19766
+        }
+      }
+    },
+    {
+      "key": "clip0074",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 4.515,
+      "crc": "99def327",
+      "cursor": 221,
+      "previous_crc": "4cb627f7",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 13,
+          "phase": 3,
+          "mid_hz": 0,
+          "mark_hz": 19596,
+          "space_hz": 16907
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 52,
+          "phase": 2,
+          "mid_hz": 20000,
+          "mark_hz": 13249,
+          "space_hz": 16988
+        }
+      }
+    },
+    {
+      "key": "clip0075",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 4.64,
+      "crc": "8939463e",
+      "cursor": 221,
+      "previous_crc": "99def327",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 20,
+          "phase": 0,
+          "mid_hz": 40000,
+          "mark_hz": 27127,
+          "space_hz": 5861
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 54,
+          "phase": 4,
+          "mid_hz": 20000,
+          "mark_hz": 48776,
+          "space_hz": 8690
+        }
+      }
+    },
+    {
+      "key": "clip0076",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 4.765,
+      "crc": "36bc5050",
+      "cursor": 221,
+      "previous_crc": "8939463e",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 20,
+          "phase": 0,
+          "mid_hz": 40000,
+          "mark_hz": 19654,
+          "space_hz": 20048
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 45,
+          "phase": 0,
+          "mid_hz": 20000,
+          "mark_hz": 11334,
+          "space_hz": 12177
+        }
+      }
+    },
+    {
+      "key": "clip0077",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 4.906,
+      "crc": "0cd4b20a",
+      "cursor": 222,
+      "previous_crc": "36bc5050",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 45,
+          "phase": 0,
+          "mid_hz": 0,
+          "mark_hz": 71119,
+          "space_hz": -12860
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 25,
+          "phase": 0,
+          "mid_hz": 20000,
+          "mark_hz": 70334,
+          "space_hz": -6566
+        }
+      }
+    },
+    {
+      "key": "clip0078",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 5.031,
+      "crc": "42c891a6",
+      "cursor": 222,
+      "previous_crc": "0cd4b20a",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 8,
+          "phase": 3,
+          "mid_hz": -20000,
+          "mark_hz": 95700,
+          "space_hz": -7447
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 26,
+          "sample": 34,
+          "phase": 4,
+          "mid_hz": 20000,
+          "mark_hz": 58917,
+          "space_hz": -9684
+        }
+      }
+    },
+    {
+      "key": "clip0079",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 5.203,
+      "crc": "eb921a5a",
+      "cursor": 221,
+      "previous_crc": "42c891a6",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 27,
+          "sample": 16,
+          "phase": 1,
+          "mid_hz": 20000,
+          "mark_hz": 32581,
+          "space_hz": -1637
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 24,
+          "phase": 4,
+          "mid_hz": -40000,
+          "mark_hz": 9815,
+          "space_hz": -2119
+        }
+      }
+    },
+    {
+      "key": "clip0080",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 5.328,
+      "crc": "f2aeaf41",
+      "cursor": 222,
+      "previous_crc": "eb921a5a",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 9,
+          "phase": 4,
+          "mid_hz": 20000,
+          "mark_hz": -1722,
+          "space_hz": -8510
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 0,
+          "phase": 0,
+          "mid_hz": -20000,
+          "mark_hz": 2079,
+          "space_hz": -14223
+        }
+      }
+    },
+    {
+      "key": "clip0081",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 5.468,
+      "crc": "c7fec8bf",
+      "cursor": 222,
+      "previous_crc": "f2aeaf41",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 26,
+          "phase": 1,
+          "mid_hz": -40000,
+          "mark_hz": 40184,
+          "space_hz": 20327
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 46,
+          "phase": 1,
+          "mid_hz": -60000,
+          "mark_hz": 61719,
+          "space_hz": 19596
+        }
+      }
+    },
+    {
+      "key": "clip0082",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 5.593,
+      "crc": "3a5d69c7",
+      "cursor": 221,
+      "previous_crc": "c7fec8bf",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 4,
+          "phase": 4,
+          "mid_hz": 0,
+          "mark_hz": 29207,
+          "space_hz": 9870
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 45,
+          "phase": 0,
+          "mid_hz": 80000,
+          "mark_hz": 16424,
+          "space_hz": 32390
+        }
+      }
+    },
+    {
+      "key": "clip0083",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 5.734,
+      "crc": "6d3244f0",
+      "cursor": 222,
+      "previous_crc": "3a5d69c7",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 49,
+          "phase": 4,
+          "mid_hz": -80000,
+          "mark_hz": -7271,
+          "space_hz": -67046
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 42,
+          "phase": 2,
+          "mid_hz": 60000,
+          "mark_hz": 22953,
+          "space_hz": 3875
+        }
+      }
+    },
+    {
+      "key": "clip0084",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 6.0,
+      "crc": "54059296",
+      "cursor": 223,
+      "previous_crc": "6d3244f0",
+      "start": 0,
+      "samples": 223,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 23,
+          "phase": 3,
+          "mid_hz": 0,
+          "mark_hz": 7799,
+          "space_hz": -9211
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 21,
+          "phase": 1,
+          "mid_hz": 0,
+          "mark_hz": 8995,
+          "space_hz": -1431
+        }
+      }
+    },
+    {
+      "key": "clip0085",
+      "board": "XIAO",
+      "phase": "B",
+      "seconds": 6.14,
+      "crc": "b9e6b860",
+      "cursor": 222,
+      "previous_crc": "54059296",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 13,
+          "phase": 3,
+          "mid_hz": -20000,
+          "mark_hz": -8395,
+          "space_hz": -27378
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 8,
+          "phase": 3,
+          "mid_hz": -40000,
+          "mark_hz": -19373,
+          "space_hz": -21428
+        }
+      }
+    },
+    {
+      "key": "clip0086",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 0.078,
+      "crc": "6fd02188",
+      "cursor": 222,
+      "previous_crc": "b9e6b860",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 29,
+          "phase": 4,
+          "mid_hz": 40000,
+          "mark_hz": 102502,
+          "space_hz": 22016
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 21,
+          "phase": 1,
+          "mid_hz": 80000,
+          "mark_hz": 24634,
+          "space_hz": 19249
+        }
+      }
+    },
+    {
+      "key": "clip0087",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 0.203,
+      "crc": "25d160d5",
+      "cursor": 532,
+      "previous_crc": "6fd02188",
+      "start": 0,
+      "samples": 513,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 0,
+          "phase": 0,
+          "mid_hz": 40000,
+          "mark_hz": 8468,
+          "space_hz": 22192
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 107,
+          "phase": 2,
+          "mid_hz": 0,
+          "mark_hz": 11071,
+          "space_hz": -12541
+        }
+      }
+    },
+    {
+      "key": "clip0088",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 0.328,
+      "crc": "a8f50544",
+      "cursor": 221,
+      "previous_crc": "25d160d5",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 48,
+          "phase": 3,
+          "mid_hz": 60000,
+          "mark_hz": 67264,
+          "space_hz": 38498
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 30,
+          "phase": 0,
+          "mid_hz": 60000,
+          "mark_hz": 109999,
+          "space_hz": 52217
+        }
+      }
+    },
+    {
+      "key": "clip0089",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 0.5,
+      "crc": "2ddbedb8",
+      "cursor": 221,
+      "previous_crc": "a8f50544",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 14,
+          "phase": 4,
+          "mid_hz": 20000,
+          "mark_hz": 27626,
+          "space_hz": -12776
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 51,
+          "phase": 1,
+          "mid_hz": 0,
+          "mark_hz": 13526,
+          "space_hz": -11168
+        }
+      }
+    },
+    {
+      "key": "clip0090",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 0.625,
+      "crc": "6f47ce10",
+      "cursor": 222,
+      "previous_crc": "2ddbedb8",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 35,
+          "phase": 0,
+          "mid_hz": 20000,
+          "mark_hz": 103427,
+          "space_hz": 13993
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 26,
+          "sample": 24,
+          "phase": 4,
+          "mid_hz": 0,
+          "mark_hz": 40974,
+          "space_hz": -22304
+        }
+      }
+    },
+    {
+      "key": "clip0091",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 0.765,
+      "crc": "e18c9bec",
+      "cursor": 222,
+      "previous_crc": "6f47ce10",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 48,
+          "phase": 3,
+          "mid_hz": 0,
+          "mark_hz": 31872,
+          "space_hz": -4355
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 38,
+          "phase": 3,
+          "mid_hz": -20000,
+          "mark_hz": 27040,
+          "space_hz": -13629
+        }
+      }
+    },
+    {
+      "key": "clip0092",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 0.89,
+      "crc": "ebb71899",
+      "cursor": 222,
+      "previous_crc": "e18c9bec",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 36,
+          "phase": 1,
+          "mid_hz": 80000,
+          "mark_hz": 46251,
+          "space_hz": 24462
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 45,
+          "phase": 0,
+          "mid_hz": 80000,
+          "mark_hz": 83243,
+          "space_hz": 48568
+        }
+      }
+    },
+    {
+      "key": "clip0093",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 1.031,
+      "crc": "a195b210",
+      "cursor": 222,
+      "previous_crc": "ebb71899",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 27,
+          "phase": 2,
+          "mid_hz": 0,
+          "mark_hz": 83288,
+          "space_hz": 3755
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 44,
+          "phase": 4,
+          "mid_hz": 0,
+          "mark_hz": 97387,
+          "space_hz": 64736
+        }
+      }
+    },
+    {
+      "key": "clip0094",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 1.172,
+      "crc": "86aa743a",
+      "cursor": 222,
+      "previous_crc": "a195b210",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 54,
+          "phase": 4,
+          "mid_hz": -20000,
+          "mark_hz": 10931,
+          "space_hz": -2279
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 25,
+          "phase": 0,
+          "mid_hz": -20000,
+          "mark_hz": 24333,
+          "space_hz": -815
+        }
+      }
+    },
+    {
+      "key": "clip0095",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 1.437,
+      "crc": "1b6bcc79",
+      "cursor": 221,
+      "previous_crc": "86aa743a",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 11,
+          "phase": 1,
+          "mid_hz": -20000,
+          "mark_hz": 38558,
+          "space_hz": 9241
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 35,
+          "phase": 0,
+          "mid_hz": -20000,
+          "mark_hz": 12227,
+          "space_hz": 20087
+        }
+      }
+    },
+    {
+      "key": "clip0096",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 1.562,
+      "crc": "aded7218",
+      "cursor": 221,
+      "previous_crc": "1b6bcc79",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 50,
+          "phase": 0,
+          "mid_hz": -40000,
+          "mark_hz": 33800,
+          "space_hz": -18507
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 49,
+          "phase": 4,
+          "mid_hz": -40000,
+          "mark_hz": 12195,
+          "space_hz": -5537
+        }
+      }
+    },
+    {
+      "key": "clip0097",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 1.703,
+      "crc": "6c9a5a42",
+      "cursor": 221,
+      "previous_crc": "aded7218",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 48,
+          "phase": 3,
+          "mid_hz": 40000,
+          "mark_hz": 19586,
+          "space_hz": 8653
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 3,
+          "phase": 3,
+          "mid_hz": 60000,
+          "mark_hz": 24545,
+          "space_hz": 29090
+        }
+      }
+    },
+    {
+      "key": "clip0098",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 1.828,
+      "crc": "9e4a05a5",
+      "cursor": 222,
+      "previous_crc": "6c9a5a42",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 27,
+          "sample": 57,
+          "phase": 2,
+          "mid_hz": -20000,
+          "mark_hz": 21044,
+          "space_hz": 22225
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 27,
+          "sample": 13,
+          "phase": 3,
+          "mid_hz": -20000,
+          "mark_hz": 129118,
+          "space_hz": 11927
+        }
+      }
+    },
+    {
+      "key": "clip0099",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 1.968,
+      "crc": "85b52d92",
+      "cursor": 221,
+      "previous_crc": "9e4a05a5",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 43,
+          "phase": 3,
+          "mid_hz": -80000,
+          "mark_hz": 28923,
+          "space_hz": -18304
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 16,
+          "phase": 1,
+          "mid_hz": -20000,
+          "mark_hz": 14636,
+          "space_hz": -11889
+        }
+      }
+    },
+    {
+      "key": "clip0100",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 2.093,
+      "crc": "d98b2215",
+      "cursor": 221,
+      "previous_crc": "85b52d92",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 57,
+          "phase": 2,
+          "mid_hz": 40000,
+          "mark_hz": 20419,
+          "space_hz": 50388
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 19,
+          "phase": 4,
+          "mid_hz": 80000,
+          "mark_hz": 40430,
+          "space_hz": 31612
+        }
+      }
+    },
+    {
+      "key": "clip0101",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 2.515,
+      "crc": "94a7b9da",
+      "cursor": 222,
+      "previous_crc": "d98b2215",
+      "start": 0,
+      "samples": 222,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 19,
+          "phase": 4,
+          "mid_hz": 80000,
+          "mark_hz": 80992,
+          "space_hz": 12633
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 45,
+          "phase": 0,
+          "mid_hz": -80000,
+          "mark_hz": 106916,
+          "space_hz": -18971
+        }
+      }
+    },
+    {
+      "key": "clip0102",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 2.656,
+      "crc": "312e3cb7",
+      "cursor": 221,
+      "previous_crc": "94a7b9da",
+      "start": 0,
+      "samples": 221,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 1,
+          "phase": 1,
+          "mid_hz": 40000,
+          "mark_hz": 91692,
+          "space_hz": 31533
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 25,
+          "sample": 52,
+          "phase": 2,
+          "mid_hz": 60000,
+          "mark_hz": 146604,
+          "space_hz": 28506
+        }
+      }
+    },
+    {
+      "key": "clip0103",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 2.781,
+      "crc": "f8cf17e8",
+      "cursor": 520,
+      "previous_crc": "312e3cb7",
+      "start": 0,
+      "samples": 501,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 26,
+          "sample": 214,
+          "phase": 4,
+          "mid_hz": 0,
+          "mark_hz": 59830,
+          "space_hz": -16019
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 24,
+          "sample": 106,
+          "phase": 1,
+          "mid_hz": -20000,
+          "mark_hz": 32619,
+          "space_hz": -33221
+        }
+      }
+    },
+    {
+      "key": "clip0104",
+      "board": "XIAO",
+      "phase": "off-last",
+      "seconds": 3.047,
+      "crc": "00c7c5b0",
+      "cursor": 223,
+      "previous_crc": "f8cf17e8",
+      "start": 0,
+      "samples": 223,
+      "scores": {
+        "A": {
+          "matches": 0,
+          "best_bits": 23,
+          "sample": 41,
+          "phase": 1,
+          "mid_hz": 20000,
+          "mark_hz": 23788,
+          "space_hz": -20718
+        },
+        "B": {
+          "matches": 0,
+          "best_bits": 22,
+          "sample": 31,
+          "phase": 1,
+          "mid_hz": 20000,
+          "mark_hz": 44445,
+          "space_hz": -24458
+        }
+      }
+    }
+  ]
+}

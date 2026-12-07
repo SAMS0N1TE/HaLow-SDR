@@ -1,0 +1,2122 @@
+{
+  "predicted_hz": 944000000,
+  "visits": [
+    {
+      "center": 943810000,
+      "snapshots": [
+        {
+          "crc": "2613f272",
+          "baseline": "b7f99206",
+          "samples": 487,
+          "peak_offset_hz": -67383,
+          "contrast_db": 12.4
+        },
+        {
+          "crc": "c5168dd7",
+          "baseline": "2613f272",
+          "samples": 222,
+          "peak_offset_hz": 204590,
+          "contrast_db": 12.4
+        },
+        {
+          "crc": "875975c0",
+          "baseline": "c5168dd7",
+          "samples": 501,
+          "peak_offset_hz": 213135,
+          "contrast_db": 12.3
+        },
+        {
+          "crc": "cac5cc7d",
+          "baseline": "875975c0",
+          "samples": 222,
+          "peak_offset_hz": -155762,
+          "contrast_db": 9.4
+        },
+        {
+          "crc": "8f8303ba",
+          "baseline": "cac5cc7d",
+          "samples": 222,
+          "peak_offset_hz": -237793,
+          "contrast_db": 10.5
+        },
+        {
+          "crc": "f83e62f2",
+          "baseline": "8f8303ba",
+          "samples": 222,
+          "peak_offset_hz": -343994,
+          "contrast_db": 15.9
+        },
+        {
+          "crc": "4d5be951",
+          "baseline": "f83e62f2",
+          "samples": 223,
+          "peak_offset_hz": 234375,
+          "contrast_db": 8.9
+        },
+        {
+          "crc": "83a8ea76",
+          "baseline": "4d5be951",
+          "samples": 221,
+          "peak_offset_hz": -322754,
+          "contrast_db": 13.5
+        },
+        {
+          "crc": "fe0144c9",
+          "baseline": "83a8ea76",
+          "samples": 221,
+          "peak_offset_hz": 185059,
+          "contrast_db": 12.3
+        },
+        {
+          "crc": "a98abfb8",
+          "baseline": "fe0144c9",
+          "samples": 222,
+          "peak_offset_hz": 211914,
+          "contrast_db": 14.0
+        },
+        {
+          "crc": "3b53636b",
+          "baseline": "a98abfb8",
+          "samples": 221,
+          "peak_offset_hz": 237061,
+          "contrast_db": 14.0
+        },
+        {
+          "crc": "7686a1fe",
+          "baseline": "3b53636b",
+          "samples": 221,
+          "peak_offset_hz": 212158,
+          "contrast_db": 12.9
+        },
+        {
+          "crc": "0d653349",
+          "baseline": "7686a1fe",
+          "samples": 426,
+          "peak_offset_hz": 200439,
+          "contrast_db": 13.3
+        },
+        {
+          "crc": "34aa1963",
+          "baseline": "0d653349",
+          "samples": 222,
+          "peak_offset_hz": 200439,
+          "contrast_db": 13.0
+        },
+        {
+          "crc": "0b010174",
+          "baseline": "34aa1963",
+          "samples": 222,
+          "peak_offset_hz": -437256,
+          "contrast_db": 12.1
+        },
+        {
+          "crc": "ff815585",
+          "baseline": "0b010174",
+          "samples": 222,
+          "peak_offset_hz": 214355,
+          "contrast_db": 13.4
+        },
+        {
+          "crc": "65e86c3b",
+          "baseline": "ff815585",
+          "samples": 223,
+          "peak_offset_hz": 181396,
+          "contrast_db": 11.4
+        },
+        {
+          "crc": "1fcbe773",
+          "baseline": "65e86c3b",
+          "samples": 463,
+          "peak_offset_hz": 210938,
+          "contrast_db": 13.9
+        },
+        {
+          "crc": "c6c92071",
+          "baseline": "1fcbe773",
+          "samples": 221,
+          "peak_offset_hz": 200684,
+          "contrast_db": 12.3
+        },
+        {
+          "crc": "826c1ab7",
+          "baseline": "c6c92071",
+          "samples": 221,
+          "peak_offset_hz": 206299,
+          "contrast_db": 9.1
+        },
+        {
+          "crc": "ea1fba96",
+          "baseline": "826c1ab7",
+          "samples": 221,
+          "peak_offset_hz": 199219,
+          "contrast_db": 12.4
+        },
+        {
+          "crc": "1892d444",
+          "baseline": "ea1fba96",
+          "samples": 492,
+          "peak_offset_hz": 195801,
+          "contrast_db": 15.9
+        },
+        {
+          "crc": "00a2f45a",
+          "baseline": "1892d444",
+          "samples": 222,
+          "peak_offset_hz": -340088,
+          "contrast_db": 12.2
+        },
+        {
+          "crc": "eec26ad4",
+          "baseline": "00a2f45a",
+          "samples": 222,
+          "peak_offset_hz": 212646,
+          "contrast_db": 11.6
+        },
+        {
+          "crc": "7a4f80c0",
+          "baseline": "eec26ad4",
+          "samples": 221,
+          "peak_offset_hz": 202148,
+          "contrast_db": 11.5
+        },
+        {
+          "crc": "baab4bd0",
+          "baseline": "7a4f80c0",
+          "samples": 494,
+          "peak_offset_hz": 223633,
+          "contrast_db": 14.5
+        },
+        {
+          "crc": "7f802c10",
+          "baseline": "baab4bd0",
+          "samples": 222,
+          "peak_offset_hz": -240479,
+          "contrast_db": 9.7
+        },
+        {
+          "crc": "a507cd1f",
+          "baseline": "7f802c10",
+          "samples": 450,
+          "peak_offset_hz": 212646,
+          "contrast_db": 13.3
+        },
+        {
+          "crc": "ed0e9531",
+          "baseline": "a507cd1f",
+          "samples": 222,
+          "peak_offset_hz": 88379,
+          "contrast_db": 9.2
+        },
+        {
+          "crc": "ffbcbcf3",
+          "baseline": "ed0e9531",
+          "samples": 222,
+          "peak_offset_hz": -293457,
+          "contrast_db": 10.4
+        }
+      ],
+      "read_errors": 0
+    },
+    {
+      "center": 944095000,
+      "snapshots": [
+        {
+          "crc": "49a3bbb4",
+          "baseline": "8671652c",
+          "samples": 221,
+          "peak_offset_hz": -112549,
+          "contrast_db": 12.1
+        },
+        {
+          "crc": "f99b7337",
+          "baseline": "49a3bbb4",
+          "samples": 221,
+          "peak_offset_hz": 252930,
+          "contrast_db": 12.3
+        },
+        {
+          "crc": "8b5d7a80",
+          "baseline": "f99b7337",
+          "samples": 222,
+          "peak_offset_hz": 306641,
+          "contrast_db": 10.5
+        },
+        {
+          "crc": "e643581f",
+          "baseline": "8b5d7a80",
+          "samples": 222,
+          "peak_offset_hz": -67383,
+          "contrast_db": 10.4
+        },
+        {
+          "crc": "71362f23",
+          "baseline": "e643581f",
+          "samples": 221,
+          "peak_offset_hz": -92041,
+          "contrast_db": 13.8
+        },
+        {
+          "crc": "18c528a1",
+          "baseline": "71362f23",
+          "samples": 222,
+          "peak_offset_hz": -68848,
+          "contrast_db": 11.0
+        },
+        {
+          "crc": "9ab249fa",
+          "baseline": "18c528a1",
+          "samples": 222,
+          "peak_offset_hz": -79346,
+          "contrast_db": 9.0
+        },
+        {
+          "crc": "e45b28ee",
+          "baseline": "9ab249fa",
+          "samples": 222,
+          "peak_offset_hz": 247070,
+          "contrast_db": 12.9
+        },
+        {
+          "crc": "baf5c80b",
+          "baseline": "e45b28ee",
+          "samples": 222,
+          "peak_offset_hz": 339844,
+          "contrast_db": 12.1
+        },
+        {
+          "crc": "5ca9590e",
+          "baseline": "baf5c80b",
+          "samples": 222,
+          "peak_offset_hz": -79346,
+          "contrast_db": 12.6
+        },
+        {
+          "crc": "d4b896ad",
+          "baseline": "5ca9590e",
+          "samples": 221,
+          "peak_offset_hz": 220459,
+          "contrast_db": 13.4
+        },
+        {
+          "crc": "21b9c8b1",
+          "baseline": "d4b896ad",
+          "samples": 221,
+          "peak_offset_hz": 24170,
+          "contrast_db": 13.6
+        },
+        {
+          "crc": "eb069b16",
+          "baseline": "21b9c8b1",
+          "samples": 448,
+          "peak_offset_hz": 337891,
+          "contrast_db": 13.5
+        },
+        {
+          "crc": "f10c16cd",
+          "baseline": "eb069b16",
+          "samples": 221,
+          "peak_offset_hz": -71777,
+          "contrast_db": 13.3
+        },
+        {
+          "crc": "4a5c899c",
+          "baseline": "f10c16cd",
+          "samples": 221,
+          "peak_offset_hz": -82764,
+          "contrast_db": 13.6
+        },
+        {
+          "crc": "8759d88c",
+          "baseline": "4257f290",
+          "samples": 221,
+          "peak_offset_hz": -85693,
+          "contrast_db": 14.1
+        },
+        {
+          "crc": "45016671",
+          "baseline": "8759d88c",
+          "samples": 221,
+          "peak_offset_hz": 39307,
+          "contrast_db": 12.6
+        },
+        {
+          "crc": "3b7d7cc5",
+          "baseline": "45016671",
+          "samples": 222,
+          "peak_offset_hz": -91064,
+          "contrast_db": 14.5
+        },
+        {
+          "crc": "bc35593d",
+          "baseline": "3b7d7cc5",
+          "samples": 221,
+          "peak_offset_hz": 215332,
+          "contrast_db": 10.8
+        },
+        {
+          "crc": "b0c6e500",
+          "baseline": "bc35593d",
+          "samples": 221,
+          "peak_offset_hz": 138672,
+          "contrast_db": 11.4
+        },
+        {
+          "crc": "c99087db",
+          "baseline": "b0c6e500",
+          "samples": 222,
+          "peak_offset_hz": 238770,
+          "contrast_db": 13.1
+        },
+        {
+          "crc": "89832558",
+          "baseline": "c99087db",
+          "samples": 221,
+          "peak_offset_hz": 304688,
+          "contrast_db": 10.5
+        },
+        {
+          "crc": "f408837b",
+          "baseline": "89832558",
+          "samples": 494,
+          "peak_offset_hz": -107422,
+          "contrast_db": 15.7
+        },
+        {
+          "crc": "fc421a78",
+          "baseline": "f408837b",
+          "samples": 221,
+          "peak_offset_hz": 131348,
+          "contrast_db": 12.5
+        },
+        {
+          "crc": "2072c8d4",
+          "baseline": "fc421a78",
+          "samples": 222,
+          "peak_offset_hz": -96436,
+          "contrast_db": 12.2
+        },
+        {
+          "crc": "54e2aa1a",
+          "baseline": "2072c8d4",
+          "samples": 222,
+          "peak_offset_hz": 376221,
+          "contrast_db": 12.7
+        },
+        {
+          "crc": "1c4212c6",
+          "baseline": "54e2aa1a",
+          "samples": 221,
+          "peak_offset_hz": 242920,
+          "contrast_db": 10.6
+        },
+        {
+          "crc": "812d3077",
+          "baseline": "1c4212c6",
+          "samples": 222,
+          "peak_offset_hz": -96680,
+          "contrast_db": 10.2
+        },
+        {
+          "crc": "c3655191",
+          "baseline": "812d3077",
+          "samples": 221,
+          "peak_offset_hz": 44678,
+          "contrast_db": 11.2
+        },
+        {
+          "crc": "8d67607c",
+          "baseline": "c3655191",
+          "samples": 222,
+          "peak_offset_hz": 44678,
+          "contrast_db": 10.6
+        },
+        {
+          "crc": "c3f04b94",
+          "baseline": "8d67607c",
+          "samples": 222,
+          "peak_offset_hz": 17334,
+          "contrast_db": 14.2
+        },
+        {
+          "crc": "ffefcc69",
+          "baseline": "c3f04b94",
+          "samples": 222,
+          "peak_offset_hz": -72266,
+          "contrast_db": 11.9
+        },
+        {
+          "crc": "54f838e9",
+          "baseline": "ffefcc69",
+          "samples": 221,
+          "peak_offset_hz": 32471,
+          "contrast_db": 11.3
+        }
+      ],
+      "read_errors": 0
+    },
+    {
+      "center": 943690000,
+      "snapshots": [
+        {
+          "crc": "1e457233",
+          "baseline": "91074ae9",
+          "samples": 222,
+          "peak_offset_hz": -230713,
+          "contrast_db": 10.1
+        },
+        {
+          "crc": "6691ae40",
+          "baseline": "1e457233",
+          "samples": 221,
+          "peak_offset_hz": 347168,
+          "contrast_db": 8.9
+        },
+        {
+          "crc": "4a78416c",
+          "baseline": "6691ae40",
+          "samples": 221,
+          "peak_offset_hz": -114502,
+          "contrast_db": 11.3
+        },
+        {
+          "crc": "fd3a0dc7",
+          "baseline": "4a78416c",
+          "samples": 222,
+          "peak_offset_hz": -249268,
+          "contrast_db": 10.3
+        },
+        {
+          "crc": "9bad21a5",
+          "baseline": "fd3a0dc7",
+          "samples": 221,
+          "peak_offset_hz": -197998,
+          "contrast_db": 9.8
+        },
+        {
+          "crc": "0f77a373",
+          "baseline": "9bad21a5",
+          "samples": 222,
+          "peak_offset_hz": -325439,
+          "contrast_db": 14.0
+        },
+        {
+          "crc": "1f4a9c8b",
+          "baseline": "0f77a373",
+          "samples": 221,
+          "peak_offset_hz": -438721,
+          "contrast_db": 11.0
+        },
+        {
+          "crc": "ce19cd4a",
+          "baseline": "1f4a9c8b",
+          "samples": 221,
+          "peak_offset_hz": 14160,
+          "contrast_db": 12.2
+        },
+        {
+          "crc": "f6b46d73",
+          "baseline": "ce19cd4a",
+          "samples": 451,
+          "peak_offset_hz": 313477,
+          "contrast_db": 13.3
+        },
+        {
+          "crc": "8714557c",
+          "baseline": "f6b46d73",
+          "samples": 465,
+          "peak_offset_hz": 320068,
+          "contrast_db": 11.8
+        },
+        {
+          "crc": "1244dbc4",
+          "baseline": "8714557c",
+          "samples": 222,
+          "peak_offset_hz": 317627,
+          "contrast_db": 9.6
+        },
+        {
+          "crc": "c875be24",
+          "baseline": "1244dbc4",
+          "samples": 222,
+          "peak_offset_hz": 74463,
+          "contrast_db": 9.9
+        },
+        {
+          "crc": "9b280bfc",
+          "baseline": "c875be24",
+          "samples": 1037,
+          "peak_offset_hz": 318359,
+          "contrast_db": 14.9
+        },
+        {
+          "crc": "6e4ce3b9",
+          "baseline": "9b280bfc",
+          "samples": 566,
+          "peak_offset_hz": -212646,
+          "contrast_db": 11.7
+        },
+        {
+          "crc": "08df9d2c",
+          "baseline": "6e4ce3b9",
+          "samples": 222,
+          "peak_offset_hz": 329834,
+          "contrast_db": 10.6
+        },
+        {
+          "crc": "dd0aedd8",
+          "baseline": "08df9d2c",
+          "samples": 222,
+          "peak_offset_hz": 323975,
+          "contrast_db": 12.7
+        },
+        {
+          "crc": "b7dff247",
+          "baseline": "dd0aedd8",
+          "samples": 222,
+          "peak_offset_hz": 324463,
+          "contrast_db": 13.9
+        },
+        {
+          "crc": "93b47ce7",
+          "baseline": "b7dff247",
+          "samples": 222,
+          "peak_offset_hz": -200684,
+          "contrast_db": 8.5
+        },
+        {
+          "crc": "7e9c1180",
+          "baseline": "93b47ce7",
+          "samples": 222,
+          "peak_offset_hz": 326904,
+          "contrast_db": 14.4
+        },
+        {
+          "crc": "7a8747b6",
+          "baseline": "7e9c1180",
+          "samples": 221,
+          "peak_offset_hz": -333252,
+          "contrast_db": 10.7
+        },
+        {
+          "crc": "099fda49",
+          "baseline": "7a8747b6",
+          "samples": 222,
+          "peak_offset_hz": -195068,
+          "contrast_db": 11.9
+        },
+        {
+          "crc": "2ca6cf10",
+          "baseline": "099fda49",
+          "samples": 221,
+          "peak_offset_hz": -333008,
+          "contrast_db": 11.9
+        },
+        {
+          "crc": "268d109d",
+          "baseline": "2ca6cf10",
+          "samples": 222,
+          "peak_offset_hz": 311279,
+          "contrast_db": 13.8
+        },
+        {
+          "crc": "341380cb",
+          "baseline": "268d109d",
+          "samples": 222,
+          "peak_offset_hz": -4150,
+          "contrast_db": 10.4
+        },
+        {
+          "crc": "a34a9fd1",
+          "baseline": "341380cb",
+          "samples": 222,
+          "peak_offset_hz": 109375,
+          "contrast_db": 10.6
+        },
+        {
+          "crc": "66c5b8c5",
+          "baseline": "a34a9fd1",
+          "samples": 464,
+          "peak_offset_hz": 337646,
+          "contrast_db": 12.4
+        },
+        {
+          "crc": "9ae32c74",
+          "baseline": "66c5b8c5",
+          "samples": 221,
+          "peak_offset_hz": -316406,
+          "contrast_db": 8.7
+        },
+        {
+          "crc": "0d1a5bd6",
+          "baseline": "9ae32c74",
+          "samples": 222,
+          "peak_offset_hz": -50293,
+          "contrast_db": 11.6
+        },
+        {
+          "crc": "d376e9bd",
+          "baseline": "0d1a5bd6",
+          "samples": 221,
+          "peak_offset_hz": -352051,
+          "contrast_db": 13.2
+        },
+        {
+          "crc": "15cb8443",
+          "baseline": "d376e9bd",
+          "samples": 222,
+          "peak_offset_hz": 37842,
+          "contrast_db": 10.2
+        },
+        {
+          "crc": "e1d39ae3",
+          "baseline": "15cb8443",
+          "samples": 221,
+          "peak_offset_hz": 313965,
+          "contrast_db": 10.3
+        },
+        {
+          "crc": "9ecf4943",
+          "baseline": "e1d39ae3",
+          "samples": 222,
+          "peak_offset_hz": -334717,
+          "contrast_db": 13.7
+        },
+        {
+          "crc": "9b9f00b7",
+          "baseline": "9ecf4943",
+          "samples": 462,
+          "peak_offset_hz": -341797,
+          "contrast_db": 13.4
+        },
+        {
+          "crc": "9f1c99e3",
+          "baseline": "9b9f00b7",
+          "samples": 222,
+          "peak_offset_hz": -218018,
+          "contrast_db": 11.8
+        },
+        {
+          "crc": "86b3b735",
+          "baseline": "9f1c99e3",
+          "samples": 221,
+          "peak_offset_hz": 297119,
+          "contrast_db": 11.4
+        },
+        {
+          "crc": "22b7a87a",
+          "baseline": "86b3b735",
+          "samples": 222,
+          "peak_offset_hz": -104736,
+          "contrast_db": 10.8
+        },
+        {
+          "crc": "b9d98bb0",
+          "baseline": "22b7a87a",
+          "samples": 434,
+          "peak_offset_hz": 318359,
+          "contrast_db": 11.4
+        },
+        {
+          "crc": "f2bf5b54",
+          "baseline": "b9d98bb0",
+          "samples": 482,
+          "peak_offset_hz": 63721,
+          "contrast_db": 11.5
+        },
+        {
+          "crc": "6e581d93",
+          "baseline": "f2bf5b54",
+          "samples": 222,
+          "peak_offset_hz": -154297,
+          "contrast_db": 10.1
+        },
+        {
+          "crc": "6f5a7bb4",
+          "baseline": "6e581d93",
+          "samples": 490,
+          "peak_offset_hz": -426270,
+          "contrast_db": 13.1
+        },
+        {
+          "crc": "82ae9951",
+          "baseline": "6f5a7bb4",
+          "samples": 222,
+          "peak_offset_hz": -14160,
+          "contrast_db": 10.9
+        }
+      ],
+      "read_errors": 0
+    },
+    {
+      "center": 943955000,
+      "snapshots": [
+        {
+          "crc": "91c71926",
+          "baseline": "e29d67a5",
+          "samples": 222,
+          "peak_offset_hz": 286133,
+          "contrast_db": 15.0
+        },
+        {
+          "crc": "2b897a6e",
+          "baseline": "91c71926",
+          "samples": 222,
+          "peak_offset_hz": 59082,
+          "contrast_db": 13.4
+        },
+        {
+          "crc": "34ce5865",
+          "baseline": "2b897a6e",
+          "samples": 221,
+          "peak_offset_hz": 62988,
+          "contrast_db": 13.4
+        },
+        {
+          "crc": "1aaff5c3",
+          "baseline": "34ce5865",
+          "samples": 222,
+          "peak_offset_hz": 65918,
+          "contrast_db": 10.8
+        },
+        {
+          "crc": "ee81a01d",
+          "baseline": "1aaff5c3",
+          "samples": 221,
+          "peak_offset_hz": 51758,
+          "contrast_db": 12.2
+        },
+        {
+          "crc": "dbe5cf82",
+          "baseline": "ee81a01d",
+          "samples": 222,
+          "peak_offset_hz": 294678,
+          "contrast_db": 12.1
+        },
+        {
+          "crc": "e324b22e",
+          "baseline": "dbe5cf82",
+          "samples": 221,
+          "peak_offset_hz": 395264,
+          "contrast_db": 13.1
+        },
+        {
+          "crc": "e8d2b589",
+          "baseline": "e324b22e",
+          "samples": 222,
+          "peak_offset_hz": 48828,
+          "contrast_db": 12.1
+        },
+        {
+          "crc": "3e28e31c",
+          "baseline": "e8d2b589",
+          "samples": 221,
+          "peak_offset_hz": 60791,
+          "contrast_db": 30.5
+        },
+        {
+          "crc": "d6fa7949",
+          "baseline": "3e28e31c",
+          "samples": 221,
+          "peak_offset_hz": 41260,
+          "contrast_db": 10.9
+        },
+        {
+          "crc": "f7387180",
+          "baseline": "d6fa7949",
+          "samples": 222,
+          "peak_offset_hz": 404297,
+          "contrast_db": 11.3
+        },
+        {
+          "crc": "d1ee0248",
+          "baseline": "f7387180",
+          "samples": 221,
+          "peak_offset_hz": 270264,
+          "contrast_db": 10.1
+        },
+        {
+          "crc": "ebe3b83e",
+          "baseline": "d1ee0248",
+          "samples": 222,
+          "peak_offset_hz": -154785,
+          "contrast_db": 10.6
+        },
+        {
+          "crc": "dd66bde3",
+          "baseline": "ebe3b83e",
+          "samples": 222,
+          "peak_offset_hz": 66162,
+          "contrast_db": 13.0
+        },
+        {
+          "crc": "624f153c",
+          "baseline": "dd66bde3",
+          "samples": 434,
+          "peak_offset_hz": 158447,
+          "contrast_db": 13.0
+        },
+        {
+          "crc": "73ae11ce",
+          "baseline": "624f153c",
+          "samples": 222,
+          "peak_offset_hz": 73730,
+          "contrast_db": 14.8
+        },
+        {
+          "crc": "0656f3bf",
+          "baseline": "73ae11ce",
+          "samples": 483,
+          "peak_offset_hz": 43457,
+          "contrast_db": 19.2
+        },
+        {
+          "crc": "a7f72f42",
+          "baseline": "0656f3bf",
+          "samples": 535,
+          "peak_offset_hz": 51270,
+          "contrast_db": 12.8
+        },
+        {
+          "crc": "45e1775e",
+          "baseline": "a7f72f42",
+          "samples": 222,
+          "peak_offset_hz": 59570,
+          "contrast_db": 10.9
+        },
+        {
+          "crc": "b48dfbc4",
+          "baseline": "45e1775e",
+          "samples": 223,
+          "peak_offset_hz": 60791,
+          "contrast_db": 12.3
+        },
+        {
+          "crc": "e4c168cf",
+          "baseline": "b48dfbc4",
+          "samples": 221,
+          "peak_offset_hz": 48828,
+          "contrast_db": 12.9
+        },
+        {
+          "crc": "93e6db0f",
+          "baseline": "e4c168cf",
+          "samples": 484,
+          "peak_offset_hz": 60059,
+          "contrast_db": 14.8
+        },
+        {
+          "crc": "862c7df8",
+          "baseline": "93e6db0f",
+          "samples": 221,
+          "peak_offset_hz": 25635,
+          "contrast_db": 11.6
+        },
+        {
+          "crc": "d3e797d9",
+          "baseline": "862c7df8",
+          "samples": 221,
+          "peak_offset_hz": -154785,
+          "contrast_db": 10.2
+        },
+        {
+          "crc": "c3a2fc43",
+          "baseline": "d3e797d9",
+          "samples": 222,
+          "peak_offset_hz": 74219,
+          "contrast_db": 11.5
+        },
+        {
+          "crc": "3c32b1a1",
+          "baseline": "c3a2fc43",
+          "samples": 222,
+          "peak_offset_hz": 47607,
+          "contrast_db": 9.6
+        },
+        {
+          "crc": "9a57d6b4",
+          "baseline": "3c32b1a1",
+          "samples": 222,
+          "peak_offset_hz": 291748,
+          "contrast_db": 8.6
+        },
+        {
+          "crc": "c56f757b",
+          "baseline": "9a57d6b4",
+          "samples": 222,
+          "peak_offset_hz": 45410,
+          "contrast_db": 13.6
+        },
+        {
+          "crc": "94927967",
+          "baseline": "c56f757b",
+          "samples": 489,
+          "peak_offset_hz": 58105,
+          "contrast_db": 14.8
+        },
+        {
+          "crc": "55c80fdb",
+          "baseline": "94927967",
+          "samples": 221,
+          "peak_offset_hz": 69580,
+          "contrast_db": 12.0
+        },
+        {
+          "crc": "826e439f",
+          "baseline": "55c80fdb",
+          "samples": 222,
+          "peak_offset_hz": 30518,
+          "contrast_db": 10.9
+        },
+        {
+          "crc": "03677e5c",
+          "baseline": "826e439f",
+          "samples": 222,
+          "peak_offset_hz": 383545,
+          "contrast_db": 12.6
+        },
+        {
+          "crc": "eba64087",
+          "baseline": "03677e5c",
+          "samples": 221,
+          "peak_offset_hz": 50049,
+          "contrast_db": 15.2
+        },
+        {
+          "crc": "17331806",
+          "baseline": "eba64087",
+          "samples": 222,
+          "peak_offset_hz": -70068,
+          "contrast_db": 10.2
+        },
+        {
+          "crc": "e94ce76d",
+          "baseline": "17331806",
+          "samples": 222,
+          "peak_offset_hz": 48584,
+          "contrast_db": 30.3
+        },
+        {
+          "crc": "3aacd32f",
+          "baseline": "e94ce76d",
+          "samples": 222,
+          "peak_offset_hz": 65674,
+          "contrast_db": 13.9
+        }
+      ],
+      "read_errors": 0
+    },
+    {
+      "center": 944195000,
+      "snapshots": [
+        {
+          "crc": "d1ae6fd8",
+          "baseline": "00554f14",
+          "samples": 222,
+          "peak_offset_hz": 293945,
+          "contrast_db": 13.0
+        },
+        {
+          "crc": "b4644f3b",
+          "baseline": "d1ae6fd8",
+          "samples": 222,
+          "peak_offset_hz": -196045,
+          "contrast_db": 12.2
+        },
+        {
+          "crc": "4401ab15",
+          "baseline": "b4644f3b",
+          "samples": 423,
+          "peak_offset_hz": -188965,
+          "contrast_db": 12.8
+        },
+        {
+          "crc": "885fcbd2",
+          "baseline": "4401ab15",
+          "samples": 222,
+          "peak_offset_hz": 140869,
+          "contrast_db": 10.4
+        },
+        {
+          "crc": "ef3212a3",
+          "baseline": "885fcbd2",
+          "samples": 221,
+          "peak_offset_hz": -176025,
+          "contrast_db": 12.9
+        },
+        {
+          "crc": "f6e8e1fb",
+          "baseline": "ef3212a3",
+          "samples": 221,
+          "peak_offset_hz": -196045,
+          "contrast_db": 10.4
+        },
+        {
+          "crc": "ea1a854b",
+          "baseline": "f6e8e1fb",
+          "samples": 221,
+          "peak_offset_hz": 130615,
+          "contrast_db": 11.6
+        },
+        {
+          "crc": "7f4d9a10",
+          "baseline": "ea1a854b",
+          "samples": 422,
+          "peak_offset_hz": 188965,
+          "contrast_db": 13.3
+        },
+        {
+          "crc": "f996ed8f",
+          "baseline": "7f4d9a10",
+          "samples": 222,
+          "peak_offset_hz": 291504,
+          "contrast_db": 11.4
+        },
+        {
+          "crc": "911e836d",
+          "baseline": "f996ed8f",
+          "samples": 221,
+          "peak_offset_hz": 149658,
+          "contrast_db": 14.3
+        },
+        {
+          "crc": "00190470",
+          "baseline": "911e836d",
+          "samples": 222,
+          "peak_offset_hz": -190918,
+          "contrast_db": 12.6
+        },
+        {
+          "crc": "6f230da0",
+          "baseline": "00190470",
+          "samples": 221,
+          "peak_offset_hz": -179932,
+          "contrast_db": 12.6
+        },
+        {
+          "crc": "f690f693",
+          "baseline": "6f230da0",
+          "samples": 222,
+          "peak_offset_hz": 344727,
+          "contrast_db": 10.2
+        },
+        {
+          "crc": "1a381255",
+          "baseline": "f690f693",
+          "samples": 221,
+          "peak_offset_hz": -173096,
+          "contrast_db": 13.0
+        },
+        {
+          "crc": "5eb1dd6c",
+          "baseline": "1a381255",
+          "samples": 222,
+          "peak_offset_hz": 135498,
+          "contrast_db": 15.7
+        },
+        {
+          "crc": "fce31b9b",
+          "baseline": "5eb1dd6c",
+          "samples": 222,
+          "peak_offset_hz": 49072,
+          "contrast_db": 14.9
+        },
+        {
+          "crc": "69a250c8",
+          "baseline": "fce31b9b",
+          "samples": 222,
+          "peak_offset_hz": 49072,
+          "contrast_db": 14.7
+        },
+        {
+          "crc": "37ee8c0e",
+          "baseline": "69a250c8",
+          "samples": 222,
+          "peak_offset_hz": 179199,
+          "contrast_db": 13.2
+        },
+        {
+          "crc": "20d37522",
+          "baseline": "37ee8c0e",
+          "samples": 221,
+          "peak_offset_hz": -178711,
+          "contrast_db": 12.9
+        },
+        {
+          "crc": "fb6e527c",
+          "baseline": "20d37522",
+          "samples": 464,
+          "peak_offset_hz": -170166,
+          "contrast_db": 14.7
+        },
+        {
+          "crc": "f8800bcc",
+          "baseline": "fb6e527c",
+          "samples": 222,
+          "peak_offset_hz": 379395,
+          "contrast_db": 12.7
+        },
+        {
+          "crc": "f8b38db4",
+          "baseline": "f8800bcc",
+          "samples": 221,
+          "peak_offset_hz": -177246,
+          "contrast_db": 14.2
+        },
+        {
+          "crc": "2a05ec1e",
+          "baseline": "f8b38db4",
+          "samples": 221,
+          "peak_offset_hz": -178955,
+          "contrast_db": 12.2
+        },
+        {
+          "crc": "028ad7c8",
+          "baseline": "2a05ec1e",
+          "samples": 221,
+          "peak_offset_hz": 149170,
+          "contrast_db": 11.1
+        },
+        {
+          "crc": "b5ce6248",
+          "baseline": "028ad7c8",
+          "samples": 222,
+          "peak_offset_hz": -190674,
+          "contrast_db": 13.0
+        },
+        {
+          "crc": "292ca0b2",
+          "baseline": "b5ce6248",
+          "samples": 222,
+          "peak_offset_hz": -76660,
+          "contrast_db": 12.5
+        },
+        {
+          "crc": "8714b448",
+          "baseline": "292ca0b2",
+          "samples": 222,
+          "peak_offset_hz": 13184,
+          "contrast_db": 11.6
+        },
+        {
+          "crc": "3f8c4427",
+          "baseline": "8714b448",
+          "samples": 474,
+          "peak_offset_hz": 45410,
+          "contrast_db": 12.9
+        },
+        {
+          "crc": "945d4575",
+          "baseline": "3f8c4427",
+          "samples": 222,
+          "peak_offset_hz": 115723,
+          "contrast_db": 10.3
+        },
+        {
+          "crc": "54128c4e",
+          "baseline": "945d4575",
+          "samples": 221,
+          "peak_offset_hz": 267578,
+          "contrast_db": 13.3
+        },
+        {
+          "crc": "480e4f2c",
+          "baseline": "54128c4e",
+          "samples": 222,
+          "peak_offset_hz": -178467,
+          "contrast_db": 12.0
+        },
+        {
+          "crc": "506f8872",
+          "baseline": "480e4f2c",
+          "samples": 221,
+          "peak_offset_hz": -184814,
+          "contrast_db": 13.1
+        },
+        {
+          "crc": "f203c238",
+          "baseline": "506f8872",
+          "samples": 222,
+          "peak_offset_hz": 138916,
+          "contrast_db": 13.2
+        },
+        {
+          "crc": "52c0a026",
+          "baseline": "f203c238",
+          "samples": 222,
+          "peak_offset_hz": 133545,
+          "contrast_db": 10.2
+        },
+        {
+          "crc": "19039dd5",
+          "baseline": "52c0a026",
+          "samples": 222,
+          "peak_offset_hz": -178711,
+          "contrast_db": 8.2
+        },
+        {
+          "crc": "f8375975",
+          "baseline": "19039dd5",
+          "samples": 221,
+          "peak_offset_hz": 269775,
+          "contrast_db": 12.9
+        },
+        {
+          "crc": "813f66f9",
+          "baseline": "f8375975",
+          "samples": 221,
+          "peak_offset_hz": -172852,
+          "contrast_db": 12.4
+        },
+        {
+          "crc": "4a59d7e5",
+          "baseline": "813f66f9",
+          "samples": 222,
+          "peak_offset_hz": -178467,
+          "contrast_db": 11.7
+        },
+        {
+          "crc": "e4b3a06c",
+          "baseline": "4a59d7e5",
+          "samples": 221,
+          "peak_offset_hz": -185547,
+          "contrast_db": 10.1
+        },
+        {
+          "crc": "255e6df7",
+          "baseline": "e4b3a06c",
+          "samples": 221,
+          "peak_offset_hz": -175781,
+          "contrast_db": 12.3
+        },
+        {
+          "crc": "c41183d7",
+          "baseline": "255e6df7",
+          "samples": 221,
+          "peak_offset_hz": -189697,
+          "contrast_db": 12.7
+        },
+        {
+          "crc": "fb45ce36",
+          "baseline": "c41183d7",
+          "samples": 222,
+          "peak_offset_hz": -175049,
+          "contrast_db": 10.9
+        }
+      ],
+      "read_errors": 0
+    },
+    {
+      "center": 943765000,
+      "snapshots": [
+        {
+          "crc": "d2191a64",
+          "baseline": "04fd3da0",
+          "samples": 222,
+          "peak_offset_hz": 17578,
+          "contrast_db": 9.8
+        },
+        {
+          "crc": "7d6b678d",
+          "baseline": "d2191a64",
+          "samples": 520,
+          "peak_offset_hz": 270752,
+          "contrast_db": 13.0
+        },
+        {
+          "crc": "9bec3555",
+          "baseline": "7d6b678d",
+          "samples": 222,
+          "peak_offset_hz": -251709,
+          "contrast_db": 11.2
+        },
+        {
+          "crc": "df961e48",
+          "baseline": "9bec3555",
+          "samples": 222,
+          "peak_offset_hz": 247803,
+          "contrast_db": 12.8
+        },
+        {
+          "crc": "73994186",
+          "baseline": "df961e48",
+          "samples": 222,
+          "peak_offset_hz": 156982,
+          "contrast_db": 11.4
+        },
+        {
+          "crc": "792546fd",
+          "baseline": "73994186",
+          "samples": 476,
+          "peak_offset_hz": -72510,
+          "contrast_db": 10.6
+        },
+        {
+          "crc": "eb604eb1",
+          "baseline": "792546fd",
+          "samples": 222,
+          "peak_offset_hz": 262207,
+          "contrast_db": 12.8
+        },
+        {
+          "crc": "6e94e4ca",
+          "baseline": "eb604eb1",
+          "samples": 222,
+          "peak_offset_hz": 17334,
+          "contrast_db": 10.0
+        },
+        {
+          "crc": "1cfce752",
+          "baseline": "6e94e4ca",
+          "samples": 502,
+          "peak_offset_hz": -81543,
+          "contrast_db": 11.4
+        },
+        {
+          "crc": "9049faf2",
+          "baseline": "1cfce752",
+          "samples": 221,
+          "peak_offset_hz": 251953,
+          "contrast_db": 12.9
+        },
+        {
+          "crc": "ccbf6c72",
+          "baseline": "9049faf2",
+          "samples": 221,
+          "peak_offset_hz": -150879,
+          "contrast_db": 10.6
+        },
+        {
+          "crc": "56726d4a",
+          "baseline": "ccbf6c72",
+          "samples": 221,
+          "peak_offset_hz": 240234,
+          "contrast_db": 13.7
+        },
+        {
+          "crc": "c71d63c2",
+          "baseline": "56726d4a",
+          "samples": 221,
+          "peak_offset_hz": -298096,
+          "contrast_db": 10.2
+        },
+        {
+          "crc": "6a8420d8",
+          "baseline": "c71d63c2",
+          "samples": 222,
+          "peak_offset_hz": 250000,
+          "contrast_db": 12.8
+        },
+        {
+          "crc": "b55dd304",
+          "baseline": "6a8420d8",
+          "samples": 497,
+          "peak_offset_hz": 243408,
+          "contrast_db": 13.8
+        },
+        {
+          "crc": "b0da9de7",
+          "baseline": "b55dd304",
+          "samples": 222,
+          "peak_offset_hz": 253662,
+          "contrast_db": 10.7
+        },
+        {
+          "crc": "3c0176a5",
+          "baseline": "b0da9de7",
+          "samples": 222,
+          "peak_offset_hz": -262451,
+          "contrast_db": 10.0
+        },
+        {
+          "crc": "2c03b6bf",
+          "baseline": "3c0176a5",
+          "samples": 222,
+          "peak_offset_hz": 243408,
+          "contrast_db": 11.2
+        },
+        {
+          "crc": "50f58660",
+          "baseline": "2c03b6bf",
+          "samples": 222,
+          "peak_offset_hz": 243896,
+          "contrast_db": 11.4
+        },
+        {
+          "crc": "0b4286d9",
+          "baseline": "50f58660",
+          "samples": 222,
+          "peak_offset_hz": -34424,
+          "contrast_db": 10.3
+        },
+        {
+          "crc": "188bd1a4",
+          "baseline": "0b4286d9",
+          "samples": 222,
+          "peak_offset_hz": 250732,
+          "contrast_db": 12.5
+        },
+        {
+          "crc": "9d4bfa3f",
+          "baseline": "188bd1a4",
+          "samples": 222,
+          "peak_offset_hz": 240723,
+          "contrast_db": 11.7
+        },
+        {
+          "crc": "163a3a3d",
+          "baseline": "9d4bfa3f",
+          "samples": 221,
+          "peak_offset_hz": -289795,
+          "contrast_db": 12.7
+        },
+        {
+          "crc": "3ee52088",
+          "baseline": "163a3a3d",
+          "samples": 222,
+          "peak_offset_hz": 252686,
+          "contrast_db": 13.8
+        },
+        {
+          "crc": "35009a37",
+          "baseline": "3ee52088",
+          "samples": 222,
+          "peak_offset_hz": 24414,
+          "contrast_db": 9.9
+        },
+        {
+          "crc": "3188cf5e",
+          "baseline": "35009a37",
+          "samples": 222,
+          "peak_offset_hz": 240967,
+          "contrast_db": 14.7
+        },
+        {
+          "crc": "48961726",
+          "baseline": "3188cf5e",
+          "samples": 519,
+          "peak_offset_hz": 246094,
+          "contrast_db": 15.1
+        },
+        {
+          "crc": "cbbb2ba5",
+          "baseline": "48961726",
+          "samples": 512,
+          "peak_offset_hz": 253906,
+          "contrast_db": 13.1
+        },
+        {
+          "crc": "b6cee55d",
+          "baseline": "cbbb2ba5",
+          "samples": 422,
+          "peak_offset_hz": 242188,
+          "contrast_db": 12.9
+        },
+        {
+          "crc": "d0cdd82c",
+          "baseline": "b6cee55d",
+          "samples": 221,
+          "peak_offset_hz": -208496,
+          "contrast_db": 12.4
+        },
+        {
+          "crc": "29abc55c",
+          "baseline": "d0cdd82c",
+          "samples": 221,
+          "peak_offset_hz": 266602,
+          "contrast_db": 11.2
+        },
+        {
+          "crc": "99322958",
+          "baseline": "29abc55c",
+          "samples": 512,
+          "peak_offset_hz": -234619,
+          "contrast_db": 11.6
+        },
+        {
+          "crc": "ff381ec8",
+          "baseline": "99322958",
+          "samples": 222,
+          "peak_offset_hz": -218506,
+          "contrast_db": 12.2
+        },
+        {
+          "crc": "03399ae3",
+          "baseline": "ff381ec8",
+          "samples": 222,
+          "peak_offset_hz": -386475,
+          "contrast_db": 12.4
+        },
+        {
+          "crc": "3e51c2a8",
+          "baseline": "03399ae3",
+          "samples": 221,
+          "peak_offset_hz": -406738,
+          "contrast_db": 12.5
+        },
+        {
+          "crc": "8b618116",
+          "baseline": "3e51c2a8",
+          "samples": 221,
+          "peak_offset_hz": 238281,
+          "contrast_db": 9.9
+        },
+        {
+          "crc": "bfe5c040",
+          "baseline": "8b618116",
+          "samples": 221,
+          "peak_offset_hz": -9766,
+          "contrast_db": 13.6
+        },
+        {
+          "crc": "e4c01b18",
+          "baseline": "bfe5c040",
+          "samples": 222,
+          "peak_offset_hz": 247803,
+          "contrast_db": 12.1
+        },
+        {
+          "crc": "09241380",
+          "baseline": "e4c01b18",
+          "samples": 221,
+          "peak_offset_hz": -307373,
+          "contrast_db": 12.5
+        },
+        {
+          "crc": "e5ec3cca",
+          "baseline": "09241380",
+          "samples": 222,
+          "peak_offset_hz": 248535,
+          "contrast_db": 12.5
+        },
+        {
+          "crc": "72b07c42",
+          "baseline": "e5ec3cca",
+          "samples": 222,
+          "peak_offset_hz": -299561,
+          "contrast_db": 11.6
+        },
+        {
+          "crc": "40c6d330",
+          "baseline": "72b07c42",
+          "samples": 221,
+          "peak_offset_hz": 20020,
+          "contrast_db": 11.1
+        },
+        {
+          "crc": "93f75c00",
+          "baseline": "40c6d330",
+          "samples": 221,
+          "peak_offset_hz": 247803,
+          "contrast_db": 12.0
+        },
+        {
+          "crc": "53b821e4",
+          "baseline": "93f75c00",
+          "samples": 495,
+          "peak_offset_hz": 247314,
+          "contrast_db": 12.2
+        },
+        {
+          "crc": "2bef0ee4",
+          "baseline": "53b821e4",
+          "samples": 222,
+          "peak_offset_hz": -294678,
+          "contrast_db": 7.1
+        }
+      ],
+      "read_errors": 0
+    },
+    {
+      "center": 944058000,
+      "snapshots": [
+        {
+          "crc": "d0d08408",
+          "baseline": "60013c87",
+          "samples": 222,
+          "peak_offset_hz": -30518,
+          "contrast_db": 13.9
+        },
+        {
+          "crc": "a6b73307",
+          "baseline": "d0d08408",
+          "samples": 221,
+          "peak_offset_hz": 187988,
+          "contrast_db": 13.6
+        },
+        {
+          "crc": "fcb68de8",
+          "baseline": "a6b73307",
+          "samples": 221,
+          "peak_offset_hz": -37109,
+          "contrast_db": 12.1
+        },
+        {
+          "crc": "1b441c3e",
+          "baseline": "fcb68de8",
+          "samples": 222,
+          "peak_offset_hz": 249268,
+          "contrast_db": 9.9
+        },
+        {
+          "crc": "f76fea1a",
+          "baseline": "1b441c3e",
+          "samples": 221,
+          "peak_offset_hz": 385742,
+          "contrast_db": 12.4
+        },
+        {
+          "crc": "ad6089fb",
+          "baseline": "f76fea1a",
+          "samples": 221,
+          "peak_offset_hz": -43945,
+          "contrast_db": 12.0
+        },
+        {
+          "crc": "bfd21e78",
+          "baseline": "ad6089fb",
+          "samples": 221,
+          "peak_offset_hz": 168945,
+          "contrast_db": 10.4
+        },
+        {
+          "crc": "2bd83ba7",
+          "baseline": "bfd21e78",
+          "samples": 221,
+          "peak_offset_hz": -24902,
+          "contrast_db": 13.1
+        },
+        {
+          "crc": "9bea9413",
+          "baseline": "2bd83ba7",
+          "samples": 493,
+          "peak_offset_hz": -38330,
+          "contrast_db": 12.2
+        },
+        {
+          "crc": "f74ee457",
+          "baseline": "9bea9413",
+          "samples": 222,
+          "peak_offset_hz": -41504,
+          "contrast_db": 14.0
+        },
+        {
+          "crc": "d3d0bc1c",
+          "baseline": "f74ee457",
+          "samples": 222,
+          "peak_offset_hz": -18555,
+          "contrast_db": 10.7
+        },
+        {
+          "crc": "1aa90825",
+          "baseline": "d3d0bc1c",
+          "samples": 221,
+          "peak_offset_hz": -18311,
+          "contrast_db": 13.7
+        },
+        {
+          "crc": "62997338",
+          "baseline": "1aa90825",
+          "samples": 222,
+          "peak_offset_hz": -45166,
+          "contrast_db": 13.3
+        },
+        {
+          "crc": "ee2090c3",
+          "baseline": "62997338",
+          "samples": 503,
+          "peak_offset_hz": -31494,
+          "contrast_db": 14.3
+        },
+        {
+          "crc": "95ff4839",
+          "baseline": "ee2090c3",
+          "samples": 222,
+          "peak_offset_hz": -34424,
+          "contrast_db": 11.1
+        },
+        {
+          "crc": "db0d7b77",
+          "baseline": "95ff4839",
+          "samples": 222,
+          "peak_offset_hz": -38330,
+          "contrast_db": 11.7
+        },
+        {
+          "crc": "97d3bbbc",
+          "baseline": "db0d7b77",
+          "samples": 221,
+          "peak_offset_hz": -41260,
+          "contrast_db": 12.6
+        },
+        {
+          "crc": "acc12a9a",
+          "baseline": "97d3bbbc",
+          "samples": 222,
+          "peak_offset_hz": 199463,
+          "contrast_db": 12.0
+        },
+        {
+          "crc": "543b7861",
+          "baseline": "acc12a9a",
+          "samples": 222,
+          "peak_offset_hz": -49316,
+          "contrast_db": 13.4
+        },
+        {
+          "crc": "f160c101",
+          "baseline": "543b7861",
+          "samples": 222,
+          "peak_offset_hz": -45654,
+          "contrast_db": 11.8
+        },
+        {
+          "crc": "22c0d130",
+          "baseline": "f160c101",
+          "samples": 221,
+          "peak_offset_hz": 416260,
+          "contrast_db": 10.3
+        },
+        {
+          "crc": "50a61658",
+          "baseline": "22c0d130",
+          "samples": 221,
+          "peak_offset_hz": -33203,
+          "contrast_db": 13.0
+        },
+        {
+          "crc": "cfba2f99",
+          "baseline": "50a61658",
+          "samples": 222,
+          "peak_offset_hz": -70068,
+          "contrast_db": 12.8
+        },
+        {
+          "crc": "e8e545eb",
+          "baseline": "cfba2f99",
+          "samples": 222,
+          "peak_offset_hz": -45166,
+          "contrast_db": 14.2
+        },
+        {
+          "crc": "de6fbd45",
+          "baseline": "e8e545eb",
+          "samples": 471,
+          "peak_offset_hz": -133789,
+          "contrast_db": 11.2
+        },
+        {
+          "crc": "8d6c949b",
+          "baseline": "de6fbd45",
+          "samples": 221,
+          "peak_offset_hz": -66895,
+          "contrast_db": 13.1
+        },
+        {
+          "crc": "ad2112fe",
+          "baseline": "8d6c949b",
+          "samples": 435,
+          "peak_offset_hz": 282959,
+          "contrast_db": 11.9
+        },
+        {
+          "crc": "4ac3f0d5",
+          "baseline": "ad2112fe",
+          "samples": 222,
+          "peak_offset_hz": -69824,
+          "contrast_db": 10.1
+        },
+        {
+          "crc": "4c093a2d",
+          "baseline": "4ac3f0d5",
+          "samples": 222,
+          "peak_offset_hz": 310547,
+          "contrast_db": 10.9
+        },
+        {
+          "crc": "1d1b8f3f",
+          "baseline": "4c093a2d",
+          "samples": 221,
+          "peak_offset_hz": 162842,
+          "contrast_db": 10.5
+        },
+        {
+          "crc": "b3f5c913",
+          "baseline": "1d1b8f3f",
+          "samples": 221,
+          "peak_offset_hz": 320068,
+          "contrast_db": 12.4
+        },
+        {
+          "crc": "1dc88862",
+          "baseline": "b3f5c913",
+          "samples": 497,
+          "peak_offset_hz": -51514,
+          "contrast_db": 15.8
+        }
+      ],
+      "read_errors": 0
+    },
+    {
+      "center": 943870000,
+      "snapshots": [
+        {
+          "crc": "6e8411a0",
+          "baseline": "bb17e644",
+          "samples": 221,
+          "peak_offset_hz": 128418,
+          "contrast_db": 14.6
+        },
+        {
+          "crc": "7f2fe173",
+          "baseline": "6e8411a0",
+          "samples": 221,
+          "peak_offset_hz": 163818,
+          "contrast_db": 13.1
+        },
+        {
+          "crc": "521f7650",
+          "baseline": "7f2fe173",
+          "samples": 477,
+          "peak_offset_hz": 133789,
+          "contrast_db": 14.8
+        },
+        {
+          "crc": "c21a9de4",
+          "baseline": "521f7650",
+          "samples": 221,
+          "peak_offset_hz": -404053,
+          "contrast_db": 11.8
+        },
+        {
+          "crc": "2d29d740",
+          "baseline": "c21a9de4",
+          "samples": 222,
+          "peak_offset_hz": 132568,
+          "contrast_db": 12.6
+        },
+        {
+          "crc": "422f0721",
+          "baseline": "2d29d740",
+          "samples": 221,
+          "peak_offset_hz": 32715,
+          "contrast_db": 12.4
+        },
+        {
+          "crc": "2c04a73f",
+          "baseline": "422f0721",
+          "samples": 222,
+          "peak_offset_hz": 126221,
+          "contrast_db": 16.2
+        },
+        {
+          "crc": "04934776",
+          "baseline": "2c04a73f",
+          "samples": 222,
+          "peak_offset_hz": 138428,
+          "contrast_db": 12.1
+        },
+        {
+          "crc": "5ba6fa56",
+          "baseline": "04934776",
+          "samples": 536,
+          "peak_offset_hz": 140869,
+          "contrast_db": 30.8
+        },
+        {
+          "crc": "b75bbae4",
+          "baseline": "5ba6fa56",
+          "samples": 221,
+          "peak_offset_hz": 136719,
+          "contrast_db": 15.2
+        },
+        {
+          "crc": "eef590c7",
+          "baseline": "b75bbae4",
+          "samples": 221,
+          "peak_offset_hz": 253174,
+          "contrast_db": 14.0
+        },
+        {
+          "crc": "684d4324",
+          "baseline": "eef590c7",
+          "samples": 221,
+          "peak_offset_hz": -320801,
+          "contrast_db": 10.4
+        },
+        {
+          "crc": "803be880",
+          "baseline": "684d4324",
+          "samples": 222,
+          "peak_offset_hz": 254395,
+          "contrast_db": 11.0
+        },
+        {
+          "crc": "28ce7c72",
+          "baseline": "803be880",
+          "samples": 484,
+          "peak_offset_hz": -7324,
+          "contrast_db": 10.6
+        },
+        {
+          "crc": "500f1271",
+          "baseline": "28ce7c72",
+          "samples": 222,
+          "peak_offset_hz": 130371,
+          "contrast_db": 30.0
+        },
+        {
+          "crc": "5fd1946b",
+          "baseline": "500f1271",
+          "samples": 221,
+          "peak_offset_hz": 30273,
+          "contrast_db": 11.7
+        },
+        {
+          "crc": "e6c9be53",
+          "baseline": "5fd1946b",
+          "samples": 222,
+          "peak_offset_hz": 142822,
+          "contrast_db": 30.5
+        },
+        {
+          "crc": "68a31c41",
+          "baseline": "e6c9be53",
+          "samples": 222,
+          "peak_offset_hz": 141602,
+          "contrast_db": 10.2
+        },
+        {
+          "crc": "bf7e3e34",
+          "baseline": "68a31c41",
+          "samples": 222,
+          "peak_offset_hz": 127686,
+          "contrast_db": 31.3
+        },
+        {
+          "crc": "43787855",
+          "baseline": "bf7e3e34",
+          "samples": 483,
+          "peak_offset_hz": 272461,
+          "contrast_db": 13.0
+        },
+        {
+          "crc": "d48bc92f",
+          "baseline": "43787855",
+          "samples": 423,
+          "peak_offset_hz": 118652,
+          "contrast_db": 13.6
+        },
+        {
+          "crc": "5a1d0b3c",
+          "baseline": "d48bc92f",
+          "samples": 222,
+          "peak_offset_hz": -280518,
+          "contrast_db": 9.8
+        },
+        {
+          "crc": "680f7913",
+          "baseline": "5a1d0b3c",
+          "samples": 222,
+          "peak_offset_hz": 117920,
+          "contrast_db": 10.7
+        },
+        {
+          "crc": "7c379826",
+          "baseline": "680f7913",
+          "samples": 221,
+          "peak_offset_hz": 147949,
+          "contrast_db": 11.2
+        },
+        {
+          "crc": "63165c61",
+          "baseline": "7c379826",
+          "samples": 222,
+          "peak_offset_hz": 131836,
+          "contrast_db": 13.5
+        },
+        {
+          "crc": "de96ca4a",
+          "baseline": "63165c61",
+          "samples": 222,
+          "peak_offset_hz": 143066,
+          "contrast_db": 12.1
+        },
+        {
+          "crc": "8b27efa6",
+          "baseline": "de96ca4a",
+          "samples": 222,
+          "peak_offset_hz": 122314,
+          "contrast_db": 12.4
+        },
+        {
+          "crc": "b45294e9",
+          "baseline": "8b27efa6",
+          "samples": 222,
+          "peak_offset_hz": 155029,
+          "contrast_db": 13.4
+        },
+        {
+          "crc": "c56a1e84",
+          "baseline": "b45294e9",
+          "samples": 221,
+          "peak_offset_hz": 247314,
+          "contrast_db": 12.4
+        },
+        {
+          "crc": "9c026fe7",
+          "baseline": "c56a1e84",
+          "samples": 222,
+          "peak_offset_hz": 29541,
+          "contrast_db": 13.9
+        },
+        {
+          "crc": "2f7b5353",
+          "baseline": "9c026fe7",
+          "samples": 221,
+          "peak_offset_hz": 140137,
+          "contrast_db": 11.5
+        },
+        {
+          "crc": "9025d914",
+          "baseline": "2f7b5353",
+          "samples": 222,
+          "peak_offset_hz": 136475,
+          "contrast_db": 12.4
+        },
+        {
+          "crc": "0344bbdd",
+          "baseline": "9025d914",
+          "samples": 222,
+          "peak_offset_hz": -73242,
+          "contrast_db": 12.0
+        }
+      ],
+      "read_errors": 0
+    }
+  ],
+  "initial": {
+    "hz": 915000000,
+    "bw": 1,
+    "noise": -90,
+    "stf": 375219,
+    "ltf": 14794,
+    "psdu": 60,
+    "nb_count": 10918,
+    "offset": 0,
+    "power": -78,
+    "t_us": 5152154848
+  },
+  "restored": {
+    "hz": 915000000,
+    "bw": 1,
+    "noise": -90,
+    "stf": 376385,
+    "ltf": 14947,
+    "psdu": 61,
+    "nb_count": 10920,
+    "offset": 0,
+    "power": -92,
+    "t_us": 5179468554
+  },
+  "restore_status": 0
+}

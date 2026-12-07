@@ -1,0 +1,35 @@
+{
+  "XIAO-A": {
+    "board": "XIAO",
+    "word": "A",
+    "hex": "d3961ac5",
+    "crc": "33b1acac",
+    "key": "clip0021",
+    "sample_in_clip": 17,
+    "mid_hz": -240000,
+    "margin": 0.5118881334475346,
+    "raw_file": "XIAO-A.cs16"
+  },
+  "Heltec-B": {
+    "board": "Heltec",
+    "word": "B",
+    "hex": "1e4bb239",
+    "crc": "30408650",
+    "key": "clip0042",
+    "sample_in_clip": 16,
+    "mid_hz": -245000,
+    "margin": 0.3832708902431737,
+    "raw_file": "Heltec-B.cs16"
+  },
+  "XIAO-B": {
+    "board": "XIAO",
+    "word": "B",
+    "hex": "1e4bb239",
+    "crc": "bb7fe558",
+    "key": "clip0043",
+    "sample_in_clip": 15,
+    "mid_hz": -200000,
+    "margin": 0.34394419356102157,
+    "raw_file": "XIAO-B.cs16"
+  }
+}

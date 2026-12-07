@@ -1,0 +1,95 @@
+{
+  "Heltec": {
+    "Q": {
+      "n": 26017,
+      "minimum": -1813,
+      "maximum": 1854,
+      "distinct_codes": 1935,
+      "bit0_set": 13069,
+      "outside_signed_bits": {
+        "8": 17459,
+        "10": 1967,
+        "11": 262,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0
+      },
+      "observed_high_nibbles": [
+        0,
+        15
+      ]
+    },
+    "I": {
+      "n": 26017,
+      "minimum": -1841,
+      "maximum": 1743,
+      "distinct_codes": 1958,
+      "bit0_set": 12987,
+      "outside_signed_bits": {
+        "8": 17681,
+        "10": 2123,
+        "11": 247,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0
+      },
+      "observed_high_nibbles": [
+        0,
+        15
+      ]
+    }
+  },
+  "XIAO": {
+    "Q": {
+      "n": 258164,
+      "minimum": -11463,
+      "maximum": 12382,
+      "distinct_codes": 8161,
+      "bit0_set": 128536,
+      "outside_signed_bits": {
+        "8": 198375,
+        "10": 88765,
+        "11": 41237,
+        "12": 12708,
+        "13": 523,
+        "14": 12,
+        "15": 0
+      },
+      "observed_high_nibbles": [
+        0,
+        1,
+        2,
+        3,
+        13,
+        14,
+        15
+      ]
+    },
+    "I": {
+      "n": 258164,
+      "minimum": -10280,
+      "maximum": 10281,
+      "distinct_codes": 8036,
+      "bit0_set": 128821,
+      "outside_signed_bits": {
+        "8": 197653,
+        "10": 87336,
+        "11": 40836,
+        "12": 12621,
+        "13": 397,
+        "14": 5,
+        "15": 0
+      },
+      "observed_high_nibbles": [
+        0,
+        1,
+        2,
+        13,
+        14,
+        15
+      ]
+    }
+  }
+}

@@ -1,0 +1,2 @@
+idf_component_register(SRCS "duolink.c" "main.c" "radio.c" "native.c" INCLUDE_DIRS "." REQUIRES halow esp_driver_gpio esp_driver_usb_serial_jtag esp_driver_spi esp_timer u8g2_st7305)
+target_link_options(${COMPONENT_LIB} INTERFACE "-Wl,--wrap=mmint_morse_trns_start" "-Wl,--wrap=mmhal_wlan_register_spi_irq_handler" "-Wl,--wrap=mmhal_wlan_set_spi_irq_enabled" "-Wl,--wrap=spi_bus_add_device" "-Wl,--wrap=mmhal_wlan_hard_reset")

@@ -1,0 +1,296 @@
+{
+  "initial": [
+    [
+      915000000,
+      1
+    ],
+    [
+      915000000,
+      1
+    ]
+  ],
+  "traces": [
+    {
+      "file": "000-clock.json.gz",
+      "stage": "before",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "0e1a68e5"
+    },
+    {
+      "file": "001-detect.json.gz",
+      "stage": "before",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "0a2fff27"
+    },
+    {
+      "file": "002-clock.json.gz",
+      "stage": "before",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "08946d39"
+    },
+    {
+      "file": "003-detect.json.gz",
+      "stage": "before",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "a877c57c"
+    },
+    {
+      "file": "004-clock.json.gz",
+      "stage": "before",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "d69ae926"
+    },
+    {
+      "file": "005-detect.json.gz",
+      "stage": "before",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "f223a7f6"
+    },
+    {
+      "file": "006-clock.json.gz",
+      "stage": "before",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "03123e47"
+    },
+    {
+      "file": "007-detect.json.gz",
+      "stage": "before",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "29958c18"
+    },
+    {
+      "file": "008-clock.json.gz",
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "c50590db"
+    },
+    {
+      "file": "009-detect.json.gz",
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "5f0336e7"
+    },
+    {
+      "file": "010-clock.json.gz",
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "f97b4885"
+    },
+    {
+      "file": "011-detect.json.gz",
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "684ba873"
+    },
+    {
+      "file": "012-clock.json.gz",
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "8151831b"
+    },
+    {
+      "file": "013-detect.json.gz",
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "389c423c"
+    },
+    {
+      "file": "014-clock.json.gz",
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "39e550a2"
+    },
+    {
+      "file": "015-detect.json.gz",
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "c8bf4dc7"
+    },
+    {
+      "file": "016-clock.json.gz",
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "rows": 768,
+      "crc32": "fbbc12a4"
+    },
+    {
+      "file": "017-detect.json.gz",
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "rows": 768,
+      "crc32": "9f97de9b"
+    },
+    {
+      "file": "018-clock.json.gz",
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "rows": 768,
+      "crc32": "8a66bf71"
+    },
+    {
+      "file": "019-detect.json.gz",
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "rows": 768,
+      "crc32": "75af7b3c"
+    },
+    {
+      "file": "020-clock.json.gz",
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "rows": 768,
+      "crc32": "51bcc689"
+    },
+    {
+      "file": "021-detect.json.gz",
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "rows": 768,
+      "crc32": "a3fb765a"
+    },
+    {
+      "file": "022-clock.json.gz",
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "rows": 768,
+      "crc32": "373ff131"
+    },
+    {
+      "file": "023-detect.json.gz",
+      "stage": "beacon-1",
+      "hz": 914500000,
+      "bw": 2,
+      "rows": 768,
+      "crc32": "4703c29e"
+    },
+    {
+      "file": "024-detect.json.gz",
+      "stage": "off-1",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "51e030d9"
+    },
+    {
+      "file": "025-detect.json.gz",
+      "stage": "off-1",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "55054dfc"
+    },
+    {
+      "file": "026-detect.json.gz",
+      "stage": "off-1",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "0619e3d4"
+    },
+    {
+      "file": "027-detect.json.gz",
+      "stage": "off-1",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "14254aa2"
+    },
+    {
+      "file": "028-clock.json.gz",
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "4c6b203d"
+    },
+    {
+      "file": "029-detect.json.gz",
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "fbde236c"
+    },
+    {
+      "file": "030-clock.json.gz",
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "0f1062c1"
+    },
+    {
+      "file": "031-detect.json.gz",
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "b3f814a2"
+    },
+    {
+      "file": "032-clock.json.gz",
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "9ed60bf1"
+    },
+    {
+      "file": "033-detect.json.gz",
+      "stage": "beacon-2",
+      "hz": 914500000,
+      "bw": 1,
+      "rows": 768,
+      "crc32": "28457385"
+    }
+  ],
+  "final": [
+    [
+      915000000,
+      1
+    ],
+    [
+      915000000,
+      1
+    ]
+  ]
+}

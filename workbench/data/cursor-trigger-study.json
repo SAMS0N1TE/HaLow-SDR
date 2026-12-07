@@ -1,0 +1,590 @@
+[
+  {
+    "bw": 1,
+    "min_cursor": 128,
+    "index": 0,
+    "polls": 3,
+    "cursor": 221,
+    "crc32": "6bec8c08",
+    "device_us": 16493822,
+    "status": "baseline"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 128,
+    "index": 1,
+    "polls": 3,
+    "cursor": 221,
+    "crc32": "564096c0",
+    "device_us": 16546895,
+    "status": "different"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 128,
+    "index": 2,
+    "polls": 3,
+    "cursor": 222,
+    "crc32": "7af0c616",
+    "device_us": 16599142,
+    "status": "unstable"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 128,
+    "index": 3,
+    "polls": 3,
+    "cursor": 221,
+    "crc32": "8500f6eb",
+    "device_us": 16651538,
+    "status": "different"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 128,
+    "index": 4,
+    "polls": 3,
+    "cursor": 222,
+    "crc32": "d49188f6",
+    "device_us": 16703925,
+    "status": "different"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 128,
+    "index": 5,
+    "polls": 3,
+    "cursor": 222,
+    "crc32": "f1aba7d2",
+    "device_us": 16756233,
+    "status": "different"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 128,
+    "index": 6,
+    "polls": 3,
+    "cursor": 223,
+    "crc32": "7f0bc7fb",
+    "device_us": 16808645,
+    "status": "different"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 128,
+    "index": 7,
+    "polls": 3,
+    "cursor": 223,
+    "crc32": "7f0bc7fb",
+    "device_us": 16860906,
+    "status": "repeat"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 128,
+    "index": 8,
+    "polls": 5,
+    "cursor": 222,
+    "crc32": "0190c138",
+    "device_us": 16914350,
+    "status": "different"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 128,
+    "index": 9,
+    "polls": 3,
+    "cursor": 222,
+    "crc32": "0ac1ca54",
+    "device_us": 16966891,
+    "status": "different"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 128,
+    "index": 10,
+    "polls": 3,
+    "cursor": 222,
+    "crc32": "c6d51f47",
+    "device_us": 17019527,
+    "status": "different"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 128,
+    "index": 11,
+    "polls": 3,
+    "cursor": 222,
+    "crc32": "86b01bd5",
+    "device_us": 17071846,
+    "status": "different"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 128,
+    "index": 12,
+    "polls": 3,
+    "cursor": 221,
+    "crc32": "7def4473",
+    "device_us": 17124154,
+    "status": "different"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 128,
+    "index": 13,
+    "polls": 4,
+    "cursor": 221,
+    "crc32": "c15abaca",
+    "device_us": 17176928,
+    "status": "different"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 128,
+    "index": 14,
+    "polls": 3,
+    "cursor": 222,
+    "crc32": "2d1693e8",
+    "device_us": 17229245,
+    "status": "different"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 128,
+    "index": 15,
+    "polls": 3,
+    "cursor": 222,
+    "crc32": "2d1693e8",
+    "device_us": 17281570,
+    "status": "repeat"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 1500,
+    "index": 0,
+    "polls": 871,
+    "cursor": 285,
+    "status": "timeout"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 1500,
+    "index": 1,
+    "polls": 868,
+    "cursor": 221,
+    "status": "timeout"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 1500,
+    "index": 2,
+    "polls": 879,
+    "cursor": 222,
+    "status": "timeout"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 1500,
+    "index": 3,
+    "polls": 879,
+    "cursor": 221,
+    "status": "timeout"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 1500,
+    "index": 4,
+    "polls": 879,
+    "cursor": 222,
+    "status": "timeout"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 1500,
+    "index": 5,
+    "polls": 867,
+    "cursor": 222,
+    "status": "timeout"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 1500,
+    "index": 6,
+    "polls": 873,
+    "cursor": 222,
+    "status": "timeout"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 1500,
+    "index": 7,
+    "polls": 879,
+    "cursor": 221,
+    "status": "timeout"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 1500,
+    "index": 8,
+    "polls": 879,
+    "cursor": 307,
+    "status": "timeout"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 1500,
+    "index": 9,
+    "polls": 879,
+    "cursor": 221,
+    "status": "timeout"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 1500,
+    "index": 10,
+    "polls": 862,
+    "cursor": 222,
+    "status": "timeout"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 1500,
+    "index": 11,
+    "polls": 879,
+    "cursor": 552,
+    "status": "timeout"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 1500,
+    "index": 12,
+    "polls": 879,
+    "cursor": 222,
+    "status": "timeout"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 1500,
+    "index": 13,
+    "polls": 879,
+    "cursor": 222,
+    "status": "timeout"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 1500,
+    "index": 14,
+    "polls": 873,
+    "cursor": 221,
+    "status": "timeout"
+  },
+  {
+    "bw": 1,
+    "min_cursor": 1500,
+    "index": 15,
+    "polls": 868,
+    "cursor": 222,
+    "status": "timeout"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 128,
+    "index": 0,
+    "polls": 3,
+    "cursor": 377,
+    "crc32": "03d88705",
+    "device_us": 25064585,
+    "status": "baseline"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 128,
+    "index": 1,
+    "polls": 3,
+    "cursor": 376,
+    "crc32": "e422f76c",
+    "device_us": 25117678,
+    "status": "different"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 128,
+    "index": 2,
+    "polls": 3,
+    "cursor": 377,
+    "crc32": "29b1fb28",
+    "device_us": 25170145,
+    "status": "different"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 128,
+    "index": 3,
+    "polls": 3,
+    "cursor": 376,
+    "crc32": "abfc7ac7",
+    "device_us": 25222620,
+    "status": "different"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 128,
+    "index": 4,
+    "polls": 3,
+    "cursor": 376,
+    "crc32": "e3e7aabc",
+    "device_us": 25274942,
+    "status": "different"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 128,
+    "index": 5,
+    "polls": 3,
+    "cursor": 376,
+    "crc32": "74ad3176",
+    "device_us": 25327777,
+    "status": "different"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 128,
+    "index": 6,
+    "polls": 3,
+    "cursor": 375,
+    "crc32": "205c7e2d",
+    "device_us": 25380113,
+    "status": "different"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 128,
+    "index": 7,
+    "polls": 3,
+    "cursor": 375,
+    "crc32": "f8481b75",
+    "device_us": 25432463,
+    "status": "different"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 128,
+    "index": 8,
+    "polls": 3,
+    "cursor": 375,
+    "crc32": "e43532e1",
+    "device_us": 25484724,
+    "status": "different"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 128,
+    "index": 9,
+    "polls": 3,
+    "cursor": 375,
+    "crc32": "82795050",
+    "device_us": 25537329,
+    "status": "different"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 128,
+    "index": 10,
+    "polls": 3,
+    "cursor": 886,
+    "crc32": "acc8401f",
+    "device_us": 25589783,
+    "status": "unstable"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 128,
+    "index": 11,
+    "polls": 3,
+    "cursor": 375,
+    "crc32": "3d4bf58d",
+    "device_us": 25642164,
+    "status": "different"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 128,
+    "index": 12,
+    "polls": 3,
+    "cursor": 377,
+    "crc32": "4fc53229",
+    "device_us": 25694474,
+    "status": "different"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 128,
+    "index": 13,
+    "polls": 3,
+    "cursor": 378,
+    "crc32": "b0816317",
+    "device_us": 25746835,
+    "status": "different"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 128,
+    "index": 14,
+    "polls": 4,
+    "cursor": 378,
+    "crc32": "adb85800",
+    "device_us": 25800016,
+    "status": "different"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 128,
+    "index": 15,
+    "polls": 3,
+    "cursor": 376,
+    "crc32": "8221895f",
+    "device_us": 25852363,
+    "status": "different"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 1500,
+    "index": 0,
+    "polls": 871,
+    "cursor": 374,
+    "status": "timeout"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 1500,
+    "index": 1,
+    "polls": 752,
+    "cursor": 44573,
+    "crc32": "c7632b73",
+    "device_us": 26749814,
+    "status": "baseline"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 1500,
+    "index": 2,
+    "polls": 878,
+    "cursor": 375,
+    "status": "timeout"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 1500,
+    "index": 3,
+    "polls": 879,
+    "cursor": 375,
+    "status": "timeout"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 1500,
+    "index": 4,
+    "polls": 879,
+    "cursor": 1052,
+    "status": "timeout"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 1500,
+    "index": 5,
+    "polls": 747,
+    "cursor": 10678,
+    "crc32": "8f734b40",
+    "device_us": 28542674,
+    "status": "unstable"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 1500,
+    "index": 6,
+    "polls": 872,
+    "cursor": 378,
+    "status": "timeout"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 1500,
+    "index": 7,
+    "polls": 879,
+    "cursor": 98848,
+    "status": "timeout"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 1500,
+    "index": 8,
+    "polls": 3,
+    "cursor": 99679,
+    "crc32": "4a8248cb",
+    "device_us": 29496809,
+    "status": "different"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 1500,
+    "index": 9,
+    "polls": 56,
+    "cursor": 7427,
+    "crc32": "2c620b39",
+    "device_us": 29576849,
+    "status": "unstable"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 1500,
+    "index": 10,
+    "polls": 878,
+    "cursor": 375,
+    "status": "timeout"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 1500,
+    "index": 11,
+    "polls": 873,
+    "cursor": 1003,
+    "status": "timeout"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 1500,
+    "index": 12,
+    "polls": 868,
+    "cursor": 378,
+    "status": "timeout"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 1500,
+    "index": 13,
+    "polls": 606,
+    "cursor": 65848,
+    "crc32": "f8919cb7",
+    "device_us": 31291165,
+    "status": "different"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 1500,
+    "index": 14,
+    "polls": 878,
+    "cursor": 375,
+    "status": "timeout"
+  },
+  {
+    "bw": 2,
+    "min_cursor": 1500,
+    "index": 15,
+    "polls": 707,
+    "cursor": 7638,
+    "crc32": "91a7668b",
+    "device_us": 32154849,
+    "status": "different"
+  }
+]

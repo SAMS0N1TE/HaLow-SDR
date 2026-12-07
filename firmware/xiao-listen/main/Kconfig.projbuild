@@ -1,0 +1,5 @@
+menu "HaLow bench"
+config BENCH_PHY_SNAPSHOTS
+    bool "Capture detector-triggered PHY data banks"
+    default n
+endmenu

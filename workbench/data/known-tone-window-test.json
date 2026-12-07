@@ -1,0 +1,16 @@
+{
+  "source_sha256": "a48501608bf3fca76a60d771e192ea3d64bb033d635970c490f3232a292defa8",
+  "rows": [
+    {
+      "condition": "bw2 cw-250000",
+      "crc": "64efb00b",
+      "baseline": "46c40cdf",
+      "commanded_hz": -250000,
+      "bandwidth_mhz": 2,
+      "eligible": 13,
+      "changed": 13,
+      "all_peak_hz": -203125.0,
+      "changed_peak_hz": -203125.0
+    }
+  ]
+}
